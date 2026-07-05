@@ -364,6 +364,9 @@ export class PalworldRepository {
       // Lux") e SAO pals distintos: incluimos quando possuem nome proprio. Id com
       // '_' sem nome proprio e forma tecnica/alternativa -> ignora.
       if (sourceId.includes('_') && !nameCodes.has(sourceId)) continue;
+      // Formas de ginasio/summon/quest e skins/oilrig sao instancias de
+      // encontro, nao especies: fora do catalogo mesmo com nome proprio.
+      if (this.isNonCatalogPalSourceId(sourceId)) continue;
 
       const palId = sourceId;
 
@@ -409,6 +412,11 @@ export class PalworldRepository {
 
   private hasTechnicalPrefix(value: string) {
     return /^(BOSS_|Boss_|PREDATOR_|Predator_|RAID_|Raid_)/.test(value);
+  }
+
+  private isNonCatalogPalSourceId(value: string) {
+    const withoutPrefix = value.replace(/^(BOSS_|Boss_|PREDATOR_|Predator_|RAID_|Raid_)/, '');
+    return /^(GYM_|SUMMON_|Quest_)/i.test(withoutPrefix) || /_(Skin\d+|Oilrig)$/i.test(withoutPrefix);
   }
 
   private readRows(relativePath: string): Rows {
