@@ -473,7 +473,25 @@
       },
       "Supplement": {
         "EffectTime": 600,
-        "EffectType1": "EPalFoodStatusEffectType::HungerResist",
+        "EffectType1": "EPalFoodStatusEffectType::13",
+        "EffectValue1": 100,
+        "Interaval1": 0,
+        "EffectType2": "EPalFoodStatusEffectType::None",
+        "EffectValue2": 0,
+        "Interaval2": 0
+      },
+      "GrilledSwordCutlassFish": {
+        "EffectTime": 600,
+        "EffectType1": "EPalFoodStatusEffectType::12",
+        "EffectValue1": 1,
+        "Interaval1": 0,
+        "EffectType2": "EPalFoodStatusEffectType::None",
+        "EffectValue2": 0,
+        "Interaval2": 0
+      },
+      "OctopusGirl_Takoyaki2": {
+        "EffectTime": 600,
+        "EffectType1": "EPalFoodStatusEffectType::11",
         "EffectValue1": 100,
         "Interaval1": 0,
         "EffectType2": "EPalFoodStatusEffectType::None",
