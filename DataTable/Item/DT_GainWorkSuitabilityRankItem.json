@@ -48,7 +48,7 @@
       "Dummy_WorkSuitability_AddTicket_OilExtraction": {
         "WorkSuitability": "EPalWorkSuitability::OilExtraction"
       },
-      "Dummy_WorkSuitability_AddTicket_MonsterFarm": {
+      "WorkSuitability_AddTicket_MonsterFarm": {
         "WorkSuitability": "EPalWorkSuitability::MonsterFarm"
       }
     }

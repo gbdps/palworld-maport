@@ -56,7 +56,7 @@
       },
       "Area_B1_2": {
         "RequestCategory": "EPalPalDisplayCategory::Area_B1",
-        "RequestPalID": "LazyDragon",
+        "RequestPalID": "LazyCatfish",
         "RewardItems": "((TechnologyBook_G1,1), (Herbs,2))",
         "ExpBonusLevel": 1
       },
@@ -74,7 +74,7 @@
       },
       "Area_B1_5": {
         "RequestCategory": "EPalPalDisplayCategory::Area_B1",
-        "RequestPalID": "SkyDragon",
+        "RequestPalID": "BirdDragon",
         "RewardItems": "((AncientTechnologyBook_G1,1), (ExpBoost_02,2), (TreasureBoxKey02,1))",
         "ExpBonusLevel": 1
       },
@@ -86,7 +86,7 @@
       },
       "Area_C1_1": {
         "RequestCategory": "EPalPalDisplayCategory::Area_C1",
-        "RequestPalID": "Gorilla",
+        "RequestPalID": "FluffyBird",
         "RewardItems": "((PalUpgradeStone,3), (BakedMeat_Eagle,2))",
         "ExpBonusLevel": 1
       },
@@ -116,7 +116,7 @@
       },
       "Area_C1_6": {
         "RequestCategory": "EPalPalDisplayCategory::Area_C1",
-        "RequestPalID": "QueenBee",
+        "RequestPalID": "SakuraSaurus",
         "RewardItems": "((Elixir_stamina_01,4), (ExpBoost_03,1), (PalSphere_Giga,7))",
         "ExpBonusLevel": 2
       },
@@ -134,7 +134,7 @@
       },
       "Area_D1_3": {
         "RequestCategory": "EPalPalDisplayCategory::Area_D1",
-        "RequestPalID": "CatVampire",
+        "RequestPalID": "Gorilla",
         "RewardItems": "((TechnologyBook_G1,1), (PalSphere_Tera,9))",
         "ExpBonusLevel": 1
       },
@@ -176,19 +176,19 @@
       },
       "Area_E1_4": {
         "RequestCategory": "EPalPalDisplayCategory::Area_E1",
-        "RequestPalID": "ThunderDragonMan",
+        "RequestPalID": "VenusFlytrap",
         "RewardItems": "((ExpBoost_03,2), (potion,2), (Sapphire,1))",
         "ExpBonusLevel": 1
       },
       "Area_E1_5": {
         "RequestCategory": "EPalPalDisplayCategory::Area_E1",
-        "RequestPalID": "Horus",
+        "RequestPalID": "Sekhmet",
         "RewardItems": "((Rankup_1,1), (ExpBoost_04,2), (PalSummon_NightLady_Parts,1))",
         "ExpBonusLevel": 2
       },
       "Area_F1_1": {
         "RequestCategory": "EPalPalDisplayCategory::Area_F1",
-        "RequestPalID": "Manticore",
+        "RequestPalID": "VolcanoDragon",
         "RewardItems": "((PalSphere_Tera,2), (RoughBullet,21))",
         "ExpBonusLevel": 1
       },
@@ -200,25 +200,25 @@
       },
       "Area_F1_3": {
         "RequestCategory": "EPalPalDisplayCategory::Area_F1",
-        "RequestPalID": "Umihebi_Fire",
+        "RequestPalID": "Manticore",
         "RewardItems": "((ExpBoost_03,2), (PalSphere_Tera,11), (Sapphire,1))",
         "ExpBonusLevel": 1
       },
       "Area_F1_4": {
         "RequestCategory": "EPalPalDisplayCategory::Area_F1",
-        "RequestPalID": "KingBahamut",
+        "RequestPalID": "VolcanicMonster",
         "RewardItems": "((PalSummon_NightLady_Parts,1), (Potion,3), (Diamond,1))",
         "ExpBonusLevel": 1
       },
       "Area_F1_5": {
         "RequestCategory": "EPalPalDisplayCategory::Area_F1",
-        "RequestPalID": "BlackMetalDragon",
+        "RequestPalID": "KingBahamut",
         "RewardItems": "((Rankup_2,1), (PalSphere_Giga,13), (PalItem_ToSell_05,1))",
         "ExpBonusLevel": 2
       },
       "Area_G1_1": {
         "RequestCategory": "EPalPalDisplayCategory::Area_G1",
-        "RequestPalID": "VolcanicMonster_Ice",
+        "RequestPalID": "IceSeal",
         "RewardItems": "((PalUpgradeStone3,2), (PalSphere_Tera,10))",
         "ExpBonusLevel": 1
       },
@@ -230,13 +230,13 @@
       },
       "Area_G1_3": {
         "RequestCategory": "EPalPalDisplayCategory::Area_G1",
-        "RequestPalID": "Suzaku_Water",
+        "RequestPalID": "Yeti",
         "RewardItems": "((TechnologyBook_G3,1), (Medicines,5), (Diamond,2))",
         "ExpBonusLevel": 1
       },
       "Area_G1_4": {
         "RequestCategory": "EPalPalDisplayCategory::Area_G1",
-        "RequestPalID": "LilyQueen_Dark",
+        "RequestPalID": "VolcanicMonster_Ice",
         "RewardItems": "((AncientTechnologyBook_G1,1), (ExpBoost_03,2), (MeatAndPotatoes,2))",
         "ExpBonusLevel": 1
       },
@@ -254,7 +254,7 @@
       },
       "Area_H1_2": {
         "RequestCategory": "EPalPalDisplayCategory::Area_H1",
-        "RequestPalID": "Gorilla_Ground",
+        "RequestPalID": "SumoDog",
         "RewardItems": "((TreasureBoxKey03,1), (GrenadeBullet,6))",
         "ExpBonusLevel": 1
       },
@@ -284,7 +284,7 @@
       },
       "Area_H1_7": {
         "RequestCategory": "EPalPalDisplayCategory::Area_H1",
-        "RequestPalID": "WingGolem",
+        "RequestPalID": "LilyQueen",
         "RewardItems": "((WorkSuitability_AddTicket_Watering,1), (ExpBoost_04,2), (Money,7500))",
         "ExpBonusLevel": 2
       },
@@ -302,13 +302,13 @@
       },
       "Area_I1_3": {
         "RequestCategory": "EPalPalDisplayCategory::Area_I1",
-        "RequestPalID": "PurpleSpider",
+        "RequestPalID": "BlueberryFairy",
         "RewardItems": "((PalUpgradeStone4,4), (GatlingBullet,12))",
         "ExpBonusLevel": 1
       },
       "Area_I1_4": {
         "RequestCategory": "EPalPalDisplayCategory::Area_I1",
-        "RequestPalID": "RaijinDaughter_Water",
+        "RequestPalID": "GhostRabbit",
         "RewardItems": "((PalSphere_Ultimate,7), (LaserBullet,6))",
         "ExpBonusLevel": 1
       },

@@ -464,7 +464,7 @@
       },
       "Computer": {
         "Icon": {
-          "AssetPathName": "/Game/Others/Survival_Icons_Pack/Textures/Tex_tools_02.Tex_tools_02",
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Material_Computer.T_itemicon_Material_Computer",
           "SubPathString": ""
         }
       },
@@ -608,7 +608,7 @@
       },
       "GasMask": {
         "Icon": {
-          "AssetPathName": "/Game/Others/Survival_Icons_Pack/Textures/Tex_clothes_18.Tex_clothes_18",
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Accessory_GasMask.T_itemicon_Accessory_GasMask",
           "SubPathString": ""
         }
       },
@@ -1022,7 +1022,7 @@
       },
       "RepairKit": {
         "Icon": {
-          "AssetPathName": "/Game/Others/Survival_Icons_Pack/Textures/Tex_tools_10.Tex_tools_10",
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Material_RepairKit.T_itemicon_Material_RepairKit",
           "SubPathString": ""
         }
       },
@@ -1160,7 +1160,7 @@
       },
       "BeardedDragon": {
         "Icon": {
-          "AssetPathName": "/Game/Pal/Texture/PalIcon/Normal/T_BeardedDragon_icon_normal.T_BeardedDragon_icon_normal",
+          "AssetPathName": "/Game/Pal/Texture/PalIcon/Normal/T_dummy_icon.T_dummy_icon",
           "SubPathString": ""
         }
       },
@@ -1179,12 +1179,6 @@
       "BirdDragon_Ice": {
         "Icon": {
           "AssetPathName": "/Game/Pal/Texture/PalIcon/Normal/T_BirdDragon_Ice_icon_normal.T_BirdDragon_Ice_icon_normal",
-          "SubPathString": ""
-        }
-      },
-      "BlackFurDragon": {
-        "Icon": {
-          "AssetPathName": "/Game/Pal/Texture/PalIcon/Normal/T_BlackFurDragon_icon_normal.T_BlackFurDragon_icon_normal",
           "SubPathString": ""
         }
       },
@@ -1280,7 +1274,7 @@
       },
       "DarkMutant": {
         "Icon": {
-          "AssetPathName": "/Game/Pal/Texture/PalIcon/Normal/T_DarkMutant_icon_normal.T_DarkMutant_icon_normal",
+          "AssetPathName": "/Game/Pal/Texture/PalIcon/Normal/T_dummy_icon.T_dummy_icon",
           "SubPathString": ""
         }
       },
@@ -5168,7 +5162,7 @@
       },
       "FengyunDeeper_Electric": {
         "Icon": {
-          "AssetPathName": "/Game/Pal/Texture/PalIcon/Normal/T_FengyunDeeper_Electric_icon_norma.T_FengyunDeeper_Electric_icon_norma",
+          "AssetPathName": "/Game/Pal/Texture/PalIcon/Normal/T_FengyunDeeper_Electric_icon_normal.T_FengyunDeeper_Electric_icon_normal",
           "SubPathString": ""
         }
       },
@@ -5900,13 +5894,1369 @@
       },
       "Sweet_Caramel": {
         "Icon": {
-          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Food_Sweet.T_itemicon_Food_Sweet",
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Food_Sweet_Caramel.T_itemicon_Food_Sweet_Caramel",
           "SubPathString": ""
         }
       },
       "PlayerDropItem": {
         "Icon": {
           "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Material_PlayerDropItem.T_itemicon_Material_PlayerDropItem",
+          "SubPathString": ""
+        }
+      },
+      "PalEgg_WorldTree_01": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Material_PalEgg_WorldTree_01.T_itemicon_Material_PalEgg_WorldTree_01",
+          "SubPathString": ""
+        }
+      },
+      "WorldTreeRelic_1": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Material_WorldTreeRelic_1.T_itemicon_Material_WorldTreeRelic_1",
+          "SubPathString": ""
+        }
+      },
+      "WorldTreeRelic_2": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Material_WorldTreeRelic_2.T_itemicon_Material_WorldTreeRelic_2",
+          "SubPathString": ""
+        }
+      },
+      "WorldTreeRelic_3": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Material_WorldTreeRelic_3.T_itemicon_Material_WorldTreeRelic_3",
+          "SubPathString": ""
+        }
+      },
+      "WorldTreeRelic_4": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Material_WorldTreeRelic_4.T_itemicon_Material_WorldTreeRelic_4",
+          "SubPathString": ""
+        }
+      },
+      "WorldTreeRelic_5": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Material_WorldTreeRelic_5.T_itemicon_Material_WorldTreeRelic_5",
+          "SubPathString": ""
+        }
+      },
+      "WorldTreeHolyWater": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Material_WorldTreeHolyWater.T_itemicon_Material_WorldTreeHolyWater",
+          "SubPathString": ""
+        }
+      },
+      "Relic_01": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Relic_01.T_itemicon_Relic_01",
+          "SubPathString": ""
+        }
+      },
+      "Relic_02": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Relic_02.T_itemicon_Relic_02",
+          "SubPathString": ""
+        }
+      },
+      "Relic_03": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Relic_03.T_itemicon_Relic_03",
+          "SubPathString": ""
+        }
+      },
+      "Relic_04": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Relic_04.T_itemicon_Relic_04",
+          "SubPathString": ""
+        }
+      },
+      "Relic_05": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Relic_05.T_itemicon_Relic_05",
+          "SubPathString": ""
+        }
+      },
+      "Relic_06": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Relic_06.T_itemicon_Relic_06",
+          "SubPathString": ""
+        }
+      },
+      "Relic_07": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Relic_07.T_itemicon_Relic_07",
+          "SubPathString": ""
+        }
+      },
+      "Relic_08": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Relic_08.T_itemicon_Relic_08",
+          "SubPathString": ""
+        }
+      },
+      "Relic_09": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Relic_09.T_itemicon_Relic_09",
+          "SubPathString": ""
+        }
+      },
+      "Relic_10": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Relic_10.T_itemicon_Relic_10",
+          "SubPathString": ""
+        }
+      },
+      "Relic_11": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Relic_11.T_itemicon_Relic_11",
+          "SubPathString": ""
+        }
+      },
+      "Relic_12": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Relic_12.T_itemicon_Relic_12",
+          "SubPathString": ""
+        }
+      },
+      "PalPassiveSkillChange_Consumable": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Material_PalPassiveSkillChange_Consumable.T_itemicon_Material_PalPassiveSkillChange_Consumable",
+          "SubPathString": ""
+        }
+      },
+      "Wood_Fine": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Material_Wood_Fine.T_itemicon_Material_Wood_Fine",
+          "SubPathString": ""
+        }
+      },
+      "Wood_WorldTree": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Material_Wood_WorldTree.T_itemicon_Material_Wood_WorldTree",
+          "SubPathString": ""
+        }
+      },
+      "KingSunfish": {
+        "Icon": {
+          "AssetPathName": "/Game/Pal/Texture/PalIcon/Normal/T_KingSunfish_icon_normal.T_KingSunfish_icon_normal",
+          "SubPathString": ""
+        }
+      },
+      "KingSunfish_Thunder": {
+        "Icon": {
+          "AssetPathName": "/Game/Pal/Texture/PalIcon/Normal/T_KingSunfish_Thunder_icon_normal.T_KingSunfish_Thunder_icon_normal",
+          "SubPathString": ""
+        }
+      },
+      "Monkey_Fire": {
+        "Icon": {
+          "AssetPathName": "/Game/Pal/Texture/PalIcon/Normal/T_Monkey_Fire_icon_normal.T_Monkey_Fire_icon_normal",
+          "SubPathString": ""
+        }
+      },
+      "ThunderFluffyBird": {
+        "Icon": {
+          "AssetPathName": "/Game/Pal/Texture/PalIcon/Normal/T_ThunderFluffyBird_icon_normal.T_ThunderFluffyBird_icon_normal",
+          "SubPathString": ""
+        }
+      },
+      "BlackPuppy_Ice": {
+        "Icon": {
+          "AssetPathName": "/Game/Pal/Texture/PalIcon/Normal/T_BlackPuppy_Ice_icon_normal.T_BlackPuppy_Ice_icon_normal",
+          "SubPathString": ""
+        }
+      },
+      "NightBlueHorse_Neutral": {
+        "Icon": {
+          "AssetPathName": "/Game/Pal/Texture/PalIcon/Normal/T_NightBlueHorse_Neutral_icon_normal.T_NightBlueHorse_Neutral_icon_normal",
+          "SubPathString": ""
+        }
+      },
+      "ThunderBird_Ice": {
+        "Icon": {
+          "AssetPathName": "/Game/Pal/Texture/PalIcon/Normal/T_ThunderBird_Ice_icon_normal.T_ThunderBird_Ice_icon_normal",
+          "SubPathString": ""
+        }
+      },
+      "GrassGolem": {
+        "Icon": {
+          "AssetPathName": "/Game/Pal/Texture/PalIcon/Normal/T_GrassGolem_icon_normal.T_GrassGolem_icon_normal",
+          "SubPathString": ""
+        }
+      },
+      "GrassGolem_Dark": {
+        "Icon": {
+          "AssetPathName": "/Game/Pal/Texture/PalIcon/Normal/T_GrassGolem_Dark_icon_normal.T_GrassGolem_Dark_icon_normal",
+          "SubPathString": ""
+        }
+      },
+      "WhiteDeer_Dark": {
+        "Icon": {
+          "AssetPathName": "/Game/Pal/Texture/PalIcon/Normal/T_WhiteDeer_Dark_icon_normal.T_WhiteDeer_Dark_icon_normal",
+          "SubPathString": ""
+        }
+      },
+      "GhostDragon": {
+        "Icon": {
+          "AssetPathName": "/Game/Pal/Texture/PalIcon/Normal/T_GhostDragon_icon_normal.T_GhostDragon_icon_normal",
+          "SubPathString": ""
+        }
+      },
+      "GhostDragon_Fire": {
+        "Icon": {
+          "AssetPathName": "/Game/Pal/Texture/PalIcon/Normal/T_GhostDragon_Fire_icon_normal.T_GhostDragon_Fire_icon_normal",
+          "SubPathString": ""
+        }
+      },
+      "CubeTurtle": {
+        "Icon": {
+          "AssetPathName": "/Game/Pal/Texture/PalIcon/Normal/T_CubeTurtle_icon_normal.T_CubeTurtle_icon_normal",
+          "SubPathString": ""
+        }
+      },
+      "CubeTurtle_Neutral": {
+        "Icon": {
+          "AssetPathName": "/Game/Pal/Texture/PalIcon/Normal/T_CubeTurtle_Neutral_icon_normal.T_CubeTurtle_Neutral_icon_normal",
+          "SubPathString": ""
+        }
+      },
+      "VolcanoDragon": {
+        "Icon": {
+          "AssetPathName": "/Game/Pal/Texture/PalIcon/Normal/T_VolcanoDragon_icon_normal.T_VolcanoDragon_icon_normal",
+          "SubPathString": ""
+        }
+      },
+      "VolcanoDragon_Ice": {
+        "Icon": {
+          "AssetPathName": "/Game/Pal/Texture/PalIcon/Normal/T_VolcanoDragon_Ice_icon_normal.T_VolcanoDragon_Ice_icon_normal",
+          "SubPathString": ""
+        }
+      },
+      "Kirin_Ice": {
+        "Icon": {
+          "AssetPathName": "/Game/Pal/Texture/PalIcon/Normal/T_Kirin_Ice_icon_normal.T_Kirin_Ice_icon_normal",
+          "SubPathString": ""
+        }
+      },
+      "Thunderdog_Ice": {
+        "Icon": {
+          "AssetPathName": "/Game/Pal/Texture/PalIcon/Normal/T_Thunderdog_Ice_icon_normal.T_Thunderdog_Ice_icon_normal",
+          "SubPathString": ""
+        }
+      },
+      "DomeArmorDragon": {
+        "Icon": {
+          "AssetPathName": "/Game/Pal/Texture/PalIcon/Normal/T_DomeArmorDragon_icon_normal.T_DomeArmorDragon_icon_normal",
+          "SubPathString": ""
+        }
+      },
+      "SumoDog": {
+        "Icon": {
+          "AssetPathName": "/Game/Pal/Texture/PalIcon/Normal/T_SumoDog_icon_normal.T_SumoDog_icon_normal",
+          "SubPathString": ""
+        }
+      },
+      "IceSeal_Ground": {
+        "Icon": {
+          "AssetPathName": "/Game/Pal/Texture/PalIcon/Normal/T_IceSeal_Ground_icon_normal.T_IceSeal_Ground_icon_normal",
+          "SubPathString": ""
+        }
+      },
+      "ThiefBird": {
+        "Icon": {
+          "AssetPathName": "/Game/Pal/Texture/PalIcon/Normal/T_ThiefBird_icon_normal.T_ThiefBird_icon_normal",
+          "SubPathString": ""
+        }
+      },
+      "BlueSkyDragon": {
+        "Icon": {
+          "AssetPathName": "/Game/Pal/Texture/PalIcon/Normal/T_BlueSkyDragon_icon_normal.T_BlueSkyDragon_icon_normal",
+          "SubPathString": ""
+        }
+      },
+      "GrilledSwordCutlassFish": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Food_GrilledSwordCutlassFish.T_itemicon_Food_GrilledSwordCutlassFish",
+          "SubPathString": ""
+        }
+      },
+      "OctopusGirl_Takoyaki2": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Food_OctopusGirl_Takoyaki2.T_itemicon_Food_OctopusGirl_Takoyaki2",
+          "SubPathString": ""
+        }
+      },
+      "KeySphere_01": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Essential_KeySphere_01.T_itemicon_Essential_KeySphere_01",
+          "SubPathString": ""
+        }
+      },
+      "KeySphere_02": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Essential_KeySphere_02.T_itemicon_Essential_KeySphere_02",
+          "SubPathString": ""
+        }
+      },
+      "KeySphere_03": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Essential_KeySphere_03.T_itemicon_Essential_KeySphere_03",
+          "SubPathString": ""
+        }
+      },
+      "KeySphere_04": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Essential_KeySphere_04.T_itemicon_Essential_KeySphere_04",
+          "SubPathString": ""
+        }
+      },
+      "KeySphere_05": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Essential_KeySphere_05.T_itemicon_Essential_KeySphere_05",
+          "SubPathString": ""
+        }
+      },
+      "KeySphere_06": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Essential_KeySphere_06.T_itemicon_Essential_KeySphere_06",
+          "SubPathString": ""
+        }
+      },
+      "KeySphere_07": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Essential_KeySphere_07.T_itemicon_Essential_KeySphere_07",
+          "SubPathString": ""
+        }
+      },
+      "KeySphere_08": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Essential_KeySphere_08.T_itemicon_Essential_KeySphere_08",
+          "SubPathString": ""
+        }
+      },
+      "LotusDragon": {
+        "Icon": {
+          "AssetPathName": "/Game/Pal/Texture/PalIcon/Normal/T_LotusDragon_icon_normal.T_LotusDragon_icon_normal",
+          "SubPathString": ""
+        }
+      },
+      "AIcore": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Material_AIcore.T_itemicon_Material_AIcore",
+          "SubPathString": ""
+        }
+      },
+      "Bio_Coolant": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Material_Bio_Coolant.T_itemicon_Material_Bio_Coolant",
+          "SubPathString": ""
+        }
+      },
+      "Bio_Battery": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Material_Bio_Battery.T_itemicon_Material_Bio_Battery",
+          "SubPathString": ""
+        }
+      },
+      "Thermal_Core": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Material_Thermal_Core.T_itemicon_Material_Thermal_Core",
+          "SubPathString": ""
+        }
+      },
+      "Corrosive_Solvent": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Material_Corrosive_Solvent.T_itemicon_Material_Corrosive_Solvent",
+          "SubPathString": ""
+        }
+      },
+      "WhaleWhistleFragment_01": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Material_WhaleWhistleFragment_01.T_itemicon_Material_WhaleWhistleFragment_01",
+          "SubPathString": ""
+        }
+      },
+      "WhaleWhistleFragment_02": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Material_WhaleWhistleFragment_02.T_itemicon_Material_WhaleWhistleFragment_02",
+          "SubPathString": ""
+        }
+      },
+      "WhaleWhistleFragment_03": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Material_WhaleWhistleFragment_03.T_itemicon_Material_WhaleWhistleFragment_03",
+          "SubPathString": ""
+        }
+      },
+      "WhaleWhistleFragment_04": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Material_WhaleWhistleFragment_04.T_itemicon_Material_WhaleWhistleFragment_04",
+          "SubPathString": ""
+        }
+      },
+      "WhaleWhistle": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Essential_WhaleWhistle.T_itemicon_Essential_WhaleWhistle",
+          "SubPathString": ""
+        }
+      },
+      "SkyBow": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Weapon_SkyBow.T_itemicon_Weapon_SkyBow",
+          "SubPathString": ""
+        }
+      },
+      "SkySubmachineGun": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Weapon_SkySubmachineGun.T_itemicon_Weapon_SkySubmachineGun",
+          "SubPathString": ""
+        }
+      },
+      "SkyShotgun": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Weapon_SkyShotgun.T_itemicon_Weapon_SkyShotgun",
+          "SubPathString": ""
+        }
+      },
+      "SkyAssaultRifle": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Weapon_SkyAssaultRifle.T_itemicon_Weapon_SkyAssaultRifle",
+          "SubPathString": ""
+        }
+      },
+      "SkyGrenadeLauncher": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Weapon_SkyGrenadeLauncher.T_itemicon_Weapon_SkyGrenadeLauncher",
+          "SubPathString": ""
+        }
+      },
+      "SkyBeamSword": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Weapon_SkyBeamSword.T_itemicon_Weapon_SkyBeamSword",
+          "SubPathString": ""
+        }
+      },
+      "WidePenetrateShotgun": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Weapon_WidePenetrateShotgun.T_itemicon_Weapon_WidePenetrateShotgun",
+          "SubPathString": ""
+        }
+      },
+      "DroneLauncher": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Weapon_DroneLauncher.T_itemicon_Weapon_DroneLauncher",
+          "SubPathString": ""
+        }
+      },
+      "ElectricArcAssaultRifle": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Weapon_ElectricArcAssaultRifle.T_itemicon_Weapon_ElectricArcAssaultRifle",
+          "SubPathString": ""
+        }
+      },
+      "BeamLauncher": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Weapon_BeamLauncher.T_itemicon_Weapon_BeamLauncher",
+          "SubPathString": ""
+        }
+      },
+      "BronzeSword": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Weapon_BronzeSword.T_itemicon_Weapon_BronzeSword",
+          "SubPathString": ""
+        }
+      },
+      "Bat3": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Weapon_Bat3.T_itemicon_Weapon_Bat3",
+          "SubPathString": ""
+        }
+      },
+      "Spear_ForestBoss2": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Weapon_Spear_ForestBoss2.T_itemicon_Weapon_Spear_ForestBoss2",
+          "SubPathString": ""
+        }
+      },
+      "SkyIslandOre": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Material_SkyIslandOre.T_itemicon_Material_SkyIslandOre",
+          "SubPathString": ""
+        }
+      },
+      "WorldTreeOre": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Material_WorldTreeOre.T_itemicon_Material_WorldTreeOre",
+          "SubPathString": ""
+        }
+      },
+      "BossDefeatReward_FlowerPrince": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Essential_BossDefeatReward_FlowerPrince.T_itemicon_Essential_BossDefeatReward_FlowerPrince",
+          "SubPathString": ""
+        }
+      },
+      "BossDefeatReward_Mothman": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Essential_BossDefeatReward_Mothman.T_itemicon_Essential_BossDefeatReward_Mothman",
+          "SubPathString": ""
+        }
+      },
+      "BossDefeatReward_BossRush": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Essential_BossDefeatReward_BossRush.T_itemicon_Essential_BossDefeatReward_BossRush",
+          "SubPathString": ""
+        }
+      },
+      "WaterBuildKit": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Essential_WaterBuildKit.T_itemicon_Essential_WaterBuildKit",
+          "SubPathString": ""
+        }
+      },
+      "Accessory_PPAT_1": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Accessory_PPAT_1.T_itemicon_Accessory_PPAT_1",
+          "SubPathString": ""
+        }
+      },
+      "Accessory_PPDF_1": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Accessory_PPDF_1.T_itemicon_Accessory_PPDF_1",
+          "SubPathString": ""
+        }
+      },
+      "WingGlider_Fuel": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Material_WingGlider_Fuel.T_itemicon_Material_WingGlider_Fuel",
+          "SubPathString": ""
+        }
+      },
+      "WingGlider": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Glider_WingGlider.T_itemicon_Glider_WingGlider",
+          "SubPathString": ""
+        }
+      },
+      "LaserMiningTool": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Weapon_LaserMiningTool.T_itemicon_Weapon_LaserMiningTool",
+          "SubPathString": ""
+        }
+      },
+      "BossDefeatReward_FireKirin": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_icon_item_BossDefeatReward_FireKirin.T_icon_item_BossDefeatReward_FireKirin",
+          "SubPathString": ""
+        }
+      },
+      "BossDefeatReward_CubeTurtle": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_icon_item_BossDefeatReward_CubeTurtle.T_icon_item_BossDefeatReward_CubeTurtle",
+          "SubPathString": ""
+        }
+      },
+      "BossDefeatReward_VolcanicMonster": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_icon_item_BossDefeatReward_VolcanicMonster.T_icon_item_BossDefeatReward_VolcanicMonster",
+          "SubPathString": ""
+        }
+      },
+      "BossDefeatReward_KabukiMan": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_icon_item_BossDefeatReward_KabukiMan.T_icon_item_BossDefeatReward_KabukiMan",
+          "SubPathString": ""
+        }
+      },
+      "BossDefeatReward_VolcanoDragon_Ice": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_icon_item_BossDefeatReward_VolcanoDragon_Ice.T_icon_item_BossDefeatReward_VolcanoDragon_Ice",
+          "SubPathString": ""
+        }
+      },
+      "BossDefeatReward_GrassGolem": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_icon_item_BossDefeatReward_GrassGolem.T_icon_item_BossDefeatReward_GrassGolem",
+          "SubPathString": ""
+        }
+      },
+      "BossDefeatReward_MushroomLady": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_icon_item_BossDefeatReward_MushroomLady.T_icon_item_BossDefeatReward_MushroomLady",
+          "SubPathString": ""
+        }
+      },
+      "BossDefeatReward_WhiteDeer_Dark": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_icon_item_BossDefeatReward_WhiteDeer_Dark.T_icon_item_BossDefeatReward_WhiteDeer_Dark",
+          "SubPathString": ""
+        }
+      },
+      "BossDefeatReward_RockBeast_Ice": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_icon_item_BossDefeatReward_RockBeast_Ice.T_icon_item_BossDefeatReward_RockBeast_Ice",
+          "SubPathString": ""
+        }
+      },
+      "BossDefeatReward_LotusDragon": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_icon_item_BossDefeatReward_LotusDragon.T_icon_item_BossDefeatReward_LotusDragon",
+          "SubPathString": ""
+        }
+      },
+      "BossDefeatReward_FoxExorcist": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_icon_item_BossDefeatReward_FoxExorcist.T_icon_item_BossDefeatReward_FoxExorcist",
+          "SubPathString": ""
+        }
+      },
+      "BossDefeatReward_ThunderFluffyBird": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_icon_item_BossDefeatReward_ThunderFluffyBird.T_icon_item_BossDefeatReward_ThunderFluffyBird",
+          "SubPathString": ""
+        }
+      },
+      "BossDefeatReward_ElecLizard": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_icon_item_BossDefeatReward_ElecLizard.T_icon_item_BossDefeatReward_ElecLizard",
+          "SubPathString": ""
+        }
+      },
+      "BossDefeatReward_ElecSnail": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_icon_item_BossDefeatReward_ElecSnail.T_icon_item_BossDefeatReward_ElecSnail",
+          "SubPathString": ""
+        }
+      },
+      "BossDefeatReward_GhostDragon": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_icon_item_BossDefeatReward_GhostDragon.T_icon_item_BossDefeatReward_GhostDragon",
+          "SubPathString": ""
+        }
+      },
+      "BossDefeatReward_LilyQueen": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_icon_item_BossDefeatReward_LilyQueen.T_icon_item_BossDefeatReward_LilyQueen",
+          "SubPathString": ""
+        }
+      },
+      "BossDefeatReward_ElecPanda": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_icon_item_BossDefeatReward_ElecPanda.T_icon_item_BossDefeatReward_ElecPanda",
+          "SubPathString": ""
+        }
+      },
+      "BossDefeatReward_GrassGolem_Dark": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_icon_item_BossDefeatReward_GrassGolem_Dark.T_icon_item_BossDefeatReward_GrassGolem_Dark",
+          "SubPathString": ""
+        }
+      },
+      "BossDefeatReward_Manticore": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_icon_item_BossDefeatReward_Manticore.T_icon_item_BossDefeatReward_Manticore",
+          "SubPathString": ""
+        }
+      },
+      "BossDefeatReward_FlameBuffalo": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_icon_item_BossDefeatReward_FlameBuffalo.T_icon_item_BossDefeatReward_FlameBuffalo",
+          "SubPathString": ""
+        }
+      },
+      "BossDefeatReward_IceFox": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_icon_item_BossDefeatReward_IceFox.T_icon_item_BossDefeatReward_IceFox",
+          "SubPathString": ""
+        }
+      },
+      "BossDefeatReward_FoxMage": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_icon_item_BossDefeatReward_FoxMage.T_icon_item_BossDefeatReward_FoxMage",
+          "SubPathString": ""
+        }
+      },
+      "BossDefeatReward_CubeTurtle_Neutral": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_icon_item_BossDefeatReward_CubeTurtle_Neutral.T_icon_item_BossDefeatReward_CubeTurtle_Neutral",
+          "SubPathString": ""
+        }
+      },
+      "BossDefeatReward_MoonChild": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_icon_item_BossDefeatReward_MoonChild.T_icon_item_BossDefeatReward_MoonChild",
+          "SubPathString": ""
+        }
+      },
+      "BossDefeatReward_ScorpionMan_Electric": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_icon_item_BossDefeatReward_ScorpionMan_Electric.T_icon_item_BossDefeatReward_ScorpionMan_Electric",
+          "SubPathString": ""
+        }
+      },
+      "BossDefeatReward_RockBeast": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_icon_item_BossDefeatReward_RockBeast.T_icon_item_BossDefeatReward_RockBeast",
+          "SubPathString": ""
+        }
+      },
+      "BossDefeatReward_VolcanoDragon": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_icon_item_BossDefeatReward_VolcanoDragon.T_icon_item_BossDefeatReward_VolcanoDragon",
+          "SubPathString": ""
+        }
+      },
+      "BossDefeatReward_CactusDoll": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_icon_item_BossDefeatReward_CactusDoll.T_icon_item_BossDefeatReward_CactusDoll",
+          "SubPathString": ""
+        }
+      },
+      "SkyBowArrow": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Ammo_SkyBowArrow.T_itemicon_Ammo_SkyBowArrow",
+          "SubPathString": ""
+        }
+      },
+      "Meat_SwordCutlassFish": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Food_Meat_SwordCutlassFish.T_itemicon_Food_Meat_SwordCutlassFish",
+          "SubPathString": ""
+        }
+      },
+      "HeadEquip048": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Armor_HeadEquip048.T_itemicon_Armor_HeadEquip048",
+          "SubPathString": ""
+        }
+      },
+      "HeadEquip049": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Armor_HeadEquip049.T_itemicon_Armor_HeadEquip049",
+          "SubPathString": ""
+        }
+      },
+      "HeadEquip050": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Armor_HeadEquip050.T_itemicon_Armor_HeadEquip050",
+          "SubPathString": ""
+        }
+      },
+      "HeadEquip051": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Armor_HeadEquip051.T_itemicon_Armor_HeadEquip051",
+          "SubPathString": ""
+        }
+      },
+      "HeadEquip052": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Armor_HeadEquip052.T_itemicon_Armor_HeadEquip052",
+          "SubPathString": ""
+        }
+      },
+      "HeadEquip053": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Armor_HeadEquip053.T_itemicon_Armor_HeadEquip053",
+          "SubPathString": ""
+        }
+      },
+      "HeadEquip054": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Armor_HeadEquip054.T_itemicon_Armor_HeadEquip054",
+          "SubPathString": ""
+        }
+      },
+      "HeadEquip055": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Armor_HeadEquip055.T_itemicon_Armor_HeadEquip055",
+          "SubPathString": ""
+        }
+      },
+      "HeadEquip056": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Armor_HeadEquip056.T_itemicon_Armor_HeadEquip056",
+          "SubPathString": ""
+        }
+      },
+      "HeadEquip057": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Armor_HeadEquip057.T_itemicon_Armor_HeadEquip057",
+          "SubPathString": ""
+        }
+      },
+      "HeadEquip058": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Armor_HeadEquip058.T_itemicon_Armor_HeadEquip058",
+          "SubPathString": ""
+        }
+      },
+      "HeadEquip059": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Armor_HeadEquip059.T_itemicon_Armor_HeadEquip059",
+          "SubPathString": ""
+        }
+      },
+      "HeadEquip060": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Armor_HeadEquip060.T_itemicon_Armor_HeadEquip060",
+          "SubPathString": ""
+        }
+      },
+      "HeadEquip061": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Armor_HeadEquip061.T_itemicon_Armor_HeadEquip061",
+          "SubPathString": ""
+        }
+      },
+      "HeadEquip062": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Armor_HeadEquip062.T_itemicon_Armor_HeadEquip062",
+          "SubPathString": ""
+        }
+      },
+      "PalEgg_MutationPal": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Material_PalEgg_MutationPal.T_itemicon_Material_PalEgg_MutationPal",
+          "SubPathString": ""
+        }
+      },
+      "SkyislandIngot": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Material_SkyislandIngot.T_itemicon_Material_SkyislandIngot",
+          "SubPathString": ""
+        }
+      },
+      "WorldTreeIngot": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Material_WorldTreeIngot.T_itemicon_Material_WorldTreeIngot",
+          "SubPathString": ""
+        }
+      },
+      "PalAwakening_Water": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Consume_PalAwakening_Water.T_itemicon_Consume_PalAwakening_Water",
+          "SubPathString": ""
+        }
+      },
+      "PalAwakening_Electric": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Consume_PalAwakening_Electric.T_itemicon_Consume_PalAwakening_Electric",
+          "SubPathString": ""
+        }
+      },
+      "PalAwakening_Ground": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Consume_PalAwakening_Ground.T_itemicon_Consume_PalAwakening_Ground",
+          "SubPathString": ""
+        }
+      },
+      "PalAwakening_Grass": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Consume_PalAwakening_Grass.T_itemicon_Consume_PalAwakening_Grass",
+          "SubPathString": ""
+        }
+      },
+      "PalAwakening_Fire": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Consume_PalAwakening_Fire.T_itemicon_Consume_PalAwakening_Fire",
+          "SubPathString": ""
+        }
+      },
+      "PalAwakening_Ice": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Consume_PalAwakening_Ice.T_itemicon_Consume_PalAwakening_Ice",
+          "SubPathString": ""
+        }
+      },
+      "PalAwakening_Dragon": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Consume_PalAwakening_Dragon.T_itemicon_Consume_PalAwakening_Dragon",
+          "SubPathString": ""
+        }
+      },
+      "PalAwakening_Dark": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Consume_PalAwakening_Dark.T_itemicon_Consume_PalAwakening_Dark",
+          "SubPathString": ""
+        }
+      },
+      "PalAwakening_Neutral": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Consume_PalAwakening_Neutral.T_itemicon_Consume_PalAwakening_Neutral",
+          "SubPathString": ""
+        }
+      },
+      "PalAwakening_Material_Water": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_PalAwakening_Material_Water.T_itemicon_PalAwakening_Material_Water",
+          "SubPathString": ""
+        }
+      },
+      "PalAwakening_Material_Electric": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_PalAwakening_Material_Electric.T_itemicon_PalAwakening_Material_Electric",
+          "SubPathString": ""
+        }
+      },
+      "PalAwakening_Material_Ground": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_PalAwakening_Material_Ground.T_itemicon_PalAwakening_Material_Ground",
+          "SubPathString": ""
+        }
+      },
+      "PalAwakening_Material_Grass": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_PalAwakening_Material_Grass.T_itemicon_PalAwakening_Material_Grass",
+          "SubPathString": ""
+        }
+      },
+      "PalAwakening_Material_Fire": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_PalAwakening_Material_Fire.T_itemicon_PalAwakening_Material_Fire",
+          "SubPathString": ""
+        }
+      },
+      "PalAwakening_Material_Ice": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_PalAwakening_Material_Ice.T_itemicon_PalAwakening_Material_Ice",
+          "SubPathString": ""
+        }
+      },
+      "PalAwakening_Material_Dragon": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_PalAwakening_Material_Dragon.T_itemicon_PalAwakening_Material_Dragon",
+          "SubPathString": ""
+        }
+      },
+      "PalAwakening_Material_Dark": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_PalAwakening_Material_Dark.T_itemicon_PalAwakening_Material_Dark",
+          "SubPathString": ""
+        }
+      },
+      "PalAwakening_Material_Neutral": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Material_PalAwakening_Material_Neutral.T_itemicon_Material_PalAwakening_Material_Neutral",
+          "SubPathString": ""
+        }
+      },
+      "AncientArmor": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Armor_AncientArmor.T_itemicon_Armor_AncientArmor",
+          "SubPathString": ""
+        }
+      },
+      "AncientArmorHeat": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Armor_AncientArmorHeat.T_itemicon_Armor_AncientArmorHeat",
+          "SubPathString": ""
+        }
+      },
+      "AncientArmorCold": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Armor_AncientArmorCold.T_itemicon_Armor_AncientArmorCold",
+          "SubPathString": ""
+        }
+      },
+      "AncientArmorWeight": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Armor_AncientArmorWeight.T_itemicon_Armor_AncientArmorWeight",
+          "SubPathString": ""
+        }
+      },
+      "AncientHelmet": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Armor_AncientHelmet.T_itemicon_Armor_AncientHelmet",
+          "SubPathString": ""
+        }
+      },
+      "PalSphere_Ancient_1": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_PalSphere_Ancient_1.T_itemicon_PalSphere_Ancient_1",
+          "SubPathString": ""
+        }
+      },
+      "PalSphere_Ancient_2": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_PalSphere_Ancient_2.T_itemicon_PalSphere_Ancient_2",
+          "SubPathString": ""
+        }
+      },
+      "Cake02": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_food_Cake02.T_itemicon_food_Cake02",
+          "SubPathString": ""
+        }
+      },
+      "Cake03": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_food_Cake03.T_itemicon_food_Cake03",
+          "SubPathString": ""
+        }
+      },
+      "Cake04": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_food_Cake04.T_itemicon_food_Cake04",
+          "SubPathString": ""
+        }
+      },
+      "Cake05": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_food_Cake05.T_itemicon_food_Cake05",
+          "SubPathString": ""
+        }
+      },
+      "Blueprint_WhaleWhistle": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Blueprint_WhaleWhistle.T_itemicon_Blueprint_WhaleWhistle",
+          "SubPathString": ""
+        }
+      },
+      "Processed_Wood": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Material_Processed_Wood.T_itemicon_Material_Processed_Wood",
+          "SubPathString": ""
+        }
+      },
+      "HighGrade_Processed_Wood": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Material_HighGrade_Processed_Wood.T_itemicon_Material_HighGrade_Processed_Wood",
+          "SubPathString": ""
+        }
+      },
+      "UnlockEquipmentSlot_Weapon_01": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Accessory_UnlockEquipmentSlot_Weapon_01.T_itemicon_Accessory_UnlockEquipmentSlot_Weapon_01",
+          "SubPathString": ""
+        }
+      },
+      "WidePenetrateShotgunBullet": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Ammo_WidePenetrateShotgunBullet.T_itemicon_Ammo_WidePenetrateShotgunBullet",
+          "SubPathString": ""
+        }
+      },
+      "ElectricArcAssaultRifleBullet": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Ammo_ElectricArcAssaultRifleBullet.T_itemicon_Ammo_ElectricArcAssaultRifleBullet",
+          "SubPathString": ""
+        }
+      },
+      "BeamLauncherBullet": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Ammo_BeamLauncherBullet.T_itemicon_Ammo_BeamLauncherBullet",
+          "SubPathString": ""
+        }
+      },
+      "Accessory_HCMW_1": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Accessory_HCMW_1.T_itemicon_Accessory_HCMW_1",
+          "SubPathString": ""
+        }
+      },
+      "Accessory_HCHP_1": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Accessory_HCHP_1.T_itemicon_Accessory_HCHP_1",
+          "SubPathString": ""
+        }
+      },
+      "UniqueMaterial_FlowerPrince": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Material_UniqueMaterial_FlowerPrince.T_itemicon_Material_UniqueMaterial_FlowerPrince",
+          "SubPathString": ""
+        }
+      },
+      "UniqueMaterial_Mothman": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Material_UniqueMaterial_Mothman.T_itemicon_Material_UniqueMaterial_Mothman",
+          "SubPathString": ""
+        }
+      },
+      "Accessory_ExplosionResist": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Accessory_ExplosionResist.T_itemicon_Accessory_ExplosionResist",
+          "SubPathString": ""
+        }
+      },
+      "Accessory_DFHP_1": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Accessory_DFHP_1.T_itemicon_Accessory_DFHP_1",
+          "SubPathString": ""
+        }
+      },
+      "Accessory_WKMC_1": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Accessory_WKMC_1.T_itemicon_Accessory_WKMC_1",
+          "SubPathString": ""
+        }
+      },
+      "Otomo_ATNormal_ElementBoost_1": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Accessory_Otomo_ATNormal_ElementBoost_1.T_itemicon_Accessory_Otomo_ATNormal_ElementBoost_1",
+          "SubPathString": ""
+        }
+      },
+      "Otomo_ATFire_ElementBoost_1": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Accessory_Otomo_ATFire_ElementBoost_1.T_itemicon_Accessory_Otomo_ATFire_ElementBoost_1",
+          "SubPathString": ""
+        }
+      },
+      "Otomo_ATWater_ElementBoost_1": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Accessory_Otomo_ATWater_ElementBoost_1.T_itemicon_Accessory_Otomo_ATWater_ElementBoost_1",
+          "SubPathString": ""
+        }
+      },
+      "Otomo_ATElectricity_ElementBoost_1": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Accessory_Otomo_ATElectricity_ElementBoost_1.T_itemicon_Accessory_Otomo_ATElectricity_ElementBoost_1",
+          "SubPathString": ""
+        }
+      },
+      "Otomo_ATLeaf_ElementBoost_1": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Accessory_Otomo_ATLeaf_ElementBoost_1.T_itemicon_Accessory_Otomo_ATLeaf_ElementBoost_1",
+          "SubPathString": ""
+        }
+      },
+      "Otomo_ATIce_ElementBoost_1": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Accessory_Otomo_ATIce_ElementBoost_1.T_itemicon_Accessory_Otomo_ATIce_ElementBoost_1",
+          "SubPathString": ""
+        }
+      },
+      "Otomo_ATEarth_ElementBoost_1": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Accessory_Otomo_ATEarth_ElementBoost_1.T_itemicon_Accessory_Otomo_ATEarth_ElementBoost_1",
+          "SubPathString": ""
+        }
+      },
+      "Otomo_ATDark_ElementBoost_1": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Accessory_Otomo_ATDark_ElementBoost_1.T_itemicon_Accessory_Otomo_ATDark_ElementBoost_1",
+          "SubPathString": ""
+        }
+      },
+      "Otomo_ATDragon_ElementBoost_1": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Accessory_Otomo_ATDragon_ElementBoost_1.T_itemicon_Accessory_Otomo_ATDragon_ElementBoost_1",
+          "SubPathString": ""
+        }
+      },
+      "Accessory_NonkChecker_1": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Accessory_NonkChecker_1.T_itemicon_Accessory_NonkChecker_1",
+          "SubPathString": ""
+        }
+      },
+      "Accessory_JumpAir_1": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Accessory_JumpAir_1.T_itemicon_Accessory_JumpAir_1",
+          "SubPathString": ""
+        }
+      },
+      "Accessory_JumpAir_2": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Accessory_JumpAir_2.T_itemicon_Accessory_JumpAir_2",
+          "SubPathString": ""
+        }
+      },
+      "Accessory_SuperJumpAir_1": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Accessory_SuperJumpAir_1.T_itemicon_Accessory_SuperJumpAir_1",
+          "SubPathString": ""
+        }
+      },
+      "Accessory_SuperJumpAir_2": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Accessory_SuperJumpAir_2.T_itemicon_Accessory_SuperJumpAir_2",
+          "SubPathString": ""
+        }
+      },
+      "Otomo_DFNormal_ElementBoost_1": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Accessory_Otomo_DFNormal_ElementBoost_1.T_itemicon_Accessory_Otomo_DFNormal_ElementBoost_1",
+          "SubPathString": ""
+        }
+      },
+      "Otomo_DFFire_ElementBoost_1": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Accessory_Otomo_DFFire_ElementBoost_1.T_itemicon_Accessory_Otomo_DFFire_ElementBoost_1",
+          "SubPathString": ""
+        }
+      },
+      "Otomo_DFWater_ElementBoost_1": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Accessory_Otomo_DFWater_ElementBoost_1.T_itemicon_Accessory_Otomo_DFWater_ElementBoost_1",
+          "SubPathString": ""
+        }
+      },
+      "Otomo_DFElectricity_ElementBoost_1": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Accessory_Otomo_DFElectricity_ElementBoost_1.T_itemicon_Accessory_Otomo_DFElectricity_ElementBoost_1",
+          "SubPathString": ""
+        }
+      },
+      "Otomo_DFLeaf_ElementBoost_1": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Accessory_Otomo_DFLeaf_ElementBoost_1.T_itemicon_Accessory_Otomo_DFLeaf_ElementBoost_1",
+          "SubPathString": ""
+        }
+      },
+      "Otomo_DFIce_ElementBoost_1": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Accessory_Otomo_DFIce_ElementBoost_1.T_itemicon_Accessory_Otomo_DFIce_ElementBoost_1",
+          "SubPathString": ""
+        }
+      },
+      "Otomo_DFEarth_ElementBoost_1": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Accessory_Otomo_DFEarth_ElementBoost_1.T_itemicon_Accessory_Otomo_DFEarth_ElementBoost_1",
+          "SubPathString": ""
+        }
+      },
+      "Otomo_DFDark_ElementBoost_1": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Accessory_Otomo_DFDark_ElementBoost_1.T_itemicon_Accessory_Otomo_DFDark_ElementBoost_1",
+          "SubPathString": ""
+        }
+      },
+      "Otomo_DFDragon_ElementBoost_1": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Accessory_Otomo_DFDragon_ElementBoost_1.T_itemicon_Accessory_Otomo_DFDragon_ElementBoost_1",
+          "SubPathString": ""
+        }
+      },
+      "Accessory_HeatFire_1": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Accessory_HeatFire_1.T_itemicon_Accessory_HeatFire_1",
+          "SubPathString": ""
+        }
+      },
+      "Accessory_ColdIce_1": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Accessory_ColdIce_1.T_itemicon_Accessory_ColdIce_1",
+          "SubPathString": ""
+        }
+      },
+      "Accessory_Otomo_Fire_1": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Accessory_Otomo_Fire_1.T_itemicon_Accessory_Otomo_Fire_1",
+          "SubPathString": ""
+        }
+      },
+      "Accessory_Otomo_Water_1": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Accessory_Otomo_Water_1.T_itemicon_Accessory_Otomo_Water_1",
+          "SubPathString": ""
+        }
+      },
+      "Accessory_Otomo_Electricity_1": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Accessory_Otomo_Electricity_1.T_itemicon_Accessory_Otomo_Electricity_1",
+          "SubPathString": ""
+        }
+      },
+      "Accessory_Otomo_Earth_1": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Accessory_Otomo_Earth_1.T_itemicon_Accessory_Otomo_Earth_1",
+          "SubPathString": ""
+        }
+      },
+      "Accessory_Otomo_Leaf_1": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Accessory_Otomo_Leaf_1.T_itemicon_Accessory_Otomo_Leaf_1",
+          "SubPathString": ""
+        }
+      },
+      "Accessory_Otomo_Dark_1": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Accessory_Otomo_Dark_1.T_itemicon_Accessory_Otomo_Dark_1",
+          "SubPathString": ""
+        }
+      },
+      "Accessory_Otomo_Dargon_1": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Accessory_Otomo_Dargon_1.T_itemicon_Accessory_Otomo_Dargon_1",
+          "SubPathString": ""
+        }
+      },
+      "Accessory_Otomo_Ice_1": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Accessory_Otomo_Ice_1.T_itemicon_Accessory_Otomo_Ice_1",
+          "SubPathString": ""
+        }
+      },
+      "Accessory_Otomo_Fire_2": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Accessory_Otomo_Fire_2.T_itemicon_Accessory_Otomo_Fire_2",
+          "SubPathString": ""
+        }
+      },
+      "Otomo_PalConfidence_Increase_1": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Accessory_Otomo_PalConfidence_Increase_1.T_itemicon_Accessory_Otomo_PalConfidence_Increase_1",
+          "SubPathString": ""
+        }
+      },
+      "Accessory_Avoid_1": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Accessory_Accessory_Avoid_1.T_itemicon_Accessory_Accessory_Avoid_1",
+          "SubPathString": ""
+        }
+      },
+      "UnlockEquipmentSlot_Weapon_02": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Accessory_UnlockEquipmentSlot_Weapon_02.T_itemicon_Accessory_UnlockEquipmentSlot_Weapon_02",
+          "SubPathString": ""
+        }
+      },
+      "SkySubmachineGunBullet": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Ammo_SkySubmachineGunBullet.T_itemicon_Ammo_SkySubmachineGunBullet",
+          "SubPathString": ""
+        }
+      },
+      "SkyShotgunBullet": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Ammo_SkyShotgunBullet.T_itemicon_Ammo_SkyShotgunBullet",
+          "SubPathString": ""
+        }
+      },
+      "SkyAssaultRifleBullet": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Ammo_SkyAssaultRifleBullet.T_itemicon_Ammo_SkyAssaultRifleBullet",
+          "SubPathString": ""
+        }
+      },
+      "SkyGrenadeLauncherBullet": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Ammo_SkyGrenadeLauncherBullet.T_itemicon_Ammo_SkyGrenadeLauncherBullet",
+          "SubPathString": ""
+        }
+      },
+      "Wood_Ancient": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Material_Wood_Ancient.T_itemicon_Material_Wood_Ancient",
+          "SubPathString": ""
+        }
+      },
+      "Lava_Ancient": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Material_Lava_Ancient.T_itemicon_Material_Lava_Ancient",
+          "SubPathString": ""
+        }
+      },
+      "BeastBone_Ancient": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_itemicon_Material_BeastBone_Ancient.T_itemicon_Material_BeastBone_Ancient",
+          "SubPathString": ""
+        }
+      },
+      "BossDefeatReward_DomeArmorDragon": {
+        "Icon": {
+          "AssetPathName": "/Game/Others/InventoryItemIcon/Texture/T_icon_item_BossDefeatReward_DomeArmorDragon.T_icon_item_BossDefeatReward_DomeArmorDragon",
           "SubPathString": ""
         }
       }

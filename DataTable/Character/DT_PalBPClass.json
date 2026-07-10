@@ -1712,8 +1712,8 @@
       },
       "BOSS_BrownRabbit": {
         "BPClass": {
-          "AssetPathName": "None",
-          "SubPathString": null
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/BrownRabbit/BP_BrownRabbit_BOSS.BP_BrownRabbit_BOSS_C",
+          "SubPathString": ""
         }
       },
       "FeatherOstrich": {
@@ -2570,8 +2570,8 @@
       },
       "BOSS_ThunderFluffyBird": {
         "BPClass": {
-          "AssetPathName": "None",
-          "SubPathString": null
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/ThunderFluffyBird/BP_ThunderFluffyBird_BOSS.BP_ThunderFluffyBird_BOSS_C",
+          "SubPathString": ""
         }
       },
       "MoonChild": {
@@ -2594,14 +2594,14 @@
       },
       "SnakeGirl": {
         "BPClass": {
-          "AssetPathName": "None",
-          "SubPathString": null
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/SnakeGirl/BP_SnakeGirl.BP_SnakeGirl_C",
+          "SubPathString": ""
         }
       },
       "BOSS_SnakeGirl": {
         "BPClass": {
-          "AssetPathName": "None",
-          "SubPathString": null
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/SnakeGirl/BP_SnakeGirl_BOSS.BP_SnakeGirl_BOSS_C",
+          "SubPathString": ""
         }
       },
       "GhostAnglerfish": {
@@ -3728,8 +3728,8 @@
       },
       "BOSS_SmallYeti": {
         "BPClass": {
-          "AssetPathName": "None",
-          "SubPathString": null
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/SmallYeti/BP_SmallYeti_BOSS.BP_SmallYeti_BOSS_C",
+          "SubPathString": ""
         }
       },
       "IceCrocodile": {
@@ -3758,14 +3758,14 @@
       },
       "MushroomLady": {
         "BPClass": {
-          "AssetPathName": "None",
-          "SubPathString": null
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/MushroomLady/BP_MushroomLady.BP_MushroomLady_C",
+          "SubPathString": ""
         }
       },
       "BOSS_MushroomLady": {
         "BPClass": {
-          "AssetPathName": "None",
-          "SubPathString": null
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/MushroomLady/BP_MushroomLady_BOSS.BP_MushroomLady_BOSS_C",
+          "SubPathString": ""
         }
       },
       "StuffedShark": {
@@ -3782,14 +3782,14 @@
       },
       "FoxExorcist": {
         "BPClass": {
-          "AssetPathName": "None",
-          "SubPathString": null
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/FoxExorcist/BP_FoxExorcist.BP_FoxExorcist_C",
+          "SubPathString": ""
         }
       },
       "BOSS_FoxExorcist": {
         "BPClass": {
-          "AssetPathName": "None",
-          "SubPathString": null
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/FoxExorcist/BP_FoxExorcist_BOSS.BP_FoxExorcist_BOSS_C",
+          "SubPathString": ""
         }
       },
       "IceSeal": {
@@ -3806,62 +3806,62 @@
       },
       "CloverFairy": {
         "BPClass": {
-          "AssetPathName": "None",
-          "SubPathString": null
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/CloverFairy/BP_CloverFairy.BP_CloverFairy_C",
+          "SubPathString": ""
         }
       },
       "BOSS_CloverFairy": {
         "BPClass": {
-          "AssetPathName": "None",
-          "SubPathString": null
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/CloverFairy/BP_CloverFairy_BOSS.BP_CloverFairy_BOSS_C",
+          "SubPathString": ""
         }
       },
       "ElecPomeranian": {
         "BPClass": {
-          "AssetPathName": "None",
-          "SubPathString": null
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/ElecPomeranian/BP_ElecPomeranian.BP_ElecPomeranian_C",
+          "SubPathString": ""
         }
       },
       "BOSS_ElecPomeranian": {
         "BPClass": {
-          "AssetPathName": "None",
-          "SubPathString": null
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/ElecPomeranian/BP_ElecPomeranian_BOSS.BP_ElecPomeranian_BOSS_C",
+          "SubPathString": ""
         }
       },
       "GhostBlackCat": {
         "BPClass": {
-          "AssetPathName": "None",
-          "SubPathString": null
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/GhostBlackCat/BP_GhostBlackCat.BP_GhostBlackCat_C",
+          "SubPathString": ""
         }
       },
       "BOSS_GhostBlackCat": {
         "BPClass": {
-          "AssetPathName": "None",
-          "SubPathString": null
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/GhostBlackCat/BP_GhostBlackCat_BOSS.BP_GhostBlackCat_BOSS_C",
+          "SubPathString": ""
         }
       },
       "ThiefBird": {
         "BPClass": {
-          "AssetPathName": "None",
-          "SubPathString": null
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/ThiefBird/BP_ThiefBird.BP_ThiefBird_C",
+          "SubPathString": ""
         }
       },
       "BOSS_ThiefBird": {
         "BPClass": {
-          "AssetPathName": "None",
-          "SubPathString": null
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/ThiefBird/BP_ThiefBird_BOSS.BP_ThiefBird_BOSS_C",
+          "SubPathString": ""
         }
       },
       "OniGhostGirl": {
         "BPClass": {
-          "AssetPathName": "None",
-          "SubPathString": null
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/OniGhostGirl/BP_OniGhostGirl.BP_OniGhostGirl_C",
+          "SubPathString": ""
         }
       },
       "BOSS_OniGhostGirl": {
         "BPClass": {
-          "AssetPathName": "None",
-          "SubPathString": null
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/OniGhostGirl/BP_OniGhostGirl_BOSS.BP_OniGhostGirl_BOSS_C",
+          "SubPathString": ""
         }
       },
       "KingCrab": {
@@ -3908,8 +3908,8 @@
       },
       "BOSS_GrassGolem": {
         "BPClass": {
-          "AssetPathName": "None",
-          "SubPathString": null
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/GrassGolem/BP_GrassGolem_BOSS.BP_GrassGolem_BOSS_C",
+          "SubPathString": ""
         }
       },
       "SnowPeafowl": {
@@ -3924,28 +3924,28 @@
           "SubPathString": ""
         }
       },
-      "PyramidTurtle": {
+      "CubeTurtle": {
         "BPClass": {
-          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/PyramidTurtle/BP_PyramidTurtle.BP_PyramidTurtle_C",
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/CubeTurtle/BP_CubeTurtle.BP_CubeTurtle_C",
           "SubPathString": ""
         }
       },
-      "BOSS_PyramidTurtle": {
+      "BOSS_CubeTurtle": {
         "BPClass": {
-          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/PyramidTurtle/BP_PyramidTurtle_BOSS.BP_PyramidTurtle_BOSS_C",
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/CubeTurtle/BP_CubeTurtle_BOSS.BP_CubeTurtle_BOSS_C",
           "SubPathString": ""
         }
       },
       "LongCat": {
         "BPClass": {
-          "AssetPathName": "None",
-          "SubPathString": null
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/LongCat/BP_LongCat.BP_LongCat_C",
+          "SubPathString": ""
         }
       },
       "BOSS_LongCat": {
         "BPClass": {
-          "AssetPathName": "None",
-          "SubPathString": null
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/LongCat/BP_LongCat_BOSS.BP_LongCat_BOSS_C",
+          "SubPathString": ""
         }
       },
       "JellyfishGhost": {
@@ -3992,8 +3992,8 @@
       },
       "SwordCutlassfish": {
         "BPClass": {
-          "AssetPathName": "None",
-          "SubPathString": null
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/SwordCutlassfish/BP_SwordCutlassfish.BP_SwordCutlassfish_C",
+          "SubPathString": ""
         }
       },
       "BOSS_PoseidonOrca": {
@@ -4004,8 +4004,8 @@
       },
       "BOSS_SwordCutlassfish": {
         "BPClass": {
-          "AssetPathName": "None",
-          "SubPathString": null
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/SwordCutlassfish/BP_SwordCutlassfish_BOSS.BP_SwordCutlassfish_BOSS_C",
+          "SubPathString": ""
         }
       },
       "NPC_Respawn_guide": {
@@ -4683,6 +4683,978 @@
       "BOSS_KingSunFish": {
         "BPClass": {
           "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/KingSunfish/BP_KingSunfish_BOSS.BP_KingSunfish_BOSS_C",
+          "SubPathString": ""
+        }
+      },
+      "SleeveRabbit": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/SleeveRabbit/BP_SleeveRabbit.BP_SleeveRabbit_C",
+          "SubPathString": ""
+        }
+      },
+      "NPC_Negotiator": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/NPC/Normal/BP_NPC_Negotiator.BP_NPC_Negotiator_C",
+          "SubPathString": ""
+        }
+      },
+      "KingSunfish_Thunder": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/KingSunfish/BP_KingSunfish_Thunder.BP_KingSunfish_Thunder_C",
+          "SubPathString": ""
+        }
+      },
+      "BOSS_KingSunfish_Thunder": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/KingSunfish/BP_KingSunfish_Thunder_BOSS.BP_KingSunfish_Thunder_BOSS_C",
+          "SubPathString": ""
+        }
+      },
+      "ElecSnail_Ground": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/ElecSnail/BP_ElecSnail_Ground.BP_ElecSnail_Ground_C",
+          "SubPathString": ""
+        }
+      },
+      "BOSS_ElecSnail_Ground": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/ElecSnail/BP_ElecSnail_Ground_BOSS.BP_ElecSnail_Ground_BOSS_C",
+          "SubPathString": ""
+        }
+      },
+      "Monkey_Fire": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/Monkey/BP_Monkey_Fire.BP_Monkey_Fire_C",
+          "SubPathString": ""
+        }
+      },
+      "BOSS_Monkey_Fire": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/Monkey/BP_Monkey_Fire_BOSS.BP_Monkey_Fire_BOSS_C",
+          "SubPathString": ""
+        }
+      },
+      "ClioneTwins": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/ClioneTwins/BP_ClioneTwins.BP_ClioneTwins_C",
+          "SubPathString": ""
+        }
+      },
+      "BOSS_MonochromeQueen": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/MonochromeQueen/BP_MonochromeQueen_BOSS.BP_MonochromeQueen_BOSS_C",
+          "SubPathString": ""
+        }
+      },
+      "BOSS_ElecLizard": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/ElecLizard/BP_ElecLizard_BOSS.BP_ElecLizard_BOSS_C",
+          "SubPathString": ""
+        }
+      },
+      "BOSS_ClioneTwins": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/ClioneTwins/BP_ClioneTwins_BOSS.BP_ClioneTwins_BOSS_C",
+          "SubPathString": ""
+        }
+      },
+      "BOSS_SleeveRabbit": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/SleeveRabbit/BP_SleeveRabbit_BOSS.BP_SleeveRabbit_BOSS_C",
+          "SubPathString": ""
+        }
+      },
+      "WildlifeSanctuaryDrone": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Machine/WildlifeSanctuaryDrone/BP_WildlifeSanctuaryDrone.BP_WildlifeSanctuaryDrone_C",
+          "SubPathString": ""
+        }
+      },
+      "RedFlowerBird": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/RedFlowerBird/BP_RedFlowerBird.BP_RedFlowerBird_C",
+          "SubPathString": ""
+        }
+      },
+      "DarkFlameFox": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/DarkFlameFox/BP_DarkFlameFox.BP_DarkFlameFox_C",
+          "SubPathString": ""
+        }
+      },
+      "BOSS_RedFlowerBird": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/RedFlowerBird/BP_RedFlowerBird_BOSS.BP_RedFlowerBird_BOSS_C",
+          "SubPathString": ""
+        }
+      },
+      "BOSS_DarkFlameFox": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/DarkFlameFox/BP_DarkFlameFox_BOSS.BP_DarkFlameFox_BOSS_C",
+          "SubPathString": ""
+        }
+      },
+      "SumoDog": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/SumoDog/BP_SumoDog.BP_SumoDog_C",
+          "SubPathString": ""
+        }
+      },
+      "FluffyBird": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/FluffyBird/BP_FluffyBird.BP_FluffyBird_C",
+          "SubPathString": ""
+        }
+      },
+      "VenusFlytrap": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/VenusFlytrap/BP_VenusFlytrap.BP_VenusFlytrap_C",
+          "SubPathString": ""
+        }
+      },
+      "BOSS_SumoDog": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/SumoDog/BP_SumoDog_BOSS.BP_SumoDog_BOSS_C",
+          "SubPathString": ""
+        }
+      },
+      "BOSS_FluffyBird": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/FluffyBird/BP_FluffyBird_BOSS.BP_FluffyBird_BOSS_C",
+          "SubPathString": ""
+        }
+      },
+      "BOSS_VenusFlytrap": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/VenusFlytrap/BP_VenusFlytrap_BOSS.BP_VenusFlytrap_BOSS_C",
+          "SubPathString": ""
+        }
+      },
+      "LanternButler": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/LanternButler/BP_LanternButler.BP_LanternButler_C",
+          "SubPathString": ""
+        }
+      },
+      "BOSS_LanternButler": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/LanternButler/BP_LanternButler_BOSS.BP_LanternButler_BOSS_C",
+          "SubPathString": ""
+        }
+      },
+      "BlueSkyDragon": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/BlueSkyDragon/BP_BlueSkyDragon.BP_BlueSkyDragon_C",
+          "SubPathString": ""
+        }
+      },
+      "GYM_BlueSkyDragon": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/BlueSkyDragon/BP_BlueSkyDragon_GYM.BP_BlueSkyDragon_GYM_C",
+          "SubPathString": ""
+        }
+      },
+      "BOSS_BlueSkyDragon": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/BlueSkyDragon/BP_BlueSkyDragon_BOSS.BP_BlueSkyDragon_BOSS_C",
+          "SubPathString": ""
+        }
+      },
+      "BOSS_KingWhale_otomo": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/KingWhale/BP_KingWhale_BOSS_otomo.BP_KingWhale_BOSS_otomo_C",
+          "SubPathString": ""
+        }
+      },
+      "NPC_Reward_Paldex_v02": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/NPC/Normal/BP_NPC_Reward_Paldex_v02.BP_NPC_Reward_Paldex_v02_C",
+          "SubPathString": ""
+        }
+      },
+      "NPC_Reward_PalCaptureCount_v02": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/NPC/Normal/BP_NPC_Reward_PalCaptureCount_v02.BP_NPC_Reward_PalCaptureCount_v02_C",
+          "SubPathString": ""
+        }
+      },
+      "NPC_Female_Farmer01_v05": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/NPC/Normal/BP_NPC_Female_Farmer01_v05.BP_NPC_Female_Farmer01_v05_C",
+          "SubPathString": ""
+        }
+      },
+      "NPC_Male_Scholar01_v05": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/NPC/Normal/BP_NPC_Male_Scholar01_v05.BP_NPC_Male_Scholar01_v05_C",
+          "SubPathString": ""
+        }
+      },
+      "NPC_Male_Breeder01_v05": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/NPC/Normal/BP_NPC_Male_Breeder01_v05.BP_NPC_Male_Breeder01_v05_C",
+          "SubPathString": ""
+        }
+      },
+      "NPC_Female_Ranger01_v05": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/NPC/Normal/BP_NPC_Female_Ranger01_v05.BP_NPC_Female_Ranger01_v05_C",
+          "SubPathString": ""
+        }
+      },
+      "NPC_Female_Nomad01_v05": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/NPC/Normal/BP_NPC_Female_Nomad01_v05.BP_NPC_Female_Nomad01_v05_C",
+          "SubPathString": ""
+        }
+      },
+      "GhostDragon": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/GhostDragon/BP_GhostDragon.BP_GhostDragon_C",
+          "SubPathString": ""
+        }
+      },
+      "BOSS_GhostDragon": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/GhostDragon/BP_GhostDragon_BOSS.BP_GhostDragon_BOSS_C",
+          "SubPathString": ""
+        }
+      },
+      "FlowerPrince": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/FlowerPrince/BP_FlowerPrince.BP_FlowerPrince_C",
+          "SubPathString": ""
+        }
+      },
+      "WorldTreeDragon": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/WorldTreeDragon/BP_WorldTreeDragon.BP_WorldTreeDragon_C",
+          "SubPathString": ""
+        }
+      },
+      "BOSS_WorldTreeDragon": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/WorldTreeDragon/BP_WorldTreeDragon_BOSS.BP_WorldTreeDragon_BOSS_C",
+          "SubPathString": ""
+        }
+      },
+      "FlowerDoll_Fire": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/FlowerDoll/BP_FlowerDoll_Fire.BP_FlowerDoll_Fire_C",
+          "SubPathString": ""
+        }
+      },
+      "BOSS_FlowerDoll_Fire": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/FlowerDoll/BP_FlowerDoll_Fire_BOSS.BP_FlowerDoll_Fire_BOSS_C",
+          "SubPathString": ""
+        }
+      },
+      "IceSeal_Ground": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/IceSeal/BP_IceSeal_Ground.BP_IceSeal_Ground_C",
+          "SubPathString": ""
+        }
+      },
+      "BOSS_IceSeal_Ground": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/IceSeal/BP_IceSeal_Ground_BOSS.BP_IceSeal_Ground_BOSS_C",
+          "SubPathString": ""
+        }
+      },
+      "CubeTurtle_Neutral": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/CubeTurtle/BP_CubeTurtle_Neutral.BP_CubeTurtle_Neutral_C",
+          "SubPathString": ""
+        }
+      },
+      "BOSS_CubeTurtle_Neutral": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/CubeTurtle/BP_CubeTurtle_Neutral_BOSS.BP_CubeTurtle_Neutral_BOSS_C",
+          "SubPathString": ""
+        }
+      },
+      "SwordCutlassfish_Fire": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/SwordCutlassfish/BP_SwordCutlassfish_Fire.BP_SwordCutlassfish_Fire_C",
+          "SubPathString": ""
+        }
+      },
+      "BOSS_SwordCutlassfish_Fire": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/SwordCutlassfish/BP_SwordCutlassfish_Fire_BOSS.BP_SwordCutlassfish_Fire_BOSS_C",
+          "SubPathString": ""
+        }
+      },
+      "VolcanoDragon_Ice": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/VolcanoDragon/BP_VolcanoDragon_Ice.BP_VolcanoDragon_Ice_C",
+          "SubPathString": ""
+        }
+      },
+      "BOSS_VolcanoDragon_Ice": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/VolcanoDragon/BP_VolcanoDragon_Ice_BOSS.BP_VolcanoDragon_Ice_BOSS_C",
+          "SubPathString": ""
+        }
+      },
+      "WhiteMoth_Neutral": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/WhiteMoth/BP_WhiteMoth_Neutral.BP_WhiteMoth_Neutral_C",
+          "SubPathString": ""
+        }
+      },
+      "BOSS_WhiteMoth_Neutral": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/WhiteMoth/BP_WhiteMoth_Neutral_BOSS.BP_WhiteMoth_Neutral_BOSS_C",
+          "SubPathString": ""
+        }
+      },
+      "WingGolem_Fire": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/WingGolem/BP_WingGolem_Fire.BP_WingGolem_Fire_C",
+          "SubPathString": ""
+        }
+      },
+      "BOSS_WingGolem_Fire": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/WingGolem/BP_WingGolem_Fire_BOSS.BP_WingGolem_Fire_BOSS_C",
+          "SubPathString": ""
+        }
+      },
+      "GrassGolem_Dark": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/GrassGolem/BP_GrassGolem_Dark.BP_GrassGolem_Dark_C",
+          "SubPathString": ""
+        }
+      },
+      "BOSS_GrassGolem_Dark": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/GrassGolem/BP_GrassGolem_Dark_BOSS.BP_GrassGolem_Dark_BOSS_C",
+          "SubPathString": ""
+        }
+      },
+      "WhiteDeer_Dark": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/WhiteDeer/BP_WhiteDeer_Dark.BP_WhiteDeer_Dark_C",
+          "SubPathString": ""
+        }
+      },
+      "BOSS_WhiteDeer_Dark": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/WhiteDeer/BP_WhiteDeer_Dark_BOSS.BP_WhiteDeer_Dark_BOSS_C",
+          "SubPathString": ""
+        }
+      },
+      "GhostDragon_Fire": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/GhostDragon/BP_GhostDragon_Fire.BP_GhostDragon_Fire_C",
+          "SubPathString": ""
+        }
+      },
+      "BOSS_GhostDragon_Fire": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/GhostDragon/BP_GhostDragon_Fire_BOSS.BP_GhostDragon_Fire_BOSS_C",
+          "SubPathString": ""
+        }
+      },
+      "ThunderBird_Ice": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/ThunderBird/BP_ThunderBird_Ice.BP_ThunderBird_Ice_C",
+          "SubPathString": ""
+        }
+      },
+      "BOSS_ThunderBird_Ice": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/ThunderBird/BP_ThunderBird_Ice_BOSS.BP_ThunderBird_Ice_BOSS_C",
+          "SubPathString": ""
+        }
+      },
+      "GYM_WorldTreeDragon": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/WorldTreeDragon/BP_WorldTreeDragon_GYM.BP_WorldTreeDragon_GYM_C",
+          "SubPathString": ""
+        }
+      },
+      "NPC_Male_DTairikuPeople01_v01": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/NPC/Normal/BP_NPC_Male_DTairikuPeople01_v01.BP_NPC_Male_DTairikuPeople01_v01_C",
+          "SubPathString": ""
+        }
+      },
+      "NPC_Female_DTairikuPeople01_v01": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/NPC/Normal/BP_NPC_Female_DTairikuPeople01_v01.BP_NPC_Female_DTairikuPeople01_v01_C",
+          "SubPathString": ""
+        }
+      },
+      "Mothman": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/Mothman/BP_Mothman.BP_Mothman_C",
+          "SubPathString": ""
+        }
+      },
+      "NPC_Female_SurveyGirl01": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/NPC/Normal/BP_NPC_Female_SurveyGirl01.BP_NPC_Female_SurveyGirl01_C",
+          "SubPathString": ""
+        }
+      },
+      "NPC_Female_SurveyGirl02": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/NPC/Normal/BP_NPC_Female_SurveyGirl02.BP_NPC_Female_SurveyGirl02_C",
+          "SubPathString": ""
+        }
+      },
+      "NPC_Female_SurveyGirl03": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/NPC/Normal/BP_NPC_Female_SurveyGirl03.BP_NPC_Female_SurveyGirl03_C",
+          "SubPathString": ""
+        }
+      },
+      "PREDATOR_WhiteShieldDragon_Quest": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/WhiteShieldDragon/BP_WhiteShieldDragon_BOSS_Predator_Quest.BP_WhiteShieldDragon_BOSS_Predator_Quest_C",
+          "SubPathString": ""
+        }
+      },
+      "NPC_Male_StrongOldMan01": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/NPC/Normal/BP_NPC_Male_StrongOldMan01.BP_NPC_Male_StrongOldMan01_C",
+          "SubPathString": ""
+        }
+      },
+      "NPC_Male_StrongOldMan02": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/NPC/Normal/BP_NPC_Male_StrongOldMan02.BP_NPC_Male_StrongOldMan02_C",
+          "SubPathString": ""
+        }
+      },
+      "NPC_Female_SurveyWoman01": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/NPC/Normal/BP_NPC_Female_SurveyWoman01.BP_NPC_Female_SurveyWoman01_C",
+          "SubPathString": ""
+        }
+      },
+      "NPC_Female_SurveyWoman02": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/NPC/Normal/BP_NPC_Female_SurveyWoman02.BP_NPC_Female_SurveyWoman02_C",
+          "SubPathString": ""
+        }
+      },
+      "PREDATOR_FlowerRabbit_Quest": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/FlowerRabbit/BP_FlowerRabbit_Predator_Quest.BP_FlowerRabbit_Predator_Quest_C",
+          "SubPathString": ""
+        }
+      },
+      "GrassMinotaur": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/GrassMinotaur/BP_GrassMinotaur.BP_GrassMinotaur_C",
+          "SubPathString": ""
+        }
+      },
+      "NPC_Male_TenrakuPeople01": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/NPC/Normal/BP_NPC_Male_TenrakuPeople01.BP_NPC_Male_TenrakuPeople01_C",
+          "SubPathString": ""
+        }
+      },
+      "NPC_Female_TenrakuPeople01": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/NPC/Normal/BP_NPC_Female_TenrakuPeople01.BP_NPC_Female_TenrakuPeople01_C",
+          "SubPathString": ""
+        }
+      },
+      "POLICE_ThunderDog": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/ThunderDog/BP_ThunderDog_Police.BP_ThunderDog_Police_C",
+          "SubPathString": ""
+        }
+      },
+      "POLICE_HawkBird": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/HawkBird/BP_HawkBird_Police.BP_HawkBird_Police_C",
+          "SubPathString": ""
+        }
+      },
+      "GrassMinotaur_Ice": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/GrassMinotaur/BP_GrassMinotaur_Ice.BP_GrassMinotaur_Ice_C",
+          "SubPathString": ""
+        }
+      },
+      "BOSS_GrassMinotaur": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/GrassMinotaur/BP_GrassMinotaur_BOSS.BP_GrassMinotaur_BOSS_C",
+          "SubPathString": ""
+        }
+      },
+      "BOSS_GrassMinotaur_Ice": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/GrassMinotaur/BP_GrassMinotaur_Ice_BOSS.BP_GrassMinotaur_Ice_BOSS_C",
+          "SubPathString": ""
+        }
+      },
+      "BOSS_Mothman": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/Mothman/BP_Mothman_BOSS.BP_Mothman_BOSS_C",
+          "SubPathString": ""
+        }
+      },
+      "NPC_Male_SurveyMan01": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/NPC/Normal/BP_NPC_Male_SurveyMan01.BP_NPC_Male_SurveyMan01_C",
+          "SubPathString": ""
+        }
+      },
+      "NPC_Male_SurveyMan02": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/NPC/Normal/BP_NPC_Male_SurveyMan02.BP_NPC_Male_SurveyMan02_C",
+          "SubPathString": ""
+        }
+      },
+      "NPC_Male_SurveyMan03": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/NPC/Normal/BP_NPC_Male_SurveyMan03.BP_NPC_Male_SurveyMan03_C",
+          "SubPathString": ""
+        }
+      },
+      "DandelionGirl": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/DandelionGirl/BP_DandelionGirl.BP_DandelionGirl_C",
+          "SubPathString": ""
+        }
+      },
+      "BOSS_DandelionGirl": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/DandelionGirl/BP_DandelionGirl_BOSS.BP_DandelionGirl_BOSS_C",
+          "SubPathString": ""
+        }
+      },
+      "NPC_Male_SnowPeople01": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/NPC/Normal/BP_NPC_Male_SnowPeople01.BP_NPC_Male_SnowPeople01_C",
+          "SubPathString": ""
+        }
+      },
+      "NPC_Female_SnowPeople01": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/NPC/Normal/BP_NPC_Female_SnowPeople01.BP_NPC_Female_SnowPeople01_C",
+          "SubPathString": ""
+        }
+      },
+      "PandaGirl": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/PandaGirl/BP_PandaGirl.BP_PandaGirl_C",
+          "SubPathString": ""
+        }
+      },
+      "BOSS_ElecPanda_BossRush": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/ElecPanda/BP_ElecPanda_BossRush.BP_ElecPanda_BossRush_C",
+          "SubPathString": ""
+        }
+      },
+      "BOSS_LilyQueen_BossRush": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/LilyQueen/BP_LilyQueen_BossRush.BP_LilyQueen_BossRush_C",
+          "SubPathString": ""
+        }
+      },
+      "BOSS_ThunderDragonMan_BossRush": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/ThunderDragonMan/BP_ThunderDragonMan_BossRush.BP_ThunderDragonMan_BossRush_C",
+          "SubPathString": ""
+        }
+      },
+      "BOSS_Horus_BossRush": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/Horus/BP_Horus_BossRush.BP_Horus_BossRush_C",
+          "SubPathString": ""
+        }
+      },
+      "BOSS_BlackGriffon_BossRush": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/BlackGriffon/BP_BlackGriffon_BossRush.BP_BlackGriffon_BossRush_C",
+          "SubPathString": ""
+        }
+      },
+      "BOSS_MoonQueen_BossRush": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/MoonQueen/BP_MoonQueen_BossRush.BP_MoonQueen_BossRush_C",
+          "SubPathString": ""
+        }
+      },
+      "BOSS_SnowTigerBeastman_BossRush": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/SnowTigerBeastman/BP_SnowTigerBeastman_BossRush.BP_SnowTigerBeastman_BossRush_C",
+          "SubPathString": ""
+        }
+      },
+      "BOSS_BlueSkyDragon_BossRush": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/BlueSkyDragon/BP_BlueSkyDragon_BossRush.BP_BlueSkyDragon_BossRush_C",
+          "SubPathString": ""
+        }
+      },
+      "BOSS_FlowerPrince": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/FlowerPrince/BP_FlowerPrince_BOSS.BP_FlowerPrince_BOSS_C",
+          "SubPathString": ""
+        }
+      },
+      "LotusDragon": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/LotusDragon/BP_LotusDragon.BP_LotusDragon_C",
+          "SubPathString": ""
+        }
+      },
+      "BOSS_PandaGirl": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/PandaGirl/BP_PandaGirl_BOSS.BP_PandaGirl_BOSS_C",
+          "SubPathString": ""
+        }
+      },
+      "BOSS_LotusDragon": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/LotusDragon/BP_LotusDragon_BOSS.BP_LotusDragon_BOSS_C",
+          "SubPathString": ""
+        }
+      },
+      "KabukiMan": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/KabukiMan/BP_KabukiMan.BP_KabukiMan_C",
+          "SubPathString": ""
+        }
+      },
+      "BOSS_KabukiMan": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/KabukiMan/BP_KabukiMan_BOSS.BP_KabukiMan_BOSS_C",
+          "SubPathString": ""
+        }
+      },
+      "NPC_Male_SorajimaPeople01": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/NPC/Normal/BP_NPC_Male_SorajimaPeople01.BP_NPC_Male_SorajimaPeople01_C",
+          "SubPathString": ""
+        }
+      },
+      "NPC_Female_SorajimaPeople01": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/NPC/Normal/BP_NPC_Female_SorajimaPeople01.BP_NPC_Female_SorajimaPeople01_C",
+          "SubPathString": ""
+        }
+      },
+      "DomeArmorDragon": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/DomeArmorDragon/BP_DomeArmorDragon.BP_DomeArmorDragon_C",
+          "SubPathString": ""
+        }
+      },
+      "NPC_Male_SakurajimaPeople01": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/NPC/Normal/BP_NPC_Male_SakurajimaPeople01.BP_NPC_Male_SakurajimaPeople01_C",
+          "SubPathString": ""
+        }
+      },
+      "NPC_Female_SakurajimaPeople01": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/NPC/Normal/BP_NPC_Female_SakurajimaPeople01.BP_NPC_Female_SakurajimaPeople01_C",
+          "SubPathString": ""
+        }
+      },
+      "SecurityDrone_Field": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Machine/CombatHeli/BP_CombatHeli_Field.BP_CombatHeli_Field_C",
+          "SubPathString": ""
+        }
+      },
+      "BOSS_DomeArmorDragon": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/DomeArmorDragon/BP_DomeArmorDragon_BOSS.BP_DomeArmorDragon_BOSS_C",
+          "SubPathString": ""
+        }
+      },
+      "NPC_Male_WorldTreePeople01": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/NPC/Normal/BP_NPC_Male_WorldTreePeople01.BP_NPC_Male_WorldTreePeople01_C",
+          "SubPathString": ""
+        }
+      },
+      "NPC_Female_WorldTreePeople01": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/NPC/Normal/BP_NPC_Female_WorldTreePeople01.BP_NPC_Female_WorldTreePeople01_C",
+          "SubPathString": ""
+        }
+      },
+      "NPC_Female_Kunoichi01": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/NPC/Normal/BP_NPC_Female_Kunoichi01.BP_NPC_Female_Kunoichi01_C",
+          "SubPathString": ""
+        }
+      },
+      "NPC_Male_Scholar02": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/NPC/Normal/BP_NPC_Male_Scholar02.BP_NPC_Male_Scholar02_C",
+          "SubPathString": ""
+        }
+      },
+      "NPC_Male_Trader01_v04": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/NPC/Normal/BP_NPC_Male_Trader01_v04.BP_NPC_Male_Trader01_v04_C",
+          "SubPathString": ""
+        }
+      },
+      "NPC_Male_Trader01_v05": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/NPC/Normal/BP_NPC_Male_Trader01_v05.BP_NPC_Male_Trader01_v05_C",
+          "SubPathString": ""
+        }
+      },
+      "NPC_Male_Trader01_v06": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/NPC/Normal/BP_NPC_Male_Trader01_v06.BP_NPC_Male_Trader01_v06_C",
+          "SubPathString": ""
+        }
+      },
+      "NPC_Male_Trader01_v07": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/NPC/Normal/BP_NPC_Male_Trader01_v07.BP_NPC_Male_Trader01_v07_C",
+          "SubPathString": ""
+        }
+      },
+      "NPC_Male_Trader01_v08": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/NPC/Normal/BP_NPC_Male_Trader01_v08.BP_NPC_Male_Trader01_v08_C",
+          "SubPathString": ""
+        }
+      },
+      "NPC_Male_Trader01_v09": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/NPC/Normal/BP_NPC_Male_Trader01_v09.BP_NPC_Male_Trader01_v09_C",
+          "SubPathString": ""
+        }
+      },
+      "NPC_Male_Trader01_v10": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/NPC/Normal/BP_NPC_Male_Trader01_v10.BP_NPC_Male_Trader01_v10_C",
+          "SubPathString": ""
+        }
+      },
+      "NPC_Male_Trader01_v11": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/NPC/Normal/BP_NPC_Male_Trader01_v11.BP_NPC_Male_Trader01_v11_C",
+          "SubPathString": ""
+        }
+      },
+      "NPC_Male_Trader01_v12": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/NPC/Normal/BP_NPC_Male_Trader01_v12.BP_NPC_Male_Trader01_v12_C",
+          "SubPathString": ""
+        }
+      },
+      "NPC_Male_Trader01_v13": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/NPC/Normal/BP_NPC_Male_Trader01_v13.BP_NPC_Male_Trader01_v13_C",
+          "SubPathString": ""
+        }
+      },
+      "NPC_Male_Trader01_v14": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/NPC/Normal/BP_NPC_Male_Trader01_v14.BP_NPC_Male_Trader01_v14_C",
+          "SubPathString": ""
+        }
+      },
+      "NPC_Male_Trader01_v15": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/NPC/Normal/BP_NPC_Male_Trader01_v15.BP_NPC_Male_Trader01_v15_C",
+          "SubPathString": ""
+        }
+      },
+      "NPC_Male_Trader01_v16": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/NPC/Normal/BP_NPC_Male_Trader01_v16.BP_NPC_Male_Trader01_v16_C",
+          "SubPathString": ""
+        }
+      },
+      "NPC_Male_Trader01_v17": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/NPC/Normal/BP_NPC_Male_Trader01_v17.BP_NPC_Male_Trader01_v17_C",
+          "SubPathString": ""
+        }
+      },
+      "NPC_Male_Trader01_v18": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/NPC/Normal/BP_NPC_Male_Trader01_v18.BP_NPC_Male_Trader01_v18_C",
+          "SubPathString": ""
+        }
+      },
+      "NPC_Male_Trader01_v19": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/NPC/Normal/BP_NPC_Male_Trader01_v19.BP_NPC_Male_Trader01_v19_C",
+          "SubPathString": ""
+        }
+      },
+      "NPC_Male_Trader01_v20": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/NPC/Normal/BP_NPC_Male_Trader01_v20.BP_NPC_Male_Trader01_v20_C",
+          "SubPathString": ""
+        }
+      },
+      "NPC_Male_Trader01_v21": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/NPC/Normal/BP_NPC_Male_Trader01_v21.BP_NPC_Male_Trader01_v21_C",
+          "SubPathString": ""
+        }
+      },
+      "NPC_Male_Trader01_v22": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/NPC/Normal/BP_NPC_Male_Trader01_v22.BP_NPC_Male_Trader01_v22_C",
+          "SubPathString": ""
+        }
+      },
+      "NPC_Male_Trader01_v23": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/NPC/Normal/BP_NPC_Male_Trader01_v23.BP_NPC_Male_Trader01_v23_C",
+          "SubPathString": ""
+        }
+      },
+      "NPC_Male_Trader01_v24": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/NPC/Normal/BP_NPC_Male_Trader01_v24.BP_NPC_Male_Trader01_v24_C",
+          "SubPathString": ""
+        }
+      },
+      "NPC_Male_Trader01_v25": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/NPC/Normal/BP_NPC_Male_Trader01_v25.BP_NPC_Male_Trader01_v25_C",
+          "SubPathString": ""
+        }
+      },
+      "GYM_WorldTreeDragon_2": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/WorldTreeDragon/BP_WorldTreeDragon_GYM_Hard.BP_WorldTreeDragon_GYM_Hard_C",
+          "SubPathString": ""
+        }
+      },
+      "NPC_Female_SurveyGirl04": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/NPC/Normal/BP_NPC_Female_SurveyGirl04.BP_NPC_Female_SurveyGirl04_C",
+          "SubPathString": ""
+        }
+      },
+      "PREDATOR_Garm_Quest": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/Garm/BP_Garm_BOSS_Predator_Quest.BP_Garm_BOSS_Predator_Quest_C",
+          "SubPathString": ""
+        }
+      },
+      "PREDATOR_PinkLizard_Quest": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/PinkLizard/BP_PinkLizard_BOSS_Predator_Quest.BP_PinkLizard_BOSS_Predator_Quest_C",
+          "SubPathString": ""
+        }
+      },
+      "PREDATOR_Umihebi_Fire_Quest": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/Umihebi/BP_Umihebi_Fire_BOSS_Predator_Quest.BP_Umihebi_Fire_BOSS_Predator_Quest_C",
+          "SubPathString": ""
+        }
+      },
+      "AmaterasuWolf_Dark_Quest_Friend": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/AmaterasuWolf/BP_AmaterasuWolf_Dark_Quest.BP_AmaterasuWolf_Dark_Quest_C",
+          "SubPathString": ""
+        }
+      },
+      "AmaterasuWolf_Dark_Quest_Enemy": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/AmaterasuWolf/BP_AmaterasuWolf_Dark_Quest_Enemy.BP_AmaterasuWolf_Dark_Quest_Enemy_C",
+          "SubPathString": ""
+        }
+      },
+      "NPC_Dungeon_Shop": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/NPC/Shop/BP_NPC_SalesPerson_5.BP_NPC_SalesPerson_5_C",
+          "SubPathString": ""
+        }
+      },
+      "PREDATOR_VolcanoDragon": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/VolcanoDragon/BP_VolcanoDragon_BOSS_Predator.BP_VolcanoDragon_BOSS_Predator_C",
+          "SubPathString": ""
+        }
+      },
+      "PREDATOR_MummyPal": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/MummyPal/BP_MummyPal_BOSS_Predator.BP_MummyPal_BOSS_Predator_C",
+          "SubPathString": ""
+        }
+      },
+      "PREDATOR_Suzaku": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/Suzaku/BP_Suzaku_BOSS_Predator.BP_Suzaku_BOSS_Predator_C",
+          "SubPathString": ""
+        }
+      },
+      "PREDATOR_GrassMammoth_Ice": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/GrassMammoth/BP_GrassMammoth_Ice_BOSS_Predator.BP_GrassMammoth_Ice_BOSS_Predator_C",
+          "SubPathString": ""
+        }
+      },
+      "PREDATOR_RedFlowerBird": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/RedFlowerBird/BP_RedFlowerBird_BOSS_Predator.BP_RedFlowerBird_BOSS_Predator_C",
+          "SubPathString": ""
+        }
+      },
+      "PREDATOR_GrassMinotaur_Ice": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/GrassMinotaur/BP_GrassMinotaur_Ice_BOSS_Predator.BP_GrassMinotaur_Ice_BOSS_Predator_C",
+          "SubPathString": ""
+        }
+      },
+      "PREDATOR_PandaGirl": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/PandaGirl/BP_PandaGirl_BOSS_Predator.BP_PandaGirl_BOSS_Predator_C",
+          "SubPathString": ""
+        }
+      },
+      "PREDATOR_DarkScorpion": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/DarkScorpion/BP_DarkScorpion_BOSS_Predator.BP_DarkScorpion_BOSS_Predator_C",
+          "SubPathString": ""
+        }
+      },
+      "PREDATOR_SnakeGirl": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/SnakeGirl/BP_SnakeGirl_BOSS_Predator.BP_SnakeGirl_BOSS_Predator_C",
+          "SubPathString": ""
+        }
+      },
+      "PREDATOR_MonochromeQueen": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/Monster/PalActorBP/MonochromeQueen/BP_MonochromeQueen_BOSS_Predator.BP_MonochromeQueen_BOSS_Predator_C",
+          "SubPathString": ""
+        }
+      },
+      "NPC_Male_DarkTrader_02": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/NPC/Fat/BP_NPC_DarkTrader_02.BP_NPC_DarkTrader_02_C",
+          "SubPathString": ""
+        }
+      },
+      "NPC_Male_DarkTrader_03": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/NPC/Fat/BP_NPC_DarkTrader_03.BP_NPC_DarkTrader_03_C",
+          "SubPathString": ""
+        }
+      },
+      "NPC_Male_DarkTrader_04": {
+        "BPClass": {
+          "AssetPathName": "/Game/Pal/Blueprint/Character/NPC/Fat/BP_NPC_DarkTrader_04.BP_NPC_DarkTrader_04_C",
           "SubPathString": ""
         }
       }
