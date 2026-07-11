@@ -24,8 +24,8 @@
         "TextData": {
           "Namespace": "DT_MapRespawnPointInfoText",
           "Key": "SpawnPoint_1_Title_TextData",
-          "SourceString": "Colina do Vento Alçante: Planalto do Começo",
-          "LocalizedString": "Colina do Vento Alçante: Planalto do Começo"
+          "SourceString": "Ilha do Vento Alçante: Colina do Começo",
+          "LocalizedString": "Ilha do Vento Alçante: Colina do Começo"
         }
       },
       "SpawnPoint_2": {
@@ -40,8 +40,8 @@
         "TextData": {
           "Namespace": "DT_MapRespawnPointInfoText",
           "Key": "SpawnPoint_2_Title_TextData",
-          "SourceString": "Colina do Vento Alçante: Orla dos Peixes Voadores",
-          "LocalizedString": "Colina do Vento Alçante: Orla dos Peixes Voadores"
+          "SourceString": "Ilha do Vento Alçante: Orla dos Peixes Voadores",
+          "LocalizedString": "Ilha do Vento Alçante: Orla dos Peixes Voadores"
         }
       },
       "SpawnPoint_3": {
@@ -64,8 +64,8 @@
         "TextData": {
           "Namespace": "DT_MapRespawnPointInfoText",
           "Key": "SpawnPoint_4_TextData",
-          "SourceString": "Costa dominada pelos recifes.\r\nPossui uma quantidade mediana de Pals e recursos.\r\nApesar de ser um pouco rochosa, permite ocupar terrenos amplos.",
-          "LocalizedString": "Costa dominada pelos recifes.\r\nPossui uma quantidade mediana de Pals e recursos.\r\nApesar de ser um pouco rochosa, permite ocupar terrenos amplos."
+          "SourceString": "Ilha cortada pela brisa marinha.\r\nDevido à proximidade do vulcão, tem um clima quente e confortável para viver.\r\nTambém oferece fácil acesso às ilhas próximas, servindo de ponto de partida para várias aventuras.",
+          "LocalizedString": "Ilha cortada pela brisa marinha.\r\nDevido à proximidade do vulcão, tem um clima quente e confortável para viver.\r\nTambém oferece fácil acesso às ilhas próximas, servindo de ponto de partida para várias aventuras."
         }
       },
       "SpawnPoint_4_Title": {
@@ -80,32 +80,32 @@
         "TextData": {
           "Namespace": "DT_MapRespawnPointInfoText",
           "Key": "SpawnPoint_5_TextData",
-          "SourceString": "Ilha distante da região principal e sem sinal de pessoas.\r\nComo fica na região setentrional, as temperaturas tendem a ser baixas.\r\nPossui poucos Pals e recursos, sendo difícil viver aqui.",
-          "LocalizedString": "Ilha distante da região principal e sem sinal de pessoas.\r\nComo fica na região setentrional, as temperaturas tendem a ser baixas.\r\nPossui poucos Pals e recursos, sendo difícil viver aqui."
+          "SourceString": "Ilha sem sinal de presença humana.\r\nPobre em recursos naturais,\r\nnão é adequada para estabelecer moradia.",
+          "LocalizedString": "Ilha sem sinal de presença humana.\r\nPobre em recursos naturais,\r\nnão é adequada para estabelecer moradia."
         }
       },
       "SpawnPoint_5_Title": {
         "TextData": {
           "Namespace": "DT_MapRespawnPointInfoText",
           "Key": "SpawnPoint_5_Title_TextData",
-          "SourceString": "Ilha Esquecida",
-          "LocalizedString": "Ilha Esquecida"
+          "SourceString": "Ilha da Quietude",
+          "LocalizedString": "Ilha da Quietude"
         }
       },
       "SpawnPoint_6": {
         "TextData": {
           "Namespace": "DT_MapRespawnPointInfoText",
           "Key": "SpawnPoint_6_TextData",
-          "SourceString": "Ilha assolada pelo vento gélido que sopra da montanha nevada.\r\nO frio noturno é intenso, motivo pelo qual\r\nnem mesmo a população nativa pensa em habitar esta área.",
-          "LocalizedString": "Ilha assolada pelo vento gélido que sopra da montanha nevada.\r\nO frio noturno é intenso, motivo pelo qual\r\nnem mesmo a população nativa pensa em habitar esta área."
+          "SourceString": "Ilha tranquila cercada por árvores e de geografia bastante acidentada.\r\nCom recursos e Pals limitados,\r\nsão poucos os que decidem se fixar aqui.",
+          "LocalizedString": "Ilha tranquila cercada por árvores e de geografia bastante acidentada.\r\nCom recursos e Pals limitados,\r\nsão poucos os que decidem se fixar aqui."
         }
       },
       "SpawnPoint_6_Title": {
         "TextData": {
           "Namespace": "DT_MapRespawnPointInfoText",
           "Key": "SpawnPoint_6_Title_TextData",
-          "SourceString": "Ilha dos Ventos Gélidos",
-          "LocalizedString": "Ilha dos Ventos Gélidos"
+          "SourceString": "Ilha Murmurante",
+          "LocalizedString": "Ilha Murmurante"
         }
       },
       "SpawnPoint_7": {
@@ -128,8 +128,8 @@
         "TextData": {
           "Namespace": "DT_MapRespawnPointInfoText",
           "Key": "SpawnPoint_8_TextData",
-          "SourceString": "Ilha dominada por uma região pantanosa.\r\nA umidade é ideal para se cultivar muitas frutinhas.\r\nTambém permite fácil acesso ao centro da região principal.",
-          "LocalizedString": "Ilha dominada por uma região pantanosa.\r\nA umidade é ideal para se cultivar muitas frutinhas.\r\nTambém permite fácil acesso ao centro da região principal."
+          "SourceString": "Ilha em que se estende uma área pantanosa.\r\nA umidade elevada favorece o crescimento de muitas frutinhas.\r\nÉ habitada por diversas espécies de Pal.",
+          "LocalizedString": "Ilha em que se estende uma área pantanosa.\r\nA umidade elevada favorece o crescimento de muitas frutinhas.\r\nÉ habitada por diversas espécies de Pal."
         }
       },
       "SpawnPoint_8_Title": {
@@ -320,8 +320,8 @@
         "TextData": {
           "Namespace": "DT_MapRespawnPointInfoText",
           "Key": "FTPoint23_TextData",
-          "SourceString": "Planalto do Começo",
-          "LocalizedString": "Planalto do Começo"
+          "SourceString": "Colina do Começo",
+          "LocalizedString": "Colina do Começo"
         }
       },
       "FTPoint24": {
@@ -368,8 +368,8 @@
         "TextData": {
           "Namespace": "DT_MapRespawnPointInfoText",
           "Key": "FTPoint29_TextData",
-          "SourceString": "Domínios do Dragão Trovejante",
-          "LocalizedString": "Domínios do Dragão Trovejante"
+          "SourceString": "Domínios do Mestre Espadachim",
+          "LocalizedString": "Domínios do Mestre Espadachim"
         }
       },
       "FTPoint30": {
@@ -416,8 +416,8 @@
         "TextData": {
           "Namespace": "DT_MapRespawnPointInfoText",
           "Key": "FTPoint35_TextData",
-          "SourceString": "Domínios da Proteção",
-          "LocalizedString": "Domínios da Proteção"
+          "SourceString": "Domínios do Milagre",
+          "LocalizedString": "Domínios do Milagre"
         }
       },
       "FTPoint36": {
@@ -432,8 +432,8 @@
         "TextData": {
           "Namespace": "DT_MapRespawnPointInfoText",
           "Key": "FTPoint37_TextData",
-          "SourceString": "Torre da Associação de Proteção aos Pals: Entrada",
-          "LocalizedString": "Torre da Associação de Proteção aos Pals: Entrada"
+          "SourceString": "Cume da Montanha Congelante",
+          "LocalizedString": "Cume da Montanha Congelante"
         }
       },
       "FTPoint38": {
@@ -472,8 +472,8 @@
         "TextData": {
           "Namespace": "DT_MapRespawnPointInfoText",
           "Key": "FTPoint42_TextData",
-          "SourceString": "Domínios do Exímio Espadachim",
-          "LocalizedString": "Domínios do Exímio Espadachim"
+          "SourceString": "Domínios Escaldantes",
+          "LocalizedString": "Domínios Escaldantes"
         }
       },
       "FTPoint43": {
@@ -488,8 +488,8 @@
         "TextData": {
           "Namespace": "DT_MapRespawnPointInfoText",
           "Key": "FTPoint44_TextData",
-          "SourceString": "Domínios do Dragão Alado",
-          "LocalizedString": "Domínios do Dragão Alado"
+          "SourceString": "Domínios das Cem Labaredas",
+          "LocalizedString": "Domínios das Cem Labaredas"
         }
       },
       "FTPoint45": {
@@ -528,16 +528,16 @@
         "TextData": {
           "Namespace": "DT_MapRespawnPointInfoText",
           "Key": "FTPoint49_TextData",
-          "SourceString": "Ilha Esquecida",
-          "LocalizedString": "Ilha Esquecida"
+          "SourceString": "Ilha da Quietude",
+          "LocalizedString": "Ilha da Quietude"
         }
       },
       "FTPoint50": {
         "TextData": {
           "Namespace": "DT_MapRespawnPointInfoText",
           "Key": "FTPoint50_TextData",
-          "SourceString": "Ilha dos Ventos Gélidos",
-          "LocalizedString": "Ilha dos Ventos Gélidos"
+          "SourceString": "Ilha Murmurante",
+          "LocalizedString": "Ilha Murmurante"
         }
       },
       "FTPoint51": {
@@ -608,8 +608,8 @@
         "TextData": {
           "Namespace": "DT_MapRespawnPointInfoText",
           "Key": "FTPoint59_TextData",
-          "SourceString": "Ilha Esquecida: Ruínas da Igreja",
-          "LocalizedString": "Ilha Esquecida: Ruínas da Igreja"
+          "SourceString": "Ilha da Quietude: Ruínas da Igreja",
+          "LocalizedString": "Ilha da Quietude: Ruínas da Igreja"
         }
       },
       "FTPoint60": {
@@ -792,8 +792,8 @@
         "TextData": {
           "Namespace": "DT_MapRespawnPointInfoText",
           "Key": "FTPoint83_TextData",
-          "SourceString": "Naufrágio do Povo Decaído",
-          "LocalizedString": "Naufrágio do Povo Decaído"
+          "SourceString": "Naufrágio da Terra Decaída",
+          "LocalizedString": "Naufrágio da Terra Decaída"
         }
       },
       "FTPoint84": {
@@ -850,6 +850,758 @@
           "Key": "FTPoint90_TextData",
           "SourceString": "Domínios de Terraria",
           "LocalizedString": "Domínios de Terraria"
+        }
+      },
+      "FTPoint91": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "FTPoint91_TextData",
+          "SourceString": "Praia da Ilha Murmurante",
+          "LocalizedString": "Praia da Ilha Murmurante"
+        }
+      },
+      "FTPoint92": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "FTPoint92_TextData",
+          "SourceString": "Dunas de Anubis",
+          "LocalizedString": "Dunas de Anubis"
+        }
+      },
+      "FTPoint93": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "FTPoint93_TextData",
+          "SourceString": "Precipício dos Bambus Uivantes",
+          "LocalizedString": "Precipício dos Bambus Uivantes"
+        }
+      },
+      "FTPoint94": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "FTPoint94_TextData",
+          "SourceString": "Ladeira dos Bambus Uivantes",
+          "LocalizedString": "Ladeira dos Bambus Uivantes"
+        }
+      },
+      "FTPoint95": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "FTPoint95_TextData",
+          "SourceString": "Vale dos Ventos Uivantes",
+          "LocalizedString": "Vale dos Ventos Uivantes"
+        }
+      },
+      "FTPoint96": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "FTPoint96_TextData",
+          "SourceString": "Costa da Brisa Marítima",
+          "LocalizedString": "Costa da Brisa Marítima"
+        }
+      },
+      "FTPoint97": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "FTPoint97_TextData",
+          "SourceString": "Costa Panorâmica da Nuvem de Poeira",
+          "LocalizedString": "Costa Panorâmica da Nuvem de Poeira"
+        }
+      },
+      "FTPoint98": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "FTPoint98_TextData",
+          "SourceString": "Altar de Invocação de Tormentas",
+          "LocalizedString": "Altar de Invocação de Tormentas"
+        }
+      },
+      "FTPoint99": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "FTPoint99_TextData",
+          "SourceString": "Costa Oculta do Panda da Grama",
+          "LocalizedString": "Costa Oculta do Panda da Grama"
+        }
+      },
+      "FTPoint100": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "FTPoint100_TextData",
+          "SourceString": "Riacho Verdejante",
+          "LocalizedString": "Riacho Verdejante"
+        }
+      },
+      "FTPoint101": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "FTPoint101_TextData",
+          "SourceString": "Costa da Garganta Seca",
+          "LocalizedString": "Costa da Garganta Seca"
+        }
+      },
+      "FTPoint102": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "FTPoint102_TextData",
+          "SourceString": "Confins da Garganta Seca",
+          "LocalizedString": "Confins da Garganta Seca"
+        }
+      },
+      "FTPoint103": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "FTPoint103_TextData",
+          "SourceString": "Espinha do Deserto",
+          "LocalizedString": "Espinha do Deserto"
+        }
+      },
+      "FTPoint104": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "FTPoint104_TextData",
+          "SourceString": "Banco de Areia da Solidão",
+          "LocalizedString": "Banco de Areia da Solidão"
+        }
+      },
+      "FTPoint105": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "FTPoint105_TextData",
+          "SourceString": "Areias Brancas dos Confins",
+          "LocalizedString": "Areias Brancas dos Confins"
+        }
+      },
+      "FTPoint106": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "FTPoint106_TextData",
+          "SourceString": "Corredor para o Mar",
+          "LocalizedString": "Corredor para o Mar"
+        }
+      },
+      "FTPoint107": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "FTPoint107_TextData",
+          "SourceString": "Cabo da Areia Congelante",
+          "LocalizedString": "Cabo da Areia Congelante"
+        }
+      },
+      "FTPoint108": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "FTPoint108_TextData",
+          "SourceString": "Mirante de Espera-Ventos",
+          "LocalizedString": "Mirante de Espera-Ventos"
+        }
+      },
+      "FTPoint109": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "FTPoint109_TextData",
+          "SourceString": "Ponto de Subida N.º 2 do Vulcão Obsidiano",
+          "LocalizedString": "Ponto de Subida N.º 2 do Vulcão Obsidiano"
+        }
+      },
+      "FTPoint110": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "FTPoint110_TextData",
+          "SourceString": "Trilha do Vulcão Obsidiano",
+          "LocalizedString": "Trilha do Vulcão Obsidiano"
+        }
+      },
+      "FTPoint111": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "FTPoint111_TextData",
+          "SourceString": "Dunas Áridas",
+          "LocalizedString": "Dunas Áridas"
+        }
+      },
+      "FTPoint112": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "FTPoint112_TextData",
+          "SourceString": "Estreito das Ondas Ferventes",
+          "LocalizedString": "Estreito das Ondas Ferventes"
+        }
+      },
+      "FTPoint113": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "FTPoint113_TextData",
+          "SourceString": "Cabo Cerúleo da Neve Derretida",
+          "LocalizedString": "Cabo Cerúleo da Neve Derretida"
+        }
+      },
+      "FTPoint114": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "FTPoint114_TextData",
+          "SourceString": "Encosta da Montanha Sagrada",
+          "LocalizedString": "Encosta da Montanha Sagrada"
+        }
+      },
+      "FTPoint115": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "FTPoint115_TextData",
+          "SourceString": "Jardim Esquecido ao Pé do Penhasco",
+          "LocalizedString": "Jardim Esquecido ao Pé do Penhasco"
+        }
+      },
+      "FTPoint116": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "FTPoint116_TextData",
+          "SourceString": "Ilha das Cerejeiras: Costa Oeste",
+          "LocalizedString": "Ilha das Cerejeiras: Costa Oeste"
+        }
+      },
+      "FTPoint117": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "FTPoint117_TextData",
+          "SourceString": "Precipício Carmesim",
+          "LocalizedString": "Precipício Carmesim"
+        }
+      },
+      "FTPoint118": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "FTPoint118_TextData",
+          "SourceString": "Entrada da Chapada",
+          "LocalizedString": "Entrada da Chapada"
+        }
+      },
+      "FTPoint119": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "FTPoint119_TextData",
+          "SourceString": "Rochas Vermelhas Sinuosas",
+          "LocalizedString": "Rochas Vermelhas Sinuosas"
+        }
+      },
+      "FTPoint120": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "FTPoint120_TextData",
+          "SourceString": "Mirante Rubro",
+          "LocalizedString": "Mirante Rubro"
+        }
+      },
+      "FTPoint121": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "FTPoint121_TextData",
+          "SourceString": "Bosque Perdido Carmesim",
+          "LocalizedString": "Bosque Perdido Carmesim"
+        }
+      },
+      "FTPoint122": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "FTPoint122_TextData",
+          "SourceString": "Grande Árvore de Cristal",
+          "LocalizedString": "Grande Árvore de Cristal"
+        }
+      },
+      "FTPoint123": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "FTPoint123_TextData",
+          "SourceString": "Comportas do Ermo",
+          "LocalizedString": "Comportas do Ermo"
+        }
+      },
+      "FTPoint124": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "FTPoint124_TextData",
+          "SourceString": "Colina Panorâmica dos Campos de Petróleo",
+          "LocalizedString": "Colina Panorâmica dos Campos de Petróleo"
+        }
+      },
+      "FTPoint125": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "FTPoint125_TextData",
+          "SourceString": "Penhasco dos Cogumelos Duvidosos",
+          "LocalizedString": "Penhasco dos Cogumelos Duvidosos"
+        }
+      },
+      "FTPoint126": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "FTPoint126_TextData",
+          "SourceString": "Lago da Quietude",
+          "LocalizedString": "Lago da Quietude"
+        }
+      },
+      "FTPoint127": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "FTPoint127_TextData",
+          "SourceString": "Escarpa Cerúlea",
+          "LocalizedString": "Escarpa Cerúlea"
+        }
+      },
+      "FTPoint128": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "FTPoint128_TextData",
+          "SourceString": "Cabo Isolado Lilás",
+          "LocalizedString": "Cabo Isolado Lilás"
+        }
+      },
+      "FTPoint129": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "FTPoint129_TextData",
+          "SourceString": "Cabo dos Exilados",
+          "LocalizedString": "Cabo dos Exilados"
+        }
+      },
+      "Boss_KingWhale": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "Boss_KingWhale_TextData",
+          "SourceString": "Ilha Solitária Esquecida",
+          "LocalizedString": "Ilha Solitária Esquecida"
+        }
+      },
+      "Boss_Forest": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "Boss_Forest_TextData",
+          "SourceString": "Torre da Associação de Proteção aos Pals: Entrada",
+          "LocalizedString": "Torre da Associação de Proteção aos Pals: Entrada"
+        }
+      },
+      "WatchTower_1": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "WatchTower_1_TextData",
+          "SourceString": "Ilha do Vento Alçante: Torre de Observação",
+          "LocalizedString": "Ilha do Vento Alçante: Torre de Observação"
+        }
+      },
+      "WatchTower_2": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "WatchTower_2_TextData",
+          "SourceString": "Ilha Desolada Oriental: Torre de Observação",
+          "LocalizedString": "Ilha Desolada Oriental: Torre de Observação"
+        }
+      },
+      "WatchTower_3": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "WatchTower_3_TextData",
+          "SourceString": "Beira-Lago da Lua Ausente: Torre de Observação",
+          "LocalizedString": "Beira-Lago da Lua Ausente: Torre de Observação"
+        }
+      },
+      "WatchTower_4": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "WatchTower_4_TextData",
+          "SourceString": "Colina das Areias Escaldantes: Torre de Observação",
+          "LocalizedString": "Colina das Areias Escaldantes: Torre de Observação"
+        }
+      },
+      "WatchTower_5": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "WatchTower_5_TextData",
+          "SourceString": "Planalto de Arenito: Torre de Observação",
+          "LocalizedString": "Planalto de Arenito: Torre de Observação"
+        }
+      },
+      "WatchTower_6": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "WatchTower_6_TextData",
+          "SourceString": "Riacho Verdejante: Torre de Observação",
+          "LocalizedString": "Riacho Verdejante: Torre de Observação"
+        }
+      },
+      "WatchTower_7": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "WatchTower_7_TextData",
+          "SourceString": "Colina da Doninha de Gelo: Torre de Observação",
+          "LocalizedString": "Colina da Doninha de Gelo: Torre de Observação"
+        }
+      },
+      "WatchTower_8": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "WatchTower_8_TextData",
+          "SourceString": "Montanha Sagrada da Prata Alva: Torre de Observação",
+          "LocalizedString": "Montanha Sagrada da Prata Alva: Torre de Observação"
+        }
+      },
+      "WatchTower_9": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "WatchTower_9_TextData",
+          "SourceString": "Vale dos Bambuzais: Torre de Observação",
+          "LocalizedString": "Vale dos Bambuzais: Torre de Observação"
+        }
+      },
+      "WatchTower_10": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "WatchTower_10_TextData",
+          "SourceString": "Arquipélago da Brisa Marítima: Torre de Observação",
+          "LocalizedString": "Arquipélago da Brisa Marítima: Torre de Observação"
+        }
+      },
+      "WatchTower_11": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "WatchTower_11_TextData",
+          "SourceString": "Confins do Bambuzal: Torre de Observação",
+          "LocalizedString": "Confins do Bambuzal: Torre de Observação"
+        }
+      },
+      "WatchTower_12": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "WatchTower_12_TextData",
+          "SourceString": "Ilha das Cerejeiras: Torre de Observação",
+          "LocalizedString": "Ilha das Cerejeiras: Torre de Observação"
+        }
+      },
+      "WatchTower_13": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "WatchTower_13_TextData",
+          "SourceString": "Terra Ardente Obsidiana: Torre de Observação",
+          "LocalizedString": "Terra Ardente Obsidiana: Torre de Observação"
+        }
+      },
+      "WatchTower_14": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "WatchTower_14_TextData",
+          "SourceString": "Poço de Lava: Torre de Observação",
+          "LocalizedString": "Poço de Lava: Torre de Observação"
+        }
+      },
+      "WatchTower_15": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "WatchTower_15_TextData",
+          "SourceString": "Areias Áridas: Torre de Observação",
+          "LocalizedString": "Areias Áridas: Torre de Observação"
+        }
+      },
+      "WatchTower_16": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "WatchTower_16_TextData",
+          "SourceString": "Destroços da Cidade Fortificada: Torre de Observação",
+          "LocalizedString": "Destroços da Cidade Fortificada: Torre de Observação"
+        }
+      },
+      "WatchTower_17": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "WatchTower_17_TextData",
+          "SourceString": "Planície da Terra Amarela: Torre de Observação",
+          "LocalizedString": "Planície da Terra Amarela: Torre de Observação"
+        }
+      },
+      "WatchTower_18": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "WatchTower_18_TextData",
+          "SourceString": "Fenda Escaldante: Torre de Observação",
+          "LocalizedString": "Fenda Escaldante: Torre de Observação"
+        }
+      },
+      "WatchTower_19": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "WatchTower_19_TextData",
+          "SourceString": "Planalto Candente: Torre de Observação",
+          "LocalizedString": "Planalto Candente: Torre de Observação"
+        }
+      },
+      "WatchTower_20": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "WatchTower_20_TextData",
+          "SourceString": "Colina do Coral Congelante: Torre de Observação",
+          "LocalizedString": "Colina do Coral Congelante: Torre de Observação"
+        }
+      },
+      "WatchTower_21": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "WatchTower_21_TextData",
+          "SourceString": "Ermo do Vento Cálido: Torre de Observação",
+          "LocalizedString": "Ermo do Vento Cálido: Torre de Observação"
+        }
+      },
+      "WatchTower_22": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "WatchTower_22_TextData",
+          "SourceString": "Terra do Esplendor Celeste: Torre de Observação",
+          "LocalizedString": "Terra do Esplendor Celeste: Torre de Observação"
+        }
+      },
+      "SkyIsland_A": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "SkyIsland_A_TextData",
+          "SourceString": "Terra Encantada Celeste",
+          "LocalizedString": "Terra Encantada Celeste"
+        }
+      },
+      "SkyIsland_B": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "SkyIsland_B_TextData",
+          "SourceString": "Arquipélago de Cristal",
+          "LocalizedString": "Arquipélago de Cristal"
+        }
+      },
+      "SkyIsland_C": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "SkyIsland_C_TextData",
+          "SourceString": "Ravina dos Nenúfares",
+          "LocalizedString": "Ravina dos Nenúfares"
+        }
+      },
+      "SkyIsland_D": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "SkyIsland_D_TextData",
+          "SourceString": "Fissura do Cerúleo Remoto",
+          "LocalizedString": "Fissura do Cerúleo Remoto"
+        }
+      },
+      "SkyIsland_E": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "SkyIsland_E_TextData",
+          "SourceString": "Pântano da Lama e das Nuvens",
+          "LocalizedString": "Pântano da Lama e das Nuvens"
+        }
+      },
+      "SkyIsland_BOSS": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "SkyIsland_BOSS_TextData",
+          "SourceString": "Torre da Aliança: Entrada",
+          "LocalizedString": "Torre da Aliança: Entrada"
+        }
+      },
+      "WorldTree_A": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "WorldTree_A_TextData",
+          "SourceString": "Campos do Verde Sagrado",
+          "LocalizedString": "Campos do Verde Sagrado"
+        }
+      },
+      "WorldTree_B": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "WorldTree_B_TextData",
+          "SourceString": "Bosque do Lilás Cativante",
+          "LocalizedString": "Bosque do Lilás Cativante"
+        }
+      },
+      "WorldTree_C_1": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "WorldTree_C_1_TextData",
+          "SourceString": "Vale da Nuvem de Poeira",
+          "LocalizedString": "Vale da Nuvem de Poeira"
+        }
+      },
+      "WorldTree_C_2": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "WorldTree_C_2_TextData",
+          "SourceString": "Margens do Rio Cadavérico",
+          "LocalizedString": "Margens do Rio Cadavérico"
+        }
+      },
+      "WorldTree_D": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "WorldTree_D_TextData",
+          "SourceString": "Oco Corroído da Árvore",
+          "LocalizedString": "Oco Corroído da Árvore"
+        }
+      },
+      "WorldTree_E": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "WorldTree_E_TextData",
+          "SourceString": "Beira-Lago da Cascata Sagrada",
+          "LocalizedString": "Beira-Lago da Cascata Sagrada"
+        }
+      },
+      "WorldTree_I": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "WorldTree_I_TextData",
+          "SourceString": "Cume do Gelo Sagrado",
+          "LocalizedString": "Cume do Gelo Sagrado"
+        }
+      },
+      "WorldTree_L": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "WorldTree_L_TextData",
+          "SourceString": "Corredor dos Esporos",
+          "LocalizedString": "Corredor dos Esporos"
+        }
+      },
+      "WorldTree_M": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "WorldTree_M_TextData",
+          "SourceString": "Baixio da Lágrima Sagrada",
+          "LocalizedString": "Baixio da Lágrima Sagrada"
+        }
+      },
+      "WorldTree_N": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "WorldTree_N_TextData",
+          "SourceString": "Cidade Abandonada Dourada",
+          "LocalizedString": "Cidade Abandonada Dourada"
+        }
+      },
+      "WorldTree_lab": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "WorldTree_lab_TextData",
+          "SourceString": "Laboratório Abandonado",
+          "LocalizedString": "Laboratório Abandonado"
+        }
+      },
+      "WorldTree_LastBoss": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "WorldTree_LastBoss_TextData",
+          "SourceString": "Sala do Selo",
+          "LocalizedString": "Sala do Selo"
+        }
+      },
+      "WatchTower_WorldTree_1": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "WatchTower_WorldTree_1_TextData",
+          "SourceString": "Vale da Nuvem de Poeira: Torre de Observação",
+          "LocalizedString": "Vale da Nuvem de Poeira: Torre de Observação"
+        }
+      },
+      "WatchTower_WorldTree_2": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "WatchTower_WorldTree_2_TextData",
+          "SourceString": "Cidade Abandonada Dourada: Torre de Observação",
+          "LocalizedString": "Cidade Abandonada Dourada: Torre de Observação"
+        }
+      },
+      "New_SmallIsland01": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "New_SmallIsland01_TextData",
+          "SourceString": "Ilha Solitária da Ruína Circular",
+          "LocalizedString": "Ilha Solitária da Ruína Circular"
+        }
+      },
+      "New_SmallIsland02": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "New_SmallIsland02_TextData",
+          "SourceString": "Ilha Solitária do Veio de Fogo",
+          "LocalizedString": "Ilha Solitária do Veio de Fogo"
+        }
+      },
+      "New_SmallIsland03": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "New_SmallIsland03_TextData",
+          "SourceString": "Ilha Solitária da Erosão Eólica",
+          "LocalizedString": "Ilha Solitária da Erosão Eólica"
+        }
+      },
+      "New_SmallIsland04": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "New_SmallIsland04_TextData",
+          "SourceString": "Ilha Solitária dos Chifres Duplos",
+          "LocalizedString": "Ilha Solitária dos Chifres Duplos"
+        }
+      },
+      "New_SmallIsland05": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "New_SmallIsland05_TextData",
+          "SourceString": "Ilha Solitária da Ruína Gelada",
+          "LocalizedString": "Ilha Solitária da Ruína Gelada"
+        }
+      },
+      "New_SmallIsland06": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "New_SmallIsland06_TextData",
+          "SourceString": "Ilha Solitária do Portão de Arenito",
+          "LocalizedString": "Ilha Solitária do Portão de Arenito"
+        }
+      },
+      "New_SmallIsland07": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "New_SmallIsland07_TextData",
+          "SourceString": "Ilha Solitária do Brasão Solar",
+          "LocalizedString": "Ilha Solitária do Brasão Solar"
+        }
+      },
+      "FootOfWorldTree": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "FootOfWorldTree_TextData",
+          "SourceString": "Base da Árvore Mundial",
+          "LocalizedString": "Base da Árvore Mundial"
+        }
+      },
+      "WorldTree_MiddleBoss_1": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "WorldTree_MiddleBoss_1_TextData",
+          "SourceString": "Fonte da Névoa Erosiva",
+          "LocalizedString": "Fonte da Névoa Erosiva"
+        }
+      },
+      "WorldTree_MiddleBoss_2": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "WorldTree_MiddleBoss_2_TextData",
+          "SourceString": "Fonte dos Esporos Fosforescentes",
+          "LocalizedString": "Fonte dos Esporos Fosforescentes"
+        }
+      },
+      "WorldTree_MiddleBoss_3": {
+        "TextData": {
+          "Namespace": "DT_MapRespawnPointInfoText",
+          "Key": "WorldTree_MiddleBoss_3_TextData",
+          "SourceString": "Laboratório Proibido",
+          "LocalizedString": "Laboratório Proibido"
         }
       }
     }

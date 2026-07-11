@@ -96,8 +96,8 @@
         "TextData": {
           "Namespace": "DT_UniqueNPCText_Common",
           "Key": "NAME_NOVICEPALTIMER_TextData",
-          "SourceString": "Exploradora sobrevivente",
-          "LocalizedString": "Exploradora sobrevivente"
+          "SourceString": "Sobrevivente da equipe de reconhecimento",
+          "LocalizedString": "Sobrevivente da equipe de reconhecimento"
         }
       },
       "Vigilante_lackey": {
@@ -1010,6 +1010,342 @@
           "Key": "NAME_QUEST_KIGURUMI01_TextData",
           "SourceString": "Ilhéu que sonha em ser Depresso",
           "LocalizedString": "Ilhéu que sonha em ser Depresso"
+        }
+      },
+      "NAME_SurveyGirl": {
+        "TextData": {
+          "Namespace": "DT_UniqueNPCText_Common",
+          "Key": "NAME_SurveyGirl_TextData",
+          "SourceString": "Fia",
+          "LocalizedString": "Fia"
+        }
+      },
+      "NAME_SurveyWoman": {
+        "TextData": {
+          "Namespace": "DT_UniqueNPCText_Common",
+          "Key": "NAME_SurveyWoman_TextData",
+          "SourceString": "Carla",
+          "LocalizedString": "Carla"
+        }
+      },
+      "NAME_SurveyMan": {
+        "TextData": {
+          "Namespace": "DT_UniqueNPCText_Common",
+          "Key": "NAME_SurveyMan_TextData",
+          "SourceString": "Gadel",
+          "LocalizedString": "Gadel"
+        }
+      },
+      "NAME_StrongOldMan": {
+        "TextData": {
+          "Namespace": "DT_UniqueNPCText_Common",
+          "Key": "NAME_StrongOldMan_TextData",
+          "SourceString": "Harold",
+          "LocalizedString": "Harold"
+        }
+      },
+      "NAME_Male_DTairikuPeople01": {
+        "TextData": {
+          "Namespace": "DT_UniqueNPCText_Common",
+          "Key": "NAME_Male_DTairikuPeople01_TextData",
+          "SourceString": "Habitante dos bambuzais",
+          "LocalizedString": "Habitante dos bambuzais"
+        }
+      },
+      "NAME_Female_DTairikuPeople01": {
+        "TextData": {
+          "Namespace": "DT_UniqueNPCText_Common",
+          "Key": "NAME_Female_DTairikuPeople01_TextData",
+          "SourceString": "Habitante dos bambuzais",
+          "LocalizedString": "Habitante dos bambuzais"
+        }
+      },
+      "NAME_Male_TenrakuPeople01": {
+        "TextData": {
+          "Namespace": "DT_UniqueNPCText_Common",
+          "Key": "NAME_Male_TenrakuPeople01_TextData",
+          "SourceString": "Pesquisador do Povo Decaído",
+          "LocalizedString": "Pesquisador do Povo Decaído"
+        }
+      },
+      "NAME_Female_TenrakuPeople01": {
+        "TextData": {
+          "Namespace": "DT_UniqueNPCText_Common",
+          "Key": "NAME_Female_TenrakuPeople01_TextData",
+          "SourceString": "Pesquisadora do Povo Decaído",
+          "LocalizedString": "Pesquisadora do Povo Decaído"
+        }
+      },
+      "NAME_Male_SnowPeople01": {
+        "TextData": {
+          "Namespace": "DT_UniqueNPCText_Common",
+          "Key": "NAME_Male_SnowPeople01_TextData",
+          "SourceString": "Habitante do frio intenso",
+          "LocalizedString": "Habitante do frio intenso"
+        }
+      },
+      "NAME_Female_SnowPeople01": {
+        "TextData": {
+          "Namespace": "DT_UniqueNPCText_Common",
+          "Key": "NAME_Female_SnowPeople01_TextData",
+          "SourceString": "Habitante do frio intenso",
+          "LocalizedString": "Habitante do frio intenso"
+        }
+      },
+      "NAME_Male_SakurajimaPeople01": {
+        "TextData": {
+          "Namespace": "DT_UniqueNPCText_Common",
+          "Key": "NAME_Male_SakurajimaPeople01_TextData",
+          "SourceString": "Habitante da Ilha das Cerejeiras",
+          "LocalizedString": "Habitante da Ilha das Cerejeiras"
+        }
+      },
+      "NAME_Female_SakurajimaPeople01": {
+        "TextData": {
+          "Namespace": "DT_UniqueNPCText_Common",
+          "Key": "NAME_Female_SakurajimaPeople01_TextData",
+          "SourceString": "Habitante da Ilha das Cerejeiras",
+          "LocalizedString": "Habitante da Ilha das Cerejeiras"
+        }
+      },
+      "NAME_Negotiator": {
+        "TextData": {
+          "Namespace": "DT_UniqueNPCText_Common",
+          "Key": "NAME_Negotiator_TextData",
+          "SourceString": "Negociante",
+          "LocalizedString": "Negociante"
+        }
+      },
+      "NAME_Male_WorldTreePeople01": {
+        "TextData": {
+          "Namespace": "DT_UniqueNPCText_Common",
+          "Key": "NAME_Male_WorldTreePeople01_TextData",
+          "SourceString": "Guardião da Árvore Mundial",
+          "LocalizedString": "Guardião da Árvore Mundial"
+        }
+      },
+      "NAME_Female_WorldTreePeople01": {
+        "TextData": {
+          "Namespace": "DT_UniqueNPCText_Common",
+          "Key": "NAME_Female_WorldTreePeople01_TextData",
+          "SourceString": "Guardiã da Árvore Mundial",
+          "LocalizedString": "Guardiã da Árvore Mundial"
+        }
+      },
+      "NAME_ArenaNPC_101": {
+        "TextData": {
+          "Namespace": "DT_UniqueNPCText_Common",
+          "Key": "NAME_ArenaNPC_101_TextData",
+          "SourceString": "Regiultima",
+          "LocalizedString": "Regiultima"
+        }
+      },
+      "NAME_ArenaNPC_102": {
+        "TextData": {
+          "Namespace": "DT_UniqueNPCText_Common",
+          "Key": "NAME_ArenaNPC_102_TextData",
+          "SourceString": "Shell Knight",
+          "LocalizedString": "Shell Knight"
+        }
+      },
+      "NAME_ArenaNPC_103": {
+        "TextData": {
+          "Namespace": "DT_UniqueNPCText_Common",
+          "Key": "NAME_ArenaNPC_103_TextData",
+          "SourceString": "Koshi Anpan",
+          "LocalizedString": "Koshi Anpan"
+        }
+      },
+      "NAME_ArenaNPC_104": {
+        "TextData": {
+          "Namespace": "DT_UniqueNPCText_Common",
+          "Key": "NAME_ArenaNPC_104_TextData",
+          "SourceString": "Winget",
+          "LocalizedString": "Winget"
+        }
+      },
+      "NAME_ArenaNPC_105": {
+        "TextData": {
+          "Namespace": "DT_UniqueNPCText_Common",
+          "Key": "NAME_ArenaNPC_105_TextData",
+          "SourceString": "Nabeau",
+          "LocalizedString": "Nabeau"
+        }
+      },
+      "NAME_ArenaNPC_106": {
+        "TextData": {
+          "Namespace": "DT_UniqueNPCText_Common",
+          "Key": "NAME_ArenaNPC_106_TextData",
+          "SourceString": "Krissy Komiya",
+          "LocalizedString": "Krissy Komiya"
+        }
+      },
+      "NAME_ArenaNPC_107": {
+        "TextData": {
+          "Namespace": "DT_UniqueNPCText_Common",
+          "Key": "NAME_ArenaNPC_107_TextData",
+          "SourceString": "Nozomiso",
+          "LocalizedString": "Nozomiso"
+        }
+      },
+      "NAME_ArenaNPC_108": {
+        "TextData": {
+          "Namespace": "DT_UniqueNPCText_Common",
+          "Key": "NAME_ArenaNPC_108_TextData",
+          "SourceString": "Maximum",
+          "LocalizedString": "Maximum"
+        }
+      },
+      "NAME_ArenaNPC_109": {
+        "TextData": {
+          "Namespace": "DT_UniqueNPCText_Common",
+          "Key": "NAME_ArenaNPC_109_TextData",
+          "SourceString": "The Cheat Phantom",
+          "LocalizedString": "The Cheat Phantom"
+        }
+      },
+      "NAME_ArenaNPC_110": {
+        "TextData": {
+          "Namespace": "DT_UniqueNPCText_Common",
+          "Key": "NAME_ArenaNPC_110_TextData",
+          "SourceString": "Prima",
+          "LocalizedString": "Prima"
+        }
+      },
+      "NAME_ArenaNPC_111": {
+        "TextData": {
+          "Namespace": "DT_UniqueNPCText_Common",
+          "Key": "NAME_ArenaNPC_111_TextData",
+          "SourceString": "Jam4u2",
+          "LocalizedString": "Jam4u2"
+        }
+      },
+      "NAME_ArenaNPC_112": {
+        "TextData": {
+          "Namespace": "DT_UniqueNPCText_Common",
+          "Key": "NAME_ArenaNPC_112_TextData",
+          "SourceString": "Certified Cynic",
+          "LocalizedString": "Certified Cynic"
+        }
+      },
+      "NAME_ArenaNPC_113": {
+        "TextData": {
+          "Namespace": "DT_UniqueNPCText_Common",
+          "Key": "NAME_ArenaNPC_113_TextData",
+          "SourceString": "Jeevis",
+          "LocalizedString": "Jeevis"
+        }
+      },
+      "NAME_ArenaNPC_114": {
+        "TextData": {
+          "Namespace": "DT_UniqueNPCText_Common",
+          "Key": "NAME_ArenaNPC_114_TextData",
+          "SourceString": "RabbitXV",
+          "LocalizedString": "RabbitXV"
+        }
+      },
+      "NAME_ArenaNPC_115": {
+        "TextData": {
+          "Namespace": "DT_UniqueNPCText_Common",
+          "Key": "NAME_ArenaNPC_115_TextData",
+          "SourceString": "Ashee",
+          "LocalizedString": "Ashee"
+        }
+      },
+      "NAME_ArenaNPC_116": {
+        "TextData": {
+          "Namespace": "DT_UniqueNPCText_Common",
+          "Key": "NAME_ArenaNPC_116_TextData",
+          "SourceString": "Okaetsu",
+          "LocalizedString": "Okaetsu"
+        }
+      },
+      "NAME_ArenaNPC_117": {
+        "TextData": {
+          "Namespace": "DT_UniqueNPCText_Common",
+          "Key": "NAME_ArenaNPC_117_TextData",
+          "SourceString": "RedMage",
+          "LocalizedString": "RedMage"
+        }
+      },
+      "NAME_ArenaNPC_118": {
+        "TextData": {
+          "Namespace": "DT_UniqueNPCText_Common",
+          "Key": "NAME_ArenaNPC_118_TextData",
+          "SourceString": "Ent",
+          "LocalizedString": "Ent"
+        }
+      },
+      "NAME_ArenaNPC_119": {
+        "TextData": {
+          "Namespace": "DT_UniqueNPCText_Common",
+          "Key": "NAME_ArenaNPC_119_TextData",
+          "SourceString": "Pylar",
+          "LocalizedString": "Pylar"
+        }
+      },
+      "NAME_ArenaNPC_120": {
+        "TextData": {
+          "Namespace": "DT_UniqueNPCText_Common",
+          "Key": "NAME_ArenaNPC_120_TextData",
+          "SourceString": "iori",
+          "LocalizedString": "iori"
+        }
+      },
+      "NAME_AncientResearcher": {
+        "TextData": {
+          "Namespace": "DT_UniqueNPCText_Common",
+          "Key": "NAME_AncientResearcher_TextData",
+          "SourceString": "Cientista da civilização antiga",
+          "LocalizedString": "Cientista da civilização antiga"
+        }
+      },
+      "NAME_Male_SorajimaPeople01": {
+        "TextData": {
+          "Namespace": "DT_UniqueNPCText_Common",
+          "Key": "NAME_Male_SorajimaPeople01_TextData",
+          "SourceString": "Habitante da Terra do Esplendor Celeste",
+          "LocalizedString": "Habitante da Terra do Esplendor Celeste"
+        }
+      },
+      "NAME_Female_SorajimaPeople01": {
+        "TextData": {
+          "Namespace": "DT_UniqueNPCText_Common",
+          "Key": "NAME_Female_SorajimaPeople01_TextData",
+          "SourceString": "Habitante da Terra do Esplendor Celeste",
+          "LocalizedString": "Habitante da Terra do Esplendor Celeste"
+        }
+      },
+      "BOSSNAME_DEMO_SORAJIMA_LEADER": {
+        "TextData": {
+          "Namespace": "DT_UniqueNPCText_Common",
+          "Key": "BOSSNAME_DEMO_SORAJIMA_LEADER_TextData",
+          "SourceString": "AURI",
+          "LocalizedString": "AURI"
+        }
+      },
+      "BOSSNAME_DEMO_SORAJIMA_LEADER_PAL": {
+        "TextData": {
+          "Namespace": "DT_UniqueNPCText_Common",
+          "Key": "BOSSNAME_DEMO_SORAJIMA_LEADER_PAL_TextData",
+          "SourceString": "SHAOLONG",
+          "LocalizedString": "SHAOLONG"
+        }
+      },
+      "NAME_Male_VolcanoPorter": {
+        "TextData": {
+          "Namespace": "DT_UniqueNPCText_Common",
+          "Key": "NAME_Male_VolcanoPorter_TextData",
+          "SourceString": "Transportador do vulcão",
+          "LocalizedString": "Transportador do vulcão"
+        }
+      },
+      "NAME_Male_DesertVillage004": {
+        "TextData": {
+          "Namespace": "DT_UniqueNPCText_Common",
+          "Key": "NAME_Male_DesertVillage004_TextData",
+          "SourceString": "Habitante do deserto tranquilo",
+          "LocalizedString": "Habitante do deserto tranquilo"
         }
       }
     }

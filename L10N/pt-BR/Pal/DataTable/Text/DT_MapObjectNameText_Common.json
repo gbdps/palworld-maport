@@ -984,8 +984,8 @@
         "TextData": {
           "Namespace": "DT_MapObjectNameText_Common",
           "Key": "MAPOBJECT_NAME_WorkBench_SkillUnlock_TextData",
-          "SourceString": "Fábrica de Engrenagens Pal",
-          "LocalizedString": "Fábrica de Engrenagens Pal"
+          "SourceString": "Fábrica de Equipamentos de Pal",
+          "LocalizedString": "Fábrica de Equipamentos de Pal"
         }
       },
       "MAPOBJECT_NAME_WorkBench_SkillCard": {
@@ -4242,6 +4242,702 @@
           "Key": "MAPOBJECT_NAME_SF_PyramidRoof_TextData",
           "SourceString": "Telhado de Pirâmide Despojado",
           "LocalizedString": "Telhado de Pirâmide Despojado"
+        }
+      },
+      "MAPOBJECT_NAME_AncientRelicRecycler": {
+        "TextData": {
+          "Namespace": "DT_MapObjectNameText_Common",
+          "Key": "MAPOBJECT_NAME_AncientRelicRecycler_TextData",
+          "SourceString": "Conversor de Relíquias Antigas",
+          "LocalizedString": "Conversor de Relíquias Antigas"
+        }
+      },
+      "MAPOBJECT_NAME_DamagableBone0001": {
+        "TextData": {
+          "Namespace": "DT_MapObjectNameText_Common",
+          "Key": "MAPOBJECT_NAME_DamagableBone0001_TextData",
+          "SourceString": "Ossada Antiga",
+          "LocalizedString": "Ossada Antiga"
+        }
+      },
+      "MAPOBJECT_NAME_DamagableRock0022": {
+        "TextData": {
+          "Namespace": "DT_MapObjectNameText_Common",
+          "Key": "MAPOBJECT_NAME_DamagableRock0022_TextData",
+          "SourceString": "Rocha de Lava Antiga",
+          "LocalizedString": "Rocha de Lava Antiga"
+        }
+      },
+      "MAPOBJECT_NAME_AncientWorkBench": {
+        "TextData": {
+          "Namespace": "DT_MapObjectNameText_Common",
+          "Key": "MAPOBJECT_NAME_AncientWorkBench_TextData",
+          "SourceString": "Bancada da Civilização Antiga",
+          "LocalizedString": "Bancada da Civilização Antiga"
+        }
+      },
+      "MAPOBJECT_NAME_AncientElectricGenerator": {
+        "TextData": {
+          "Namespace": "DT_MapObjectNameText_Common",
+          "Key": "MAPOBJECT_NAME_AncientElectricGenerator_TextData",
+          "SourceString": "Gerador Elétrico da Civilização Antiga",
+          "LocalizedString": "Gerador Elétrico da Civilização Antiga"
+        }
+      },
+      "MAPOBJECT_NAME_AncientBlastFurnace": {
+        "TextData": {
+          "Namespace": "DT_MapObjectNameText_Common",
+          "Key": "MAPOBJECT_NAME_AncientBlastFurnace_TextData",
+          "SourceString": "Forno da Civilização Antiga",
+          "LocalizedString": "Forno da Civilização Antiga"
+        }
+      },
+      "MAPOBJECT_NAME_AncientCookingStove": {
+        "TextData": {
+          "Namespace": "DT_MapObjectNameText_Common",
+          "Key": "MAPOBJECT_NAME_AncientCookingStove_TextData",
+          "SourceString": "Cozinha da Civilização Antiga",
+          "LocalizedString": "Cozinha da Civilização Antiga"
+        }
+      },
+      "MAPOBJECT_NAME_AncientMultiProduct": {
+        "TextData": {
+          "Namespace": "DT_MapObjectNameText_Common",
+          "Key": "MAPOBJECT_NAME_AncientMultiProduct_TextData",
+          "SourceString": "Gerador de Materiais da Civilização Antiga",
+          "LocalizedString": "Gerador de Materiais da Civilização Antiga"
+        }
+      },
+      "MAPOBJECT_NAME_AncientFarmBlock": {
+        "TextData": {
+          "Namespace": "DT_MapObjectNameText_Common",
+          "Key": "MAPOBJECT_NAME_AncientFarmBlock_TextData",
+          "SourceString": "Dispositivo de Plantio da Civilização Antiga",
+          "LocalizedString": "Dispositivo de Plantio da Civilização Antiga"
+        }
+      },
+      "MAPOBJECT_NAME_DefenseMachinegun_AutoTurret": {
+        "TextData": {
+          "Namespace": "DT_MapObjectNameText_Common",
+          "Key": "MAPOBJECT_NAME_DefenseMachinegun_AutoTurret_TextData",
+          "SourceString": "Torre da Civilização Antiga",
+          "LocalizedString": "Torre da Civilização Antiga"
+        }
+      },
+      "MAPOBJECT_NAME_MultiElectricHatchingPalEggWithBreed": {
+        "TextData": {
+          "Namespace": "DT_MapObjectNameText_Common",
+          "Key": "MAPOBJECT_NAME_MultiElectricHatchingPalEggWithBreed_TextData",
+          "SourceString": "Reprodutor da Civilização Antiga",
+          "LocalizedString": "Reprodutor da Civilização Antiga"
+        }
+      },
+      "MAPOBJECT_NAME_DamagableRock0020": {
+        "TextData": {
+          "Namespace": "DT_MapObjectNameText_Common",
+          "Key": "MAPOBJECT_NAME_DamagableRock0020_TextData",
+          "SourceString": "Soralite",
+          "LocalizedString": "Soralite"
+        }
+      },
+      "MAPOBJECT_NAME_BaseCampWorkHard03": {
+        "TextData": {
+          "Namespace": "DT_MapObjectNameText_Common",
+          "Key": "MAPOBJECT_NAME_BaseCampWorkHard03_TextData",
+          "SourceString": "Plataforma de Monitoramento da Civilização Antiga",
+          "LocalizedString": "Plataforma de Monitoramento da Civilização Antiga"
+        }
+      },
+      "MAPOBJECT_NAME_Ancient_TriangleFoundation": {
+        "TextData": {
+          "Namespace": "DT_MapObjectNameText_Common",
+          "Key": "MAPOBJECT_NAME_Ancient_TriangleFoundation_TextData",
+          "SourceString": "Fundação Triangular da Civilização Antiga",
+          "LocalizedString": "Fundação Triangular da Civilização Antiga"
+        }
+      },
+      "MAPOBJECT_NAME_Ancient_DiagonalWall": {
+        "TextData": {
+          "Namespace": "DT_MapObjectNameText_Common",
+          "Key": "MAPOBJECT_NAME_Ancient_DiagonalWall_TextData",
+          "SourceString": "Parede Diagonal da Civilização Antiga",
+          "LocalizedString": "Parede Diagonal da Civilização Antiga"
+        }
+      },
+      "MAPOBJECT_NAME_Ancient_TriangleRoof": {
+        "TextData": {
+          "Namespace": "DT_MapObjectNameText_Common",
+          "Key": "MAPOBJECT_NAME_Ancient_TriangleRoof_TextData",
+          "SourceString": "Telhado Triangular da Civilização Antiga",
+          "LocalizedString": "Telhado Triangular da Civilização Antiga"
+        }
+      },
+      "MAPOBJECT_NAME_Ancient_TriangleStairsCorner": {
+        "TextData": {
+          "Namespace": "DT_MapObjectNameText_Common",
+          "Key": "MAPOBJECT_NAME_Ancient_TriangleStairsCorner_TextData",
+          "SourceString": "Telhado de Quina da Civilização Antiga",
+          "LocalizedString": "Telhado de Quina da Civilização Antiga"
+        }
+      },
+      "MAPOBJECT_NAME_Ancient_TriangleWallReverse": {
+        "TextData": {
+          "Namespace": "DT_MapObjectNameText_Common",
+          "Key": "MAPOBJECT_NAME_Ancient_TriangleWallReverse_TextData",
+          "SourceString": "Parede Triangular da Civilização Antiga (Invertida)",
+          "LocalizedString": "Parede Triangular da Civilização Antiga (Invertida)"
+        }
+      },
+      "MAPOBJECT_NAME_Ancient_WallGate": {
+        "TextData": {
+          "Namespace": "DT_MapObjectNameText_Common",
+          "Key": "MAPOBJECT_NAME_Ancient_WallGate_TextData",
+          "SourceString": "Passagem para Pals da Civilização Antiga",
+          "LocalizedString": "Passagem para Pals da Civilização Antiga"
+        }
+      },
+      "MAPOBJECT_NAME_Ancient_SlopedRoofCorner": {
+        "TextData": {
+          "Namespace": "DT_MapObjectNameText_Common",
+          "Key": "MAPOBJECT_NAME_Ancient_SlopedRoofCorner_TextData",
+          "SourceString": "Telhado Inclinado Triangular da Civilização Antiga",
+          "LocalizedString": "Telhado Inclinado Triangular da Civilização Antiga"
+        }
+      },
+      "MAPOBJECT_NAME_Ancient_PyramidRoof": {
+        "TextData": {
+          "Namespace": "DT_MapObjectNameText_Common",
+          "Key": "MAPOBJECT_NAME_Ancient_PyramidRoof_TextData",
+          "SourceString": "Telhado de Pirâmide da Civilização Antiga",
+          "LocalizedString": "Telhado de Pirâmide da Civilização Antiga"
+        }
+      },
+      "MAPOBJECT_NAME_Ancient_foundation": {
+        "TextData": {
+          "Namespace": "DT_MapObjectNameText_Common",
+          "Key": "MAPOBJECT_NAME_Ancient_foundation_TextData",
+          "SourceString": "Fundação da Civilização Antiga",
+          "LocalizedString": "Fundação da Civilização Antiga"
+        }
+      },
+      "MAPOBJECT_NAME_Ancient_wall": {
+        "TextData": {
+          "Namespace": "DT_MapObjectNameText_Common",
+          "Key": "MAPOBJECT_NAME_Ancient_wall_TextData",
+          "SourceString": "Parede da Civilização Antiga",
+          "LocalizedString": "Parede da Civilização Antiga"
+        }
+      },
+      "MAPOBJECT_NAME_Ancient_roof": {
+        "TextData": {
+          "Namespace": "DT_MapObjectNameText_Common",
+          "Key": "MAPOBJECT_NAME_Ancient_roof_TextData",
+          "SourceString": "Telhado da Civilização Antiga",
+          "LocalizedString": "Telhado da Civilização Antiga"
+        }
+      },
+      "MAPOBJECT_NAME_Ancient_stair": {
+        "TextData": {
+          "Namespace": "DT_MapObjectNameText_Common",
+          "Key": "MAPOBJECT_NAME_Ancient_stair_TextData",
+          "SourceString": "Escada da Civilização Antiga",
+          "LocalizedString": "Escada da Civilização Antiga"
+        }
+      },
+      "MAPOBJECT_NAME_Ancient_DoorWall": {
+        "TextData": {
+          "Namespace": "DT_MapObjectNameText_Common",
+          "Key": "MAPOBJECT_NAME_Ancient_DoorWall_TextData",
+          "SourceString": "Parede com Porta da Civilização Antiga",
+          "LocalizedString": "Parede com Porta da Civilização Antiga"
+        }
+      },
+      "MAPOBJECT_NAME_Ancient_TriangleWall": {
+        "TextData": {
+          "Namespace": "DT_MapObjectNameText_Common",
+          "Key": "MAPOBJECT_NAME_Ancient_TriangleWall_TextData",
+          "SourceString": "Parede Triangular da Civilização Antiga",
+          "LocalizedString": "Parede Triangular da Civilização Antiga"
+        }
+      },
+      "MAPOBJECT_NAME_Ancient_SlantedRoof": {
+        "TextData": {
+          "Namespace": "DT_MapObjectNameText_Common",
+          "Key": "MAPOBJECT_NAME_Ancient_SlantedRoof_TextData",
+          "SourceString": "Telhado Inclinado da Civilização Antiga",
+          "LocalizedString": "Telhado Inclinado da Civilização Antiga"
+        }
+      },
+      "MAPOBJECT_NAME_Ancient_WindowWall": {
+        "TextData": {
+          "Namespace": "DT_MapObjectNameText_Common",
+          "Key": "MAPOBJECT_NAME_Ancient_WindowWall_TextData",
+          "SourceString": "Parede com Janela da Civilização Antiga",
+          "LocalizedString": "Parede com Janela da Civilização Antiga"
+        }
+      },
+      "MAPOBJECT_NAME_Ancient_Pillars": {
+        "TextData": {
+          "Namespace": "DT_MapObjectNameText_Common",
+          "Key": "MAPOBJECT_NAME_Ancient_Pillars_TextData",
+          "SourceString": "Pilar da Civilização Antiga",
+          "LocalizedString": "Pilar da Civilização Antiga"
+        }
+      },
+      "MAPOBJECT_NAME_Ancient_Fence": {
+        "TextData": {
+          "Namespace": "DT_MapObjectNameText_Common",
+          "Key": "MAPOBJECT_NAME_Ancient_Fence_TextData",
+          "SourceString": "Cerca da Civilização Antiga",
+          "LocalizedString": "Cerca da Civilização Antiga"
+        }
+      },
+      "MAPOBJECT_NAME_FurnitureTree01_Green": {
+        "TextData": {
+          "Namespace": "DT_MapObjectNameText_Common",
+          "Key": "MAPOBJECT_NAME_FurnitureTree01_Green_TextData",
+          "SourceString": "Árvore Artificial A",
+          "LocalizedString": "Árvore Artificial A"
+        }
+      },
+      "MAPOBJECT_NAME_FurnitureTree02_Green": {
+        "TextData": {
+          "Namespace": "DT_MapObjectNameText_Common",
+          "Key": "MAPOBJECT_NAME_FurnitureTree02_Green_TextData",
+          "SourceString": "Árvore Artificial B",
+          "LocalizedString": "Árvore Artificial B"
+        }
+      },
+      "MAPOBJECT_NAME_FurnitureTree03_Green": {
+        "TextData": {
+          "Namespace": "DT_MapObjectNameText_Common",
+          "Key": "MAPOBJECT_NAME_FurnitureTree03_Green_TextData",
+          "SourceString": "Árvore Artificial C",
+          "LocalizedString": "Árvore Artificial C"
+        }
+      },
+      "MAPOBJECT_NAME_FurnitureTree01_Red": {
+        "TextData": {
+          "Namespace": "DT_MapObjectNameText_Common",
+          "Key": "MAPOBJECT_NAME_FurnitureTree01_Red_TextData",
+          "SourceString": "Árvore Artificial de Folhas Vermelhas A",
+          "LocalizedString": "Árvore Artificial de Folhas Vermelhas A"
+        }
+      },
+      "MAPOBJECT_NAME_FurnitureTree02_Red": {
+        "TextData": {
+          "Namespace": "DT_MapObjectNameText_Common",
+          "Key": "MAPOBJECT_NAME_FurnitureTree02_Red_TextData",
+          "SourceString": "Árvore Artificial de Folhas Vermelhas B",
+          "LocalizedString": "Árvore Artificial de Folhas Vermelhas B"
+        }
+      },
+      "MAPOBJECT_NAME_FurnitureTree03_Red": {
+        "TextData": {
+          "Namespace": "DT_MapObjectNameText_Common",
+          "Key": "MAPOBJECT_NAME_FurnitureTree03_Red_TextData",
+          "SourceString": "Árvore Artificial de Folhas Vermelhas C",
+          "LocalizedString": "Árvore Artificial de Folhas Vermelhas C"
+        }
+      },
+      "MAPOBJECT_NAME_FurnitureTree01_Yellow": {
+        "TextData": {
+          "Namespace": "DT_MapObjectNameText_Common",
+          "Key": "MAPOBJECT_NAME_FurnitureTree01_Yellow_TextData",
+          "SourceString": "Árvore Artificial de Folhas Amarelas A",
+          "LocalizedString": "Árvore Artificial de Folhas Amarelas A"
+        }
+      },
+      "MAPOBJECT_NAME_FurnitureTree02_Yellow": {
+        "TextData": {
+          "Namespace": "DT_MapObjectNameText_Common",
+          "Key": "MAPOBJECT_NAME_FurnitureTree02_Yellow_TextData",
+          "SourceString": "Árvore Artificial de Folhas Amarelas B",
+          "LocalizedString": "Árvore Artificial de Folhas Amarelas B"
+        }
+      },
+      "MAPOBJECT_NAME_FurnitureTree03_Yellow": {
+        "TextData": {
+          "Namespace": "DT_MapObjectNameText_Common",
+          "Key": "MAPOBJECT_NAME_FurnitureTree03_Yellow_TextData",
+          "SourceString": "Árvore Artificial de Folhas Amarelas C",
+          "LocalizedString": "Árvore Artificial de Folhas Amarelas C"
+        }
+      },
+      "MAPOBJECT_NAME_FurnitureTree01_Cherry": {
+        "TextData": {
+          "Namespace": "DT_MapObjectNameText_Common",
+          "Key": "MAPOBJECT_NAME_FurnitureTree01_Cherry_TextData",
+          "SourceString": "Cerejeira Artificial A",
+          "LocalizedString": "Cerejeira Artificial A"
+        }
+      },
+      "MAPOBJECT_NAME_FurnitureTree02_Cherry": {
+        "TextData": {
+          "Namespace": "DT_MapObjectNameText_Common",
+          "Key": "MAPOBJECT_NAME_FurnitureTree02_Cherry_TextData",
+          "SourceString": "Cerejeira Artificial B",
+          "LocalizedString": "Cerejeira Artificial B"
+        }
+      },
+      "MAPOBJECT_NAME_FurnitureTree03_Cherry": {
+        "TextData": {
+          "Namespace": "DT_MapObjectNameText_Common",
+          "Key": "MAPOBJECT_NAME_FurnitureTree03_Cherry_TextData",
+          "SourceString": "Cerejeira Artificial C",
+          "LocalizedString": "Cerejeira Artificial C"
+        }
+      },
+      "MAPOBJECT_NAME_FurnitureTree01_Tropical": {
+        "TextData": {
+          "Namespace": "DT_MapObjectNameText_Common",
+          "Key": "MAPOBJECT_NAME_FurnitureTree01_Tropical_TextData",
+          "SourceString": "Árvore Tropical Artificial A",
+          "LocalizedString": "Árvore Tropical Artificial A"
+        }
+      },
+      "MAPOBJECT_NAME_FurnitureTree02_Tropical": {
+        "TextData": {
+          "Namespace": "DT_MapObjectNameText_Common",
+          "Key": "MAPOBJECT_NAME_FurnitureTree02_Tropical_TextData",
+          "SourceString": "Árvore Tropical Artificial B",
+          "LocalizedString": "Árvore Tropical Artificial B"
+        }
+      },
+      "MAPOBJECT_NAME_FurnitureTree03_Tropical": {
+        "TextData": {
+          "Namespace": "DT_MapObjectNameText_Common",
+          "Key": "MAPOBJECT_NAME_FurnitureTree03_Tropical_TextData",
+          "SourceString": "Árvore Tropical Artificial C",
+          "LocalizedString": "Árvore Tropical Artificial C"
+        }
+      },
+      "MAPOBJECT_NAME_FurnitureTree01_Snow": {
+        "TextData": {
+          "Namespace": "DT_MapObjectNameText_Common",
+          "Key": "MAPOBJECT_NAME_FurnitureTree01_Snow_TextData",
+          "SourceString": "Árvore Artificial Coberta de Neve A",
+          "LocalizedString": "Árvore Artificial Coberta de Neve A"
+        }
+      },
+      "MAPOBJECT_NAME_FurnitureTree02_Snow": {
+        "TextData": {
+          "Namespace": "DT_MapObjectNameText_Common",
+          "Key": "MAPOBJECT_NAME_FurnitureTree02_Snow_TextData",
+          "SourceString": "Árvore Artificial Coberta de Neve B",
+          "LocalizedString": "Árvore Artificial Coberta de Neve B"
+        }
+      },
+      "MAPOBJECT_NAME_FurnitureTree03_Snow": {
+        "TextData": {
+          "Namespace": "DT_MapObjectNameText_Common",
+          "Key": "MAPOBJECT_NAME_FurnitureTree03_Snow_TextData",
+          "SourceString": "Árvore Artificial Coberta de Neve C",
+          "LocalizedString": "Árvore Artificial Coberta de Neve C"
+        }
+      },
+      "MAPOBJECT_NAME_FurnitureTree01_Desert": {
+        "TextData": {
+          "Namespace": "DT_MapObjectNameText_Common",
+          "Key": "MAPOBJECT_NAME_FurnitureTree01_Desert_TextData",
+          "SourceString": "Árvore Artificial de Deserto A",
+          "LocalizedString": "Árvore Artificial de Deserto A"
+        }
+      },
+      "MAPOBJECT_NAME_FurnitureTree02_Desert": {
+        "TextData": {
+          "Namespace": "DT_MapObjectNameText_Common",
+          "Key": "MAPOBJECT_NAME_FurnitureTree02_Desert_TextData",
+          "SourceString": "Árvore Artificial de Deserto B",
+          "LocalizedString": "Árvore Artificial de Deserto B"
+        }
+      },
+      "MAPOBJECT_NAME_FurnitureTree03_Desert": {
+        "TextData": {
+          "Namespace": "DT_MapObjectNameText_Common",
+          "Key": "MAPOBJECT_NAME_FurnitureTree03_Desert_TextData",
+          "SourceString": "Árvore Artificial de Deserto C",
+          "LocalizedString": "Árvore Artificial de Deserto C"
+        }
+      },
+      "MAPOBJECT_NAME_FurnitureTree01_Bamboo": {
+        "TextData": {
+          "Namespace": "DT_MapObjectNameText_Common",
+          "Key": "MAPOBJECT_NAME_FurnitureTree01_Bamboo_TextData",
+          "SourceString": "Bambu Artificial A",
+          "LocalizedString": "Bambu Artificial A"
+        }
+      },
+      "MAPOBJECT_NAME_FurnitureTree02_Bamboo": {
+        "TextData": {
+          "Namespace": "DT_MapObjectNameText_Common",
+          "Key": "MAPOBJECT_NAME_FurnitureTree02_Bamboo_TextData",
+          "SourceString": "Bambu Artificial B",
+          "LocalizedString": "Bambu Artificial B"
+        }
+      },
+      "MAPOBJECT_NAME_FurnitureTree03_Bamboo": {
+        "TextData": {
+          "Namespace": "DT_MapObjectNameText_Common",
+          "Key": "MAPOBJECT_NAME_FurnitureTree03_Bamboo_TextData",
+          "SourceString": "Bambu Artificial C",
+          "LocalizedString": "Bambu Artificial C"
+        }
+      },
+      "MAPOBJECT_NAME_FurnitureBush01_Green": {
+        "TextData": {
+          "Namespace": "DT_MapObjectNameText_Common",
+          "Key": "MAPOBJECT_NAME_FurnitureBush01_Green_TextData",
+          "SourceString": "Arbusto Artificial",
+          "LocalizedString": "Arbusto Artificial"
+        }
+      },
+      "MAPOBJECT_NAME_FurnitureBush01_Yellow": {
+        "TextData": {
+          "Namespace": "DT_MapObjectNameText_Common",
+          "Key": "MAPOBJECT_NAME_FurnitureBush01_Yellow_TextData",
+          "SourceString": "Arbusto Artificial de Folhas Amarelas",
+          "LocalizedString": "Arbusto Artificial de Folhas Amarelas"
+        }
+      },
+      "MAPOBJECT_NAME_FurnitureBush01_Flower": {
+        "TextData": {
+          "Namespace": "DT_MapObjectNameText_Common",
+          "Key": "MAPOBJECT_NAME_FurnitureBush01_Flower_TextData",
+          "SourceString": "Arbusto Artificial com Flores A",
+          "LocalizedString": "Arbusto Artificial com Flores A"
+        }
+      },
+      "MAPOBJECT_NAME_FurnitureBush02_Flower": {
+        "TextData": {
+          "Namespace": "DT_MapObjectNameText_Common",
+          "Key": "MAPOBJECT_NAME_FurnitureBush02_Flower_TextData",
+          "SourceString": "Arbusto Artificial com Flores B",
+          "LocalizedString": "Arbusto Artificial com Flores B"
+        }
+      },
+      "MAPOBJECT_NAME_FurnitureBush01_Tropical": {
+        "TextData": {
+          "Namespace": "DT_MapObjectNameText_Common",
+          "Key": "MAPOBJECT_NAME_FurnitureBush01_Tropical_TextData",
+          "SourceString": "Arbusto Tropical Artificial",
+          "LocalizedString": "Arbusto Tropical Artificial"
+        }
+      },
+      "MAPOBJECT_NAME_FurnitureBush01_Snow": {
+        "TextData": {
+          "Namespace": "DT_MapObjectNameText_Common",
+          "Key": "MAPOBJECT_NAME_FurnitureBush01_Snow_TextData",
+          "SourceString": "Arbusto Artificial Branco",
+          "LocalizedString": "Arbusto Artificial Branco"
+        }
+      },
+      "MAPOBJECT_NAME_FurnitureStone01": {
+        "TextData": {
+          "Namespace": "DT_MapObjectNameText_Common",
+          "Key": "MAPOBJECT_NAME_FurnitureStone01_TextData",
+          "SourceString": "Rocha Artificial",
+          "LocalizedString": "Rocha Artificial"
+        }
+      },
+      "MAPOBJECT_NAME_TableCircular_Wood_None": {
+        "TextData": {
+          "Namespace": "DT_MapObjectNameText_Common",
+          "Key": "MAPOBJECT_NAME_TableCircular_Wood_None_TextData",
+          "SourceString": "Mesa Redonda Arrumada",
+          "LocalizedString": "Mesa Redonda Arrumada"
+        }
+      },
+      "MAPOBJECT_NAME_TableSquare_Wood_None": {
+        "TextData": {
+          "Namespace": "DT_MapObjectNameText_Common",
+          "Key": "MAPOBJECT_NAME_TableSquare_Wood_None_TextData",
+          "SourceString": "Mesa Quadrada Arrumada",
+          "LocalizedString": "Mesa Quadrada Arrumada"
+        }
+      },
+      "MAPOBJECT_NAME_JetDragonStatue": {
+        "TextData": {
+          "Namespace": "DT_MapObjectNameText_Common",
+          "Key": "MAPOBJECT_NAME_JetDragonStatue_TextData",
+          "SourceString": "Estátua de Jetragon",
+          "LocalizedString": "Estátua de Jetragon"
+        }
+      },
+      "MAPOBJECT_NAME_IceHorseStatue": {
+        "TextData": {
+          "Namespace": "DT_MapObjectNameText_Common",
+          "Key": "MAPOBJECT_NAME_IceHorseStatue_TextData",
+          "SourceString": "Estátua de Frostallion",
+          "LocalizedString": "Estátua de Frostallion"
+        }
+      },
+      "MAPOBJECT_NAME_ArcadeVideoGame": {
+        "TextData": {
+          "Namespace": "DT_MapObjectNameText_Common",
+          "Key": "MAPOBJECT_NAME_ArcadeVideoGame_TextData",
+          "SourceString": "Máquina de Fliperama",
+          "LocalizedString": "Máquina de Fliperama"
+        }
+      },
+      "MAPOBJECT_NAME_Ancient_MedicalPalBed": {
+        "TextData": {
+          "Namespace": "DT_MapObjectNameText_Common",
+          "Key": "MAPOBJECT_NAME_Ancient_MedicalPalBed_TextData",
+          "SourceString": "Cama para Pals da Civilização Antiga",
+          "LocalizedString": "Cama para Pals da Civilização Antiga"
+        }
+      },
+      "MAPOBJECT_NAME_Ancient_AirConditioner": {
+        "TextData": {
+          "Namespace": "DT_MapObjectNameText_Common",
+          "Key": "MAPOBJECT_NAME_Ancient_AirConditioner_TextData",
+          "SourceString": "Condicionador de Ar da Civilização Antiga",
+          "LocalizedString": "Condicionador de Ar da Civilização Antiga"
+        }
+      },
+      "MAPOBJECT_NAME_Ancient_Spa": {
+        "TextData": {
+          "Namespace": "DT_MapObjectNameText_Common",
+          "Key": "MAPOBJECT_NAME_Ancient_Spa_TextData",
+          "SourceString": "Água Termal da Civilização Antiga",
+          "LocalizedString": "Água Termal da Civilização Antiga"
+        }
+      },
+      "MAPOBJECT_NAME_Clinic": {
+        "TextData": {
+          "Namespace": "DT_MapObjectNameText_Common",
+          "Key": "MAPOBJECT_NAME_Clinic_TextData",
+          "SourceString": "Clínica",
+          "LocalizedString": "Clínica"
+        }
+      },
+      "MAPOBJECT_NAME_Ancient_Clinic": {
+        "TextData": {
+          "Namespace": "DT_MapObjectNameText_Common",
+          "Key": "MAPOBJECT_NAME_Ancient_Clinic_TextData",
+          "SourceString": "Clínica da Civilização Antiga",
+          "LocalizedString": "Clínica da Civilização Antiga"
+        }
+      },
+      "MAPOBJECT_NAME_SkyIslandOrePit": {
+        "TextData": {
+          "Namespace": "DT_MapObjectNameText_Common",
+          "Key": "MAPOBJECT_NAME_SkyIslandOrePit_TextData",
+          "SourceString": "Garimpo de Soralite",
+          "LocalizedString": "Garimpo de Soralite"
+        }
+      },
+      "MAPOBJECT_NAME_DarkIsland_Flag": {
+        "TextData": {
+          "Namespace": "DT_MapObjectNameText_Common",
+          "Key": "MAPOBJECT_NAME_DarkIsland_Flag_TextData",
+          "SourceString": "Estandarte do Povo Decaído",
+          "LocalizedString": "Estandarte do Povo Decaído"
+        }
+      },
+      "MAPOBJECT_NAME_DarkIsland_Banner": {
+        "TextData": {
+          "Namespace": "DT_MapObjectNameText_Common",
+          "Key": "MAPOBJECT_NAME_DarkIsland_Banner_TextData",
+          "SourceString": "Faixa Vertical do Povo Decaído",
+          "LocalizedString": "Faixa Vertical do Povo Decaído"
+        }
+      },
+      "MAPOBJECT_NAME_SkyIsland_Flag": {
+        "TextData": {
+          "Namespace": "DT_MapObjectNameText_Common",
+          "Key": "MAPOBJECT_NAME_SkyIsland_Flag_TextData",
+          "SourceString": "Estandarte da Aliança Celeste",
+          "LocalizedString": "Estandarte da Aliança Celeste"
+        }
+      },
+      "MAPOBJECT_NAME_SkyIsland_Banner": {
+        "TextData": {
+          "Namespace": "DT_MapObjectNameText_Common",
+          "Key": "MAPOBJECT_NAME_SkyIsland_Banner_TextData",
+          "SourceString": "Faixa Vertical da Aliança Celeste",
+          "LocalizedString": "Faixa Vertical da Aliança Celeste"
+        }
+      },
+      "MAPOBJECT_NAME_StationDeforest3": {
+        "TextData": {
+          "Namespace": "DT_MapObjectNameText_Common",
+          "Key": "MAPOBJECT_NAME_StationDeforest3_TextData",
+          "SourceString": "Madeireira II",
+          "LocalizedString": "Madeireira II"
+        }
+      },
+      "MAPOBJECT_NAME_BaseCampWorkHard02": {
+        "TextData": {
+          "Namespace": "DT_MapObjectNameText_Common",
+          "Key": "MAPOBJECT_NAME_BaseCampWorkHard02_TextData",
+          "SourceString": "Plataforma de Monitoramento Requintada",
+          "LocalizedString": "Plataforma de Monitoramento Requintada"
+        }
+      },
+      "MAPOBJECT_NAME_Wooden_SlopedRoofCornerReverse": {
+        "TextData": {
+          "Namespace": "DT_MapObjectNameText_Common",
+          "Key": "MAPOBJECT_NAME_Wooden_SlopedRoofCornerReverse_TextData",
+          "SourceString": "Telhado Inclinado Triangular de Madeira (Invertido)",
+          "LocalizedString": "Telhado Inclinado Triangular de Madeira (Invertido)"
+        }
+      },
+      "MAPOBJECT_NAME_Stone_SlopedRoofCornerReverse": {
+        "TextData": {
+          "Namespace": "DT_MapObjectNameText_Common",
+          "Key": "MAPOBJECT_NAME_Stone_SlopedRoofCornerReverse_TextData",
+          "SourceString": "Telhado Inclinado Triangular de Pedra (Invertido)",
+          "LocalizedString": "Telhado Inclinado Triangular de Pedra (Invertido)"
+        }
+      },
+      "MAPOBJECT_NAME_Iron_SlopedRoofCornerReverse": {
+        "TextData": {
+          "Namespace": "DT_MapObjectNameText_Common",
+          "Key": "MAPOBJECT_NAME_Iron_SlopedRoofCornerReverse_TextData",
+          "SourceString": "Telhado Inclinado Triangular de Metal (Invertido)",
+          "LocalizedString": "Telhado Inclinado Triangular de Metal (Invertido)"
+        }
+      },
+      "MAPOBJECT_NAME_Glass_SlopedRoofCornerReverse": {
+        "TextData": {
+          "Namespace": "DT_MapObjectNameText_Common",
+          "Key": "MAPOBJECT_NAME_Glass_SlopedRoofCornerReverse_TextData",
+          "SourceString": "Telhado Inclinado Triangular de Vidro (Invertido)",
+          "LocalizedString": "Telhado Inclinado Triangular de Vidro (Invertido)"
+        }
+      },
+      "MAPOBJECT_NAME_JapaneseStyle_SlopedRoofCornerReverse": {
+        "TextData": {
+          "Namespace": "DT_MapObjectNameText_Common",
+          "Key": "MAPOBJECT_NAME_JapaneseStyle_SlopedRoofCornerReverse_TextData",
+          "SourceString": "Telhado Inclinado Triangular Japonês (Invertido)",
+          "LocalizedString": "Telhado Inclinado Triangular Japonês (Invertido)"
+        }
+      },
+      "MAPOBJECT_NAME_SF_SlopedRoofCornerReverse": {
+        "TextData": {
+          "Namespace": "DT_MapObjectNameText_Common",
+          "Key": "MAPOBJECT_NAME_SF_SlopedRoofCornerReverse_TextData",
+          "SourceString": "Telhado Inclinado Triangular Despojado (Invertido)",
+          "LocalizedString": "Telhado Inclinado Triangular Despojado (Invertido)"
+        }
+      },
+      "MAPOBJECT_NAME_Ancient_SlopedRoofCornerReverse": {
+        "TextData": {
+          "Namespace": "DT_MapObjectNameText_Common",
+          "Key": "MAPOBJECT_NAME_Ancient_SlopedRoofCornerReverse_TextData",
+          "SourceString": "Telhado Inclinado Triangular da Civilização Antiga (Invertido)",
+          "LocalizedString": "Telhado Inclinado Triangular da Civilização Antiga (Invertido)"
+        }
+      },
+      "MAPOBJECT_NAME_OilPump02": {
+        "TextData": {
+          "Namespace": "DT_MapObjectNameText_Common",
+          "Key": "MAPOBJECT_NAME_OilPump02_TextData",
+          "SourceString": "Extrator de Petróleo de Alta Pressão",
+          "LocalizedString": "Extrator de Petróleo de Alta Pressão"
         }
       }
     }

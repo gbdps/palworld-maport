@@ -752,8 +752,8 @@
         "TextData": {
           "Namespace": "DT_TechnologyNameText_Common",
           "Key": "NAME_RECIPE_Computer_TextData",
-          "SourceString": "en Text",
-          "LocalizedString": "en Text"
+          "SourceString": "<itemName id=|Computer|/>",
+          "LocalizedString": "<itemName id=|Computer|/>"
         }
       },
       "NAME_RECIPE_Gunpowder": {
@@ -5818,6 +5818,878 @@
           "Key": "NAME_RECIPE_OctaviaSet02_TextData",
           "SourceString": "Kit da Colaboração com ULTRAKILL 2",
           "LocalizedString": "Kit da Colaboração com ULTRAKILL 2"
+        }
+      },
+      "NAME_RECIPE_SkyislandIngot": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_SkyislandIngot_TextData",
+          "SourceString": "<itemName id=|SkyislandIngot|/>",
+          "LocalizedString": "<itemName id=|SkyislandIngot|/>"
+        }
+      },
+      "NAME_RECIPE_WaterBuildKit": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_WaterBuildKit_TextData",
+          "SourceString": "<itemName id=|WaterBuildKit|/>",
+          "LocalizedString": "<itemName id=|WaterBuildKit|/>"
+        }
+      },
+      "NAME_RECIPE_SkyBow": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_SkyBow_TextData",
+          "SourceString": "<itemName id=|SkyBow|/>",
+          "LocalizedString": "<itemName id=|SkyBow|/>"
+        }
+      },
+      "NAME_RECIPE_PalSphere_Ancient_1": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_PalSphere_Ancient_1_TextData",
+          "SourceString": "<itemName id=|PalSphere_Ancient_1|/>",
+          "LocalizedString": "<itemName id=|PalSphere_Ancient_1|/>"
+        }
+      },
+      "NAME_RECIPE_SkyHeavyBullet": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_SkyHeavyBullet_TextData",
+          "SourceString": "<itemName id=|SkyHeavyBullet|/>",
+          "LocalizedString": "<itemName id=|SkyHeavyBullet|/>"
+        }
+      },
+      "NAME_RECIPE_SkySubmachineGun": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_SkySubmachineGun_TextData",
+          "SourceString": "<itemName id=|SkySubmachineGun|/>",
+          "LocalizedString": "<itemName id=|SkySubmachineGun|/>"
+        }
+      },
+      "NAME_RECIPE_SkyLightBullet": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_SkyLightBullet_TextData",
+          "SourceString": "<itemName id=|SkyLightBullet|/>",
+          "LocalizedString": "<itemName id=|SkyLightBullet|/>"
+        }
+      },
+      "NAME_RECIPE_AncientArmor": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_AncientArmor_TextData",
+          "SourceString": "<itemName id=|AncientArmor|/>",
+          "LocalizedString": "<itemName id=|AncientArmor|/>"
+        }
+      },
+      "NAME_RECIPE_AncientHelmet": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_AncientHelmet_TextData",
+          "SourceString": "<itemName id=|AncientHelmet|/>",
+          "LocalizedString": "<itemName id=|AncientHelmet|/>"
+        }
+      },
+      "NAME_RECIPE_SkyShotgun": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_SkyShotgun_TextData",
+          "SourceString": "<itemName id=|SkyShotgun|/>",
+          "LocalizedString": "<itemName id=|SkyShotgun|/>"
+        }
+      },
+      "NAME_RECIPE_LaserMiningTool": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_LaserMiningTool_TextData",
+          "SourceString": "<itemName id=|LaserMiningTool|/>",
+          "LocalizedString": "<itemName id=|LaserMiningTool|/>"
+        }
+      },
+      "NAME_RECIPE_SkyAssaultRifle": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_SkyAssaultRifle_TextData",
+          "SourceString": "<itemName id=|SkyAssaultRifle|/>",
+          "LocalizedString": "<itemName id=|SkyAssaultRifle|/>"
+        }
+      },
+      "NAME_RECIPE_SkyGrenadeLauncher": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_SkyGrenadeLauncher_TextData",
+          "SourceString": "<itemName id=|SkyGrenadeLauncher|/>",
+          "LocalizedString": "<itemName id=|SkyGrenadeLauncher|/>"
+        }
+      },
+      "NAME_RECIPE_SkyBeamSword": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_SkyBeamSword_TextData",
+          "SourceString": "<itemName id=|SkyBeamSword|/>",
+          "LocalizedString": "<itemName id=|SkyBeamSword|/>"
+        }
+      },
+      "NAME_RECIPE_WorldTreeIngot": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_WorldTreeIngot_TextData",
+          "SourceString": "<itemName id=|WorldTreeIngot|/>",
+          "LocalizedString": "<itemName id=|WorldTreeIngot|/>"
+        }
+      },
+      "NAME_RECIPE_PalSphere_Ancient_2": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_PalSphere_Ancient_2_TextData",
+          "SourceString": "<itemName id=|PalSphere_Ancient_2|/>",
+          "LocalizedString": "<itemName id=|PalSphere_Ancient_2|/>"
+        }
+      },
+      "NAME_RECIPE_WidePenetrateShotgun": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_WidePenetrateShotgun_TextData",
+          "SourceString": "<itemName id=|WidePenetrateShotgun|/>",
+          "LocalizedString": "<itemName id=|WidePenetrateShotgun|/>"
+        }
+      },
+      "NAME_RECIPE_WidePenetrateShotgunBullet": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_WidePenetrateShotgunBullet_TextData",
+          "SourceString": "<itemName id=|WidePenetrateShotgunBullet|/>",
+          "LocalizedString": "<itemName id=|WidePenetrateShotgunBullet|/>"
+        }
+      },
+      "NAME_RECIPE_AncientArmorHeat": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_AncientArmorHeat_TextData",
+          "SourceString": "<itemName id=|AncientArmorHeat|/>",
+          "LocalizedString": "<itemName id=|AncientArmorHeat|/>"
+        }
+      },
+      "NAME_RECIPE_DroneLauncher": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_DroneLauncher_TextData",
+          "SourceString": "<itemName id=|DroneLauncher|/>",
+          "LocalizedString": "<itemName id=|DroneLauncher|/>"
+        }
+      },
+      "NAME_RECIPE_AncientArmorCold": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_AncientArmorCold_TextData",
+          "SourceString": "<itemName id=|AncientArmorCold|/>",
+          "LocalizedString": "<itemName id=|AncientArmorCold|/>"
+        }
+      },
+      "NAME_RECIPE_ElectricArcAssaultRifle": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_ElectricArcAssaultRifle_TextData",
+          "SourceString": "<itemName id=|ElectricArcAssaultRifle|/>",
+          "LocalizedString": "<itemName id=|ElectricArcAssaultRifle|/>"
+        }
+      },
+      "NAME_RECIPE_ElectricArcAssaultRifleBullet": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_ElectricArcAssaultRifleBullet_TextData",
+          "SourceString": "<itemName id=|ElectricArcAssaultRifleBullet|/>",
+          "LocalizedString": "<itemName id=|ElectricArcAssaultRifleBullet|/>"
+        }
+      },
+      "NAME_RECIPE_AncientArmorWeight": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_AncientArmorWeight_TextData",
+          "SourceString": "<itemName id=|AncientArmorWeight|/>",
+          "LocalizedString": "<itemName id=|AncientArmorWeight|/>"
+        }
+      },
+      "NAME_RECIPE_BeamLauncher": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_BeamLauncher_TextData",
+          "SourceString": "<itemName id=|BeamLauncher|/>",
+          "LocalizedString": "<itemName id=|BeamLauncher|/>"
+        }
+      },
+      "NAME_RECIPE_BeamLauncherBullet": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_BeamLauncherBullet_TextData",
+          "SourceString": "<itemName id=|BeamLauncherBullet|/>",
+          "LocalizedString": "<itemName id=|BeamLauncherBullet|/>"
+        }
+      },
+      "NAME_RECIPE_WingGlider": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_WingGlider_TextData",
+          "SourceString": "<itemName id=|WingGlider|/>",
+          "LocalizedString": "<itemName id=|WingGlider|/>"
+        }
+      },
+      "NAME_RECIPE_AncientBlastFurnace": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_AncientBlastFurnace_TextData",
+          "SourceString": "<mapObjectname id=|AncientBlastFurnace|/>",
+          "LocalizedString": "<mapObjectname id=|AncientBlastFurnace|/>"
+        }
+      },
+      "NAME_RECIPE_AncientWorkBench": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_AncientWorkBench_TextData",
+          "SourceString": "<mapObjectname id=|AncientWorkBench|/>",
+          "LocalizedString": "<mapObjectname id=|AncientWorkBench|/>"
+        }
+      },
+      "NAME_RECIPE_AncientCookingStove": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_AncientCookingStove_TextData",
+          "SourceString": "<mapObjectname id=|AncientCookingStove|/>",
+          "LocalizedString": "<mapObjectname id=|AncientCookingStove|/>"
+        }
+      },
+      "NAME_RECIPE_AncientElectricGenerator": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_AncientElectricGenerator_TextData",
+          "SourceString": "<mapObjectname id=|AncientElectricGenerator|/>",
+          "LocalizedString": "<mapObjectname id=|AncientElectricGenerator|/>"
+        }
+      },
+      "NAME_RECIPE_AncientMultiProduct": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_AncientMultiProduct_TextData",
+          "SourceString": "<mapObjectname id=|AncientMultiProduct|/>",
+          "LocalizedString": "<mapObjectname id=|AncientMultiProduct|/>"
+        }
+      },
+      "NAME_RECIPE_AncientFarmBlock": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_AncientFarmBlock_TextData",
+          "SourceString": "<mapObjectname id=|AncientFarmBlock|/>",
+          "LocalizedString": "<mapObjectname id=|AncientFarmBlock|/>"
+        }
+      },
+      "NAME_RECIPE_AncientRelicRecycler": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_AncientRelicRecycler_TextData",
+          "SourceString": "<mapObjectname id=|AncientRelicRecycler|/>",
+          "LocalizedString": "<mapObjectname id=|AncientRelicRecycler|/>"
+        }
+      },
+      "NAME_RECIPE_SkillUnlock_KingSunfish": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_SkillUnlock_KingSunfish_TextData",
+          "SourceString": "<itemName id=|SkillUnlock_KingSunfish|/>",
+          "LocalizedString": "<itemName id=|SkillUnlock_KingSunfish|/>"
+        }
+      },
+      "NAME_RECIPE_SkillUnlock_KingSunfish_Thunder": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_SkillUnlock_KingSunfish_Thunder_TextData",
+          "SourceString": "<itemName id=|SkillUnlock_KingSunfish_Thunder|/>",
+          "LocalizedString": "<itemName id=|SkillUnlock_KingSunfish_Thunder|/>"
+        }
+      },
+      "NAME_RECIPE_SkillUnlock_Monkey_Fire": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_SkillUnlock_Monkey_Fire_TextData",
+          "SourceString": "<itemName id=|SkillUnlock_Monkey_Fire|/>",
+          "LocalizedString": "<itemName id=|SkillUnlock_Monkey_Fire|/>"
+        }
+      },
+      "NAME_RECIPE_SkillUnlock_ThunderFluffyBird": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_SkillUnlock_ThunderFluffyBird_TextData",
+          "SourceString": "<itemName id=|SkillUnlock_ThunderFluffyBird|/>",
+          "LocalizedString": "<itemName id=|SkillUnlock_ThunderFluffyBird|/>"
+        }
+      },
+      "NAME_RECIPE_SkillUnlock_BlackPuppy_Ice": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_SkillUnlock_BlackPuppy_Ice_TextData",
+          "SourceString": "<itemName id=|SkillUnlock_BlackPuppy_Ice|/>",
+          "LocalizedString": "<itemName id=|SkillUnlock_BlackPuppy_Ice|/>"
+        }
+      },
+      "NAME_RECIPE_SkillUnlock_NightBlueHorse_Neutral": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_SkillUnlock_NightBlueHorse_Neutral_TextData",
+          "SourceString": "<itemName id=|SkillUnlock_NightBlueHorse_Neutral|/>",
+          "LocalizedString": "<itemName id=|SkillUnlock_NightBlueHorse_Neutral|/>"
+        }
+      },
+      "NAME_RECIPE_SkillUnlock_ThunderBird_Ice": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_SkillUnlock_ThunderBird_Ice_TextData",
+          "SourceString": "<itemName id=|SkillUnlock_ThunderBird_Ice|/>",
+          "LocalizedString": "<itemName id=|SkillUnlock_ThunderBird_Ice|/>"
+        }
+      },
+      "NAME_RECIPE_SkillUnlock_GrassGolem": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_SkillUnlock_GrassGolem_TextData",
+          "SourceString": "<itemName id=|SkillUnlock_GrassGolem|/>",
+          "LocalizedString": "<itemName id=|SkillUnlock_GrassGolem|/>"
+        }
+      },
+      "NAME_RECIPE_SkillUnlock_GrassGolem_Dark": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_SkillUnlock_GrassGolem_Dark_TextData",
+          "SourceString": "<itemName id=|SkillUnlock_GrassGolem_Dark|/>",
+          "LocalizedString": "<itemName id=|SkillUnlock_GrassGolem_Dark|/>"
+        }
+      },
+      "NAME_RECIPE_SkillUnlock_WhiteDeer_Dark": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_SkillUnlock_WhiteDeer_Dark_TextData",
+          "SourceString": "<itemName id=|SkillUnlock_WhiteDeer_Dark|/>",
+          "LocalizedString": "<itemName id=|SkillUnlock_WhiteDeer_Dark|/>"
+        }
+      },
+      "NAME_RECIPE_SkillUnlock_GhostDragon": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_SkillUnlock_GhostDragon_TextData",
+          "SourceString": "<itemName id=|SkillUnlock_GhostDragon|/>",
+          "LocalizedString": "<itemName id=|SkillUnlock_GhostDragon|/>"
+        }
+      },
+      "NAME_RECIPE_SkillUnlock_GhostDragon_Fire": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_SkillUnlock_GhostDragon_Fire_TextData",
+          "SourceString": "<itemName id=|SkillUnlock_GhostDragon_Fire|/>",
+          "LocalizedString": "<itemName id=|SkillUnlock_GhostDragon_Fire|/>"
+        }
+      },
+      "NAME_RECIPE_WingGlider_Fuel": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_WingGlider_Fuel_TextData",
+          "SourceString": "<itemName id=|WingGlider_Fuel|/>",
+          "LocalizedString": "<itemName id=|WingGlider_Fuel|/>"
+        }
+      },
+      "NAME_RECIPE_BronzeSword": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_BronzeSword_TextData",
+          "SourceString": "<itemName id=|BronzeSword|/>",
+          "LocalizedString": "<itemName id=|BronzeSword|/>"
+        }
+      },
+      "NAME_RECIPE_Bat3": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_Bat3_TextData",
+          "SourceString": "<itemName id=|Bat3|/>",
+          "LocalizedString": "<itemName id=|Bat3|/>"
+        }
+      },
+      "NAME_RECIPE_Spear_ForestBoss2": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_Spear_ForestBoss2_TextData",
+          "SourceString": "<itemName id=|Spear_ForestBoss2|/>",
+          "LocalizedString": "<itemName id=|Spear_ForestBoss2|/>"
+        }
+      },
+      "NAME_RECIPE_Processed_Wood": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_Processed_Wood_TextData",
+          "SourceString": "<itemName id=|Processed_Wood|/>",
+          "LocalizedString": "<itemName id=|Processed_Wood|/>"
+        }
+      },
+      "NAME_RECIPE_HighGrade_Processed_Wood": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_HighGrade_Processed_Wood_TextData",
+          "SourceString": "<itemName id=|HighGrade_Processed_Wood|/>",
+          "LocalizedString": "<itemName id=|HighGrade_Processed_Wood|/>"
+        }
+      },
+      "NAME_RECIPE_Bio_Coolant": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_Bio_Coolant_TextData",
+          "SourceString": "<itemName id=|Bio_Coolant|/>",
+          "LocalizedString": "<itemName id=|Bio_Coolant|/>"
+        }
+      },
+      "NAME_RECIPE_Corrosive_Solvent": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_Corrosive_Solvent_TextData",
+          "SourceString": "<itemName id=|Corrosive_Solvent|/>",
+          "LocalizedString": "<itemName id=|Corrosive_Solvent|/>"
+        }
+      },
+      "NAME_RECIPE_Bio_Battery": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_Bio_Battery_TextData",
+          "SourceString": "<itemName id=|Bio_Battery|/>",
+          "LocalizedString": "<itemName id=|Bio_Battery|/>"
+        }
+      },
+      "NAME_RECIPE_Thermal_Core": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_Thermal_Core_TextData",
+          "SourceString": "<itemName id=|Thermal_Core|/>",
+          "LocalizedString": "<itemName id=|Thermal_Core|/>"
+        }
+      },
+      "NAME_RECIPE_AIcore": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_AIcore_TextData",
+          "SourceString": "<itemName id=|AIcore|/>",
+          "LocalizedString": "<itemName id=|AIcore|/>"
+        }
+      },
+      "NAME_RECIPE_Supplement": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_Supplement_TextData",
+          "SourceString": "<itemName id=|Supplement|/>",
+          "LocalizedString": "<itemName id=|Supplement|/>"
+        }
+      },
+      "NAME_RECIPE_GasMask": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_GasMask_TextData",
+          "SourceString": "<itemName id=|GasMask|/>",
+          "LocalizedString": "<itemName id=|GasMask|/>"
+        }
+      },
+      "NAME_RECIPE_Accessory_ExplosionResist": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_Accessory_ExplosionResist_TextData",
+          "SourceString": "<itemName id=|Accessory_ExplosionResist|/>",
+          "LocalizedString": "<itemName id=|Accessory_ExplosionResist|/>"
+        }
+      },
+      "NAME_RECIPE_MultiElectricHatchingPalEggWithBreed": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_MultiElectricHatchingPalEggWithBreed_TextData",
+          "SourceString": "<mapObjectname id=|MultiElectricHatchingPalEggWithBreed|/>",
+          "LocalizedString": "<mapObjectname id=|MultiElectricHatchingPalEggWithBreed|/>"
+        }
+      },
+      "NAME_RECIPE_DefenseMachinegun_AutoTurret": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_DefenseMachinegun_AutoTurret_TextData",
+          "SourceString": "<mapObjectname id=|DefenseMachinegun_AutoTurret|/>",
+          "LocalizedString": "<mapObjectname id=|DefenseMachinegun_AutoTurret|/>"
+        }
+      },
+      "NAME_RECIPE_UnlockEquipmentSlot_Weapon_01": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_UnlockEquipmentSlot_Weapon_01_TextData",
+          "SourceString": "<itemName id=|UnlockEquipmentSlot_Weapon_01|/>",
+          "LocalizedString": "<itemName id=|UnlockEquipmentSlot_Weapon_01|/>"
+        }
+      },
+      "NAME_RECIPE_UnlockEquipmentSlot_Weapon_02": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_UnlockEquipmentSlot_Weapon_02_TextData",
+          "SourceString": "<itemName id=|UnlockEquipmentSlot_Weapon_02|/>",
+          "LocalizedString": "<itemName id=|UnlockEquipmentSlot_Weapon_02|/>"
+        }
+      },
+      "NAME_RECIPE_SkyBowArrow": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_SkyBowArrow_TextData",
+          "SourceString": "<itemName id=|SkyBowArrow|/>",
+          "LocalizedString": "<itemName id=|SkyBowArrow|/>"
+        }
+      },
+      "NAME_RECIPE_SkySubmachineGunBullet": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_SkySubmachineGunBullet_TextData",
+          "SourceString": "<itemName id=|SkySubmachineGunBullet|/>",
+          "LocalizedString": "<itemName id=|SkySubmachineGunBullet|/>"
+        }
+      },
+      "NAME_RECIPE_SkyShotgunBullet": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_SkyShotgunBullet_TextData",
+          "SourceString": "<itemName id=|SkyShotgunBullet|/>",
+          "LocalizedString": "<itemName id=|SkyShotgunBullet|/>"
+        }
+      },
+      "NAME_RECIPE_SkyAssaultRifleBullet": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_SkyAssaultRifleBullet_TextData",
+          "SourceString": "<itemName id=|SkyAssaultRifleBullet|/>",
+          "LocalizedString": "<itemName id=|SkyAssaultRifleBullet|/>"
+        }
+      },
+      "NAME_RECIPE_SkyGrenadeLauncherBullet": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_SkyGrenadeLauncherBullet_TextData",
+          "SourceString": "<itemName id=|SkyGrenadeLauncherBullet|/>",
+          "LocalizedString": "<itemName id=|SkyGrenadeLauncherBullet|/>"
+        }
+      },
+      "NAME_RECIPE_Ancient_Houseset": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_Ancient_Houseset_TextData",
+          "SourceString": "Kit de construção da civilização antiga",
+          "LocalizedString": "Kit de construção da civilização antiga"
+        }
+      },
+      "NAME_RECIPE_SkyIslandOrePit": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_SkyIslandOrePit_TextData",
+          "SourceString": "Garimpo de Soralite",
+          "LocalizedString": "Garimpo de Soralite"
+        }
+      },
+      "NAME_RECIPE_FurnitureTree_Green": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_FurnitureTree_Green_TextData",
+          "SourceString": "Kit de árvores artificias",
+          "LocalizedString": "Kit de árvores artificias"
+        }
+      },
+      "NAME_RECIPE_FurnitureTree_Red": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_FurnitureTree_Red_TextData",
+          "SourceString": "Kit de árvores artificiais de folhas vermelhas",
+          "LocalizedString": "Kit de árvores artificiais de folhas vermelhas"
+        }
+      },
+      "NAME_RECIPE_FurnitureTree_Yellow": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_FurnitureTree_Yellow_TextData",
+          "SourceString": "Kit de árvores artificiais de folhas amarelas",
+          "LocalizedString": "Kit de árvores artificiais de folhas amarelas"
+        }
+      },
+      "NAME_RECIPE_FurnitureTree_Cherry": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_FurnitureTree_Cherry_TextData",
+          "SourceString": "Kit de cerejeiras artificiais",
+          "LocalizedString": "Kit de cerejeiras artificiais"
+        }
+      },
+      "NAME_RECIPE_FurnitureTree_Tropical": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_FurnitureTree_Tropical_TextData",
+          "SourceString": "Kit de árvores tropicais artificias",
+          "LocalizedString": "Kit de árvores tropicais artificias"
+        }
+      },
+      "NAME_RECIPE_FurnitureTree_Snow": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_FurnitureTree_Snow_TextData",
+          "SourceString": "Kit de árvores artificiais cobertas de neve",
+          "LocalizedString": "Kit de árvores artificiais cobertas de neve"
+        }
+      },
+      "NAME_RECIPE_FurnitureTree_Desert": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_FurnitureTree_Desert_TextData",
+          "SourceString": "Kit de árvores artificias de deserto",
+          "LocalizedString": "Kit de árvores artificias de deserto"
+        }
+      },
+      "NAME_RECIPE_FurnitureTree_Bamboo": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_FurnitureTree_Bamboo_TextData",
+          "SourceString": "Kit de bambus artificiais",
+          "LocalizedString": "Kit de bambus artificiais"
+        }
+      },
+      "NAME_RECIPE_TableCircular": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_TableCircular_TextData",
+          "SourceString": "Kit de mesas arrumadas",
+          "LocalizedString": "Kit de mesas arrumadas"
+        }
+      },
+      "NAME_RECIPE_JetDragonStatue": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_JetDragonStatue_TextData",
+          "SourceString": "<mapObjectname id=|JetDragonStatue|/>",
+          "LocalizedString": "<mapObjectname id=|JetDragonStatue|/>"
+        }
+      },
+      "NAME_RECIPE_IceHorseStatue": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_IceHorseStatue_TextData",
+          "SourceString": "<mapObjectname id=|IceHorseStatue|/>",
+          "LocalizedString": "<mapObjectname id=|IceHorseStatue|/>"
+        }
+      },
+      "NAME_RECIPE_DarkIslandFlagSet": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_DarkIslandFlagSet_TextData",
+          "SourceString": "Kit de bandeiras do Povo Decaído",
+          "LocalizedString": "Kit de bandeiras do Povo Decaído"
+        }
+      },
+      "NAME_RECIPE_SkyIslandFlagSet": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_SkyIslandFlagSet_TextData",
+          "SourceString": "Kit de bandeiras da Aliança Celeste",
+          "LocalizedString": "Kit de bandeiras da Aliança Celeste"
+        }
+      },
+      "NAME_RECIPE_SkillUnlock_CubeTurtle": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_SkillUnlock_CubeTurtle_TextData",
+          "SourceString": "<itemName id=|SkillUnlock_CubeTurtle|/>",
+          "LocalizedString": "<itemName id=|SkillUnlock_CubeTurtle|/>"
+        }
+      },
+      "NAME_RECIPE_SkillUnlock_CubeTurtle_Neutral": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_SkillUnlock_CubeTurtle_Neutral_TextData",
+          "SourceString": "<itemName id=|SkillUnlock_CubeTurtle_Neutral|/>",
+          "LocalizedString": "<itemName id=|SkillUnlock_CubeTurtle_Neutral|/>"
+        }
+      },
+      "NAME_RECIPE_SkillUnlock_VolcanoDragon": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_SkillUnlock_VolcanoDragon_TextData",
+          "SourceString": "<itemName id=|SkillUnlock_VolcanoDragon|/>",
+          "LocalizedString": "<itemName id=|SkillUnlock_VolcanoDragon|/>"
+        }
+      },
+      "NAME_RECIPE_SkillUnlock_VolcanoDragon_Ice": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_SkillUnlock_VolcanoDragon_Ice_TextData",
+          "SourceString": "<itemName id=|SkillUnlock_VolcanoDragon_Ice|/>",
+          "LocalizedString": "<itemName id=|SkillUnlock_VolcanoDragon_Ice|/>"
+        }
+      },
+      "NAME_RECIPE_SkillUnlock_Kirin_Ice": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_SkillUnlock_Kirin_Ice_TextData",
+          "SourceString": "<itemName id=|SkillUnlock_Kirin_Ice|/>",
+          "LocalizedString": "<itemName id=|SkillUnlock_Kirin_Ice|/>"
+        }
+      },
+      "NAME_RECIPE_SkillUnlock_Thunderdog_Ice": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_SkillUnlock_Thunderdog_Ice_TextData",
+          "SourceString": "<itemName id=|SkillUnlock_Thunderdog_Ice|/>",
+          "LocalizedString": "<itemName id=|SkillUnlock_Thunderdog_Ice|/>"
+        }
+      },
+      "NAME_RECIPE_SkillUnlock_DomeArmorDragon": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_SkillUnlock_DomeArmorDragon_TextData",
+          "SourceString": "<itemName id=|SkillUnlock_DomeArmorDragon|/>",
+          "LocalizedString": "<itemName id=|SkillUnlock_DomeArmorDragon|/>"
+        }
+      },
+      "NAME_RECIPE_SkillUnlock_SumoDog": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_SkillUnlock_SumoDog_TextData",
+          "SourceString": "<itemName id=|SkillUnlock_SumoDog|/>",
+          "LocalizedString": "<itemName id=|SkillUnlock_SumoDog|/>"
+        }
+      },
+      "NAME_RECIPE_SkillUnlock_IceSeal_Ground": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_SkillUnlock_IceSeal_Ground_TextData",
+          "SourceString": "<itemName id=|SkillUnlock_IceSeal_Ground|/>",
+          "LocalizedString": "<itemName id=|SkillUnlock_IceSeal_Ground|/>"
+        }
+      },
+      "NAME_RECIPE_SkillUnlock_ThiefBird": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_SkillUnlock_ThiefBird_TextData",
+          "SourceString": "<itemName id=|SkillUnlock_ThiefBird|/>",
+          "LocalizedString": "<itemName id=|SkillUnlock_ThiefBird|/>"
+        }
+      },
+      "NAME_RECIPE_SkillUnlock_BlueSkyDragon": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_SkillUnlock_BlueSkyDragon_TextData",
+          "SourceString": "<itemName id=|SkillUnlock_BlueSkyDragon|/>",
+          "LocalizedString": "<itemName id=|SkillUnlock_BlueSkyDragon|/>"
+        }
+      },
+      "NAME_RECIPE_StationDeforest3": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_StationDeforest3_TextData",
+          "SourceString": "<mapObjectname id=|StationDeforest3|/>",
+          "LocalizedString": "<mapObjectname id=|StationDeforest3|/>"
+        }
+      },
+      "NAME_RECIPE_BaseCampWorkHard02": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_BaseCampWorkHard02_TextData",
+          "SourceString": "<mapObjectname id=|BaseCampWorkHard02|/>",
+          "LocalizedString": "<mapObjectname id=|BaseCampWorkHard02|/>"
+        }
+      },
+      "NAME_RECIPE_BaseCampWorkHard03": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_BaseCampWorkHard03_TextData",
+          "SourceString": "<mapObjectname id=|BaseCampWorkHard03|/>",
+          "LocalizedString": "<mapObjectname id=|BaseCampWorkHard03|/>"
+        }
+      },
+      "NAME_RECIPE_Ancient_Spa": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_Ancient_Spa_TextData",
+          "SourceString": "<mapObjectname id=|Ancient_Spa|/>",
+          "LocalizedString": "<mapObjectname id=|Ancient_Spa|/>"
+        }
+      },
+      "NAME_RECIPE_Clinic": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_Clinic_TextData",
+          "SourceString": "<mapObjectname id=|Clinic|/>",
+          "LocalizedString": "<mapObjectname id=|Clinic|/>"
+        }
+      },
+      "NAME_RECIPE_Ancient_Clinic": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_Ancient_Clinic_TextData",
+          "SourceString": "<mapObjectname id=|Ancient_Clinic|/>",
+          "LocalizedString": "<mapObjectname id=|Ancient_Clinic|/>"
+        }
+      },
+      "NAME_RECIPE_Cake02": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_Cake02_TextData",
+          "SourceString": "<itemName id=|Cake02|/>",
+          "LocalizedString": "<itemName id=|Cake02|/>"
+        }
+      },
+      "NAME_RECIPE_Cake03": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_Cake03_TextData",
+          "SourceString": "<itemName id=|Cake03|/>",
+          "LocalizedString": "<itemName id=|Cake03|/>"
+        }
+      },
+      "NAME_RECIPE_Cake04": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_Cake04_TextData",
+          "SourceString": "<itemName id=|Cake04|/>",
+          "LocalizedString": "<itemName id=|Cake04|/>"
+        }
+      },
+      "NAME_RECIPE_Cake05": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_Cake05_TextData",
+          "SourceString": "<itemName id=|Cake05|/>",
+          "LocalizedString": "<itemName id=|Cake05|/>"
+        }
+      },
+      "NAME_RECIPE_SkillUnlock_LotusDragon": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_SkillUnlock_LotusDragon_TextData",
+          "SourceString": "<itemName id=|SkillUnlock_LotusDragon|/>",
+          "LocalizedString": "<itemName id=|SkillUnlock_LotusDragon|/>"
+        }
+      },
+      "NAME_RECIPE_Shield_07": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_Shield_07_TextData",
+          "SourceString": "<itemName id=|Shield_07|/>",
+          "LocalizedString": "<itemName id=|Shield_07|/>"
+        }
+      },
+      "NAME_RECIPE_Ancient_MedicalPalBed": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_Ancient_MedicalPalBed_TextData",
+          "SourceString": "<mapObjectname id=|Ancient_MedicalPalBed|/>",
+          "LocalizedString": "<mapObjectname id=|Ancient_MedicalPalBed|/>"
+        }
+      },
+      "NAME_RECIPE_OilPump02": {
+        "TextData": {
+          "Namespace": "DT_TechnologyNameText_Common",
+          "Key": "NAME_RECIPE_OilPump02_TextData",
+          "SourceString": "<mapObjectName id=|OilPump02|/>",
+          "LocalizedString": "<mapObjectName id=|OilPump02|/>"
         }
       }
     }

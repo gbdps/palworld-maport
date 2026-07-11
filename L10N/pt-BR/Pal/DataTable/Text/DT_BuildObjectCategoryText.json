@@ -659,6 +659,14 @@
           "SourceString": "Outros",
           "LocalizedString": "Outros"
         }
+      },
+      "CATEGORY_TYPE_UI_Ancient": {
+        "TextData": {
+          "Namespace": "DT_BuildObjectCategoryText",
+          "Key": "CATEGORY_TYPE_UI_Ancient_TextData",
+          "SourceString": "Civilização antiga",
+          "LocalizedString": "Civilização antiga"
+        }
       }
     }
   }

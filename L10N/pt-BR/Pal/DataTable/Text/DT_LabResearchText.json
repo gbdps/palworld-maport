@@ -52,6 +52,14 @@
           "LocalizedString": "Velocidade de Trabalho Manual Nv. 5"
         }
       },
+      "NAME_HANDCRAFT21": {
+        "TextData": {
+          "Namespace": "DT_LabResearchText",
+          "Key": "NAME_HANDCRAFT21_TextData",
+          "SourceString": "Velocidade de Trabalho Manual Nv. 6",
+          "LocalizedString": "Velocidade de Trabalho Manual Nv. 6"
+        }
+      },
       "NAME_HANDCRAFT6": {
         "TextData": {
           "Namespace": "DT_LabResearchText",
@@ -64,8 +72,8 @@
         "TextData": {
           "Namespace": "DT_LabResearchText",
           "Key": "NAME_HANDCRAFT7_TextData",
-          "SourceString": "Economia na Produção de Engrenagens Pal Nv. 1",
-          "LocalizedString": "Economia na Produção de Engrenagens Pal Nv. 1"
+          "SourceString": "Economia na Produção de Equipamentos de Pal Nv. 1",
+          "LocalizedString": "Economia na Produção de Equipamentos de Pal Nv. 1"
         }
       },
       "NAME_HANDCRAFT8": {
@@ -88,8 +96,8 @@
         "TextData": {
           "Namespace": "DT_LabResearchText",
           "Key": "NAME_HANDCRAFT10_TextData",
-          "SourceString": "Economia na Produção de Engrenagens Pal Nv. 2",
-          "LocalizedString": "Economia na Produção de Engrenagens Pal Nv. 2"
+          "SourceString": "Economia na Produção de Equipamentos de Pal Nv. 2",
+          "LocalizedString": "Economia na Produção de Equipamentos de Pal Nv. 2"
         }
       },
       "NAME_HANDCRAFT11": {
@@ -130,6 +138,14 @@
           "Key": "NAME_HANDCRAFT15_TextData",
           "SourceString": "Fortalecimento de Pals na Base Nv. 2",
           "LocalizedString": "Fortalecimento de Pals na Base Nv. 2"
+        }
+      },
+      "NAME_HANDCRAFT22": {
+        "TextData": {
+          "Namespace": "DT_LabResearchText",
+          "Key": "NAME_HANDCRAFT22_TextData",
+          "SourceString": "Fortalecimento de Pals na Base Nv. 3",
+          "LocalizedString": "Fortalecimento de Pals na Base Nv. 3"
         }
       },
       "NAME_HANDCRAFT16": {
@@ -220,6 +236,14 @@
           "LocalizedString": "Trabalho de Acender Fogo Nv. 5"
         }
       },
+      "NAME_EMITFIRE19": {
+        "TextData": {
+          "Namespace": "DT_LabResearchText",
+          "Key": "NAME_EMITFIRE19_TextData",
+          "SourceString": "Trabalho de Acender Fogo Nv. 6",
+          "LocalizedString": "Trabalho de Acender Fogo Nv. 6"
+        }
+      },
       "NAME_EMITFIRE6": {
         "TextData": {
           "Namespace": "DT_LabResearchText",
@@ -282,6 +306,14 @@
           "Key": "NAME_EMITFIRE13_TextData",
           "SourceString": "Fortalecimento de Pals na Base Nv. 2",
           "LocalizedString": "Fortalecimento de Pals na Base Nv. 2"
+        }
+      },
+      "NAME_EMITFIRE20": {
+        "TextData": {
+          "Namespace": "DT_LabResearchText",
+          "Key": "NAME_EMITFIRE20_TextData",
+          "SourceString": "Fortalecimento de Pals na Base Nv. 3",
+          "LocalizedString": "Fortalecimento de Pals na Base Nv. 3"
         }
       },
       "NAME_EMITFIRE14": {
@@ -372,6 +404,14 @@
           "LocalizedString": "Trabalho de Rega Nv. 5"
         }
       },
+      "NAME_WATERING17": {
+        "TextData": {
+          "Namespace": "DT_LabResearchText",
+          "Key": "NAME_WATERING17_TextData",
+          "SourceString": "Trabalho de Rega Nv. 6",
+          "LocalizedString": "Trabalho de Rega Nv. 6"
+        }
+      },
       "NAME_WATERING6": {
         "TextData": {
           "Namespace": "DT_LabResearchText",
@@ -434,6 +474,14 @@
           "Key": "NAME_WATERING13_TextData",
           "SourceString": "Fortalecimento de Pals na Base Nv. 2",
           "LocalizedString": "Fortalecimento de Pals na Base Nv. 2"
+        }
+      },
+      "NAME_WATERING18": {
+        "TextData": {
+          "Namespace": "DT_LabResearchText",
+          "Key": "NAME_WATERING18_TextData",
+          "SourceString": "Fortalecimento de Pals na Base Nv. 3",
+          "LocalizedString": "Fortalecimento de Pals na Base Nv. 3"
         }
       },
       "NAME_WATERING14": {
@@ -506,6 +554,14 @@
           "Key": "NAME_SEEDING5_TextData",
           "SourceString": "Trabalho de Plantio Nv. 5",
           "LocalizedString": "Trabalho de Plantio Nv. 5"
+        }
+      },
+      "NAME_SEEDING18": {
+        "TextData": {
+          "Namespace": "DT_LabResearchText",
+          "Key": "NAME_SEEDING18_TextData",
+          "SourceString": "Trabalho de Plantio Nv. 6",
+          "LocalizedString": "Trabalho de Plantio Nv. 6"
         }
       },
       "NAME_SEEDING6": {
@@ -588,6 +644,14 @@
           "LocalizedString": "Fortalecimento de Pals na Base Nv. 2"
         }
       },
+      "NAME_SEEDING19": {
+        "TextData": {
+          "Namespace": "DT_LabResearchText",
+          "Key": "NAME_SEEDING19_TextData",
+          "SourceString": "Fortalecimento de Pals na Base Nv. 3",
+          "LocalizedString": "Fortalecimento de Pals na Base Nv. 3"
+        }
+      },
       "NAME_SEEDING16": {
         "TextData": {
           "Namespace": "DT_LabResearchText",
@@ -660,6 +724,14 @@
           "LocalizedString": "Trabalho de Geração de Energia Nv. 5"
         }
       },
+      "NAME_GEN_ENERGY17": {
+        "TextData": {
+          "Namespace": "DT_LabResearchText",
+          "Key": "NAME_GEN_ENERGY17_TextData",
+          "SourceString": "Trabalho de Geração de Energia Nv. 6",
+          "LocalizedString": "Trabalho de Geração de Energia Nv. 6"
+        }
+      },
       "NAME_GEN_ENERGY6": {
         "TextData": {
           "Namespace": "DT_LabResearchText",
@@ -714,6 +786,14 @@
           "Key": "NAME_GEN_ENERGY12_TextData",
           "SourceString": "Fortalecimento de Pals na Base Nv. 2",
           "LocalizedString": "Fortalecimento de Pals na Base Nv. 2"
+        }
+      },
+      "NAME_GEN_ENERGY18": {
+        "TextData": {
+          "Namespace": "DT_LabResearchText",
+          "Key": "NAME_GEN_ENERGY18_TextData",
+          "SourceString": "Fortalecimento de Pals na Base Nv. 3",
+          "LocalizedString": "Fortalecimento de Pals na Base Nv. 3"
         }
       },
       "NAME_GEN_ENERGY13": {
@@ -796,6 +876,14 @@
           "LocalizedString": "Trabalho de Corte de Árvores Nv. 5"
         }
       },
+      "NAME_DEFOREST17": {
+        "TextData": {
+          "Namespace": "DT_LabResearchText",
+          "Key": "NAME_DEFOREST17_TextData",
+          "SourceString": "Trabalho de Corte de Árvores Nv. 6",
+          "LocalizedString": "Trabalho de Corte de Árvores Nv. 6"
+        }
+      },
       "NAME_DEFOREST6": {
         "TextData": {
           "Namespace": "DT_LabResearchText",
@@ -876,6 +964,14 @@
           "LocalizedString": "Fortalecimento de Pals na Base Nv. 2"
         }
       },
+      "NAME_DEFOREST18": {
+        "TextData": {
+          "Namespace": "DT_LabResearchText",
+          "Key": "NAME_DEFOREST18_TextData",
+          "SourceString": "Fortalecimento de Pals na Base Nv. 3",
+          "LocalizedString": "Fortalecimento de Pals na Base Nv. 3"
+        }
+      },
       "NAME_DEFOREST16": {
         "TextData": {
           "Namespace": "DT_LabResearchText",
@@ -930,6 +1026,14 @@
           "Key": "NAME_MINING5_TextData",
           "SourceString": "Trabalho de Garimpo Nv. 5",
           "LocalizedString": "Trabalho de Garimpo Nv. 5"
+        }
+      },
+      "NAME_MINING18": {
+        "TextData": {
+          "Namespace": "DT_LabResearchText",
+          "Key": "NAME_MINING18_TextData",
+          "SourceString": "Trabalho de Garimpo Nv. 6",
+          "LocalizedString": "Trabalho de Garimpo Nv. 6"
         }
       },
       "NAME_MINING6": {
@@ -994,6 +1098,14 @@
           "Key": "NAME_MINING13_TextData",
           "SourceString": "Fortalecimento de Pals na Base Nv. 2",
           "LocalizedString": "Fortalecimento de Pals na Base Nv. 2"
+        }
+      },
+      "NAME_MINING19": {
+        "TextData": {
+          "Namespace": "DT_LabResearchText",
+          "Key": "NAME_MINING19_TextData",
+          "SourceString": "Fortalecimento de Pals na Base Nv. 3",
+          "LocalizedString": "Fortalecimento de Pals na Base Nv. 3"
         }
       },
       "NAME_MINING14": {
@@ -1076,6 +1188,14 @@
           "LocalizedString": "Trabalho de Refrigeração Nv. 4"
         }
       },
+      "NAME_COOL18": {
+        "TextData": {
+          "Namespace": "DT_LabResearchText",
+          "Key": "NAME_COOL18_TextData",
+          "SourceString": "Trabalho de Refrigeração Nv. 5",
+          "LocalizedString": "Trabalho de Refrigeração Nv. 5"
+        }
+      },
       "NAME_COOL6": {
         "TextData": {
           "Namespace": "DT_LabResearchText",
@@ -1138,6 +1258,14 @@
           "Key": "NAME_COOL13_TextData",
           "SourceString": "Fortalecimento de Pals na Base Nv. 2",
           "LocalizedString": "Fortalecimento de Pals na Base Nv. 2"
+        }
+      },
+      "NAME_COOL19": {
+        "TextData": {
+          "Namespace": "DT_LabResearchText",
+          "Key": "NAME_COOL19_TextData",
+          "SourceString": "Fortalecimento de Pals na Base Nv. 3",
+          "LocalizedString": "Fortalecimento de Pals na Base Nv. 3"
         }
       },
       "NAME_COOL14": {
@@ -1220,6 +1348,14 @@
           "LocalizedString": "Trabalho de Manipulação de Remédios Nv. 5"
         }
       },
+      "NAME_MEDICINE14": {
+        "TextData": {
+          "Namespace": "DT_LabResearchText",
+          "Key": "NAME_MEDICINE14_TextData",
+          "SourceString": "Trabalho de Manipulação de Remédios Nv. 6",
+          "LocalizedString": "Trabalho de Manipulação de Remédios Nv. 6"
+        }
+      },
       "NAME_MEDICINE6": {
         "TextData": {
           "Namespace": "DT_LabResearchText",
@@ -1250,6 +1386,14 @@
           "Key": "NAME_MEDICINE9_TextData",
           "SourceString": "Fortalecimento de Pals na Base Nv. 2",
           "LocalizedString": "Fortalecimento de Pals na Base Nv. 2"
+        }
+      },
+      "NAME_MEDICINE15": {
+        "TextData": {
+          "Namespace": "DT_LabResearchText",
+          "Key": "NAME_MEDICINE15_TextData",
+          "SourceString": "Fortalecimento de Pals na Base Nv. 3",
+          "LocalizedString": "Fortalecimento de Pals na Base Nv. 3"
         }
       },
       "NAME_MEDICINE10": {
@@ -1496,8 +1640,8 @@
         "TextData": {
           "Namespace": "DT_LabResearchText",
           "Key": "EFFECT_OPTION_ITEM_PalGear_TextData",
-          "SourceString": "Engrenagens Pal",
-          "LocalizedString": "Engrenagens Pal"
+          "SourceString": "Equipamento de Pal",
+          "LocalizedString": "Equipamento de Pal"
         }
       }
     }

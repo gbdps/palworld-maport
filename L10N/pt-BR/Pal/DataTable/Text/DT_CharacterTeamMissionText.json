@@ -123,6 +123,38 @@
           "SourceString": "Ruínas Antigas do Povo Decaído",
           "LocalizedString": "Ruínas Antigas do Povo Decaído"
         }
+      },
+      "DUNGEON_SKYISLAND": {
+        "TextData": {
+          "Namespace": "DT_CharacterTeamMissionText",
+          "Key": "DUNGEON_SKYISLAND_TextData",
+          "SourceString": "Ilha Flutuante do Esplendor Celeste",
+          "LocalizedString": "Ilha Flutuante do Esplendor Celeste"
+        }
+      },
+      "DUNGEON_WORLDTREE": {
+        "TextData": {
+          "Namespace": "DT_CharacterTeamMissionText",
+          "Key": "DUNGEON_WORLDTREE_TextData",
+          "SourceString": "Ruínas da Cidade Subterrânea da Árvore Mundial",
+          "LocalizedString": "Ruínas da Cidade Subterrânea da Árvore Mundial"
+        }
+      },
+      "DUNGEON_SKYISLANDHARD": {
+        "TextData": {
+          "Namespace": "DT_CharacterTeamMissionText",
+          "Key": "DUNGEON_SKYISLANDHARD_TextData",
+          "SourceString": "Caverna Dracônica do Esplendor Celeste",
+          "LocalizedString": "Caverna Dracônica do Esplendor Celeste"
+        }
+      },
+      "DUNGEON_WORLDTREEHARD": {
+        "TextData": {
+          "Namespace": "DT_CharacterTeamMissionText",
+          "Key": "DUNGEON_WORLDTREEHARD_TextData",
+          "SourceString": "Zona Proibida da Árvore Mundial",
+          "LocalizedString": "Zona Proibida da Árvore Mundial"
+        }
       }
     }
   }

@@ -1412,6 +1412,14 @@
           "LocalizedString": "Gancho com Chifre"
         }
       },
+      "ACTION_SKILL_Unique_Deer_Ground_DirtyHorn": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "ACTION_SKILL_Unique_Deer_Ground_DirtyHorn_TextData",
+          "SourceString": "Chifre de Lama",
+          "LocalizedString": "Chifre de Lama"
+        }
+      },
       "ACTION_SKILL_Unique_Garm_Bite": {
         "TextData": {
           "Namespace": "DT_SkillNameText_Common",
@@ -1442,6 +1450,14 @@
           "Key": "ACTION_SKILL_Unique_FlowerDinosaur_Whip_TextData",
           "SourceString": "Colisão Botânica",
           "LocalizedString": "Colisão Botânica"
+        }
+      },
+      "ACTION_SKILL_Unique_FlowerDinosaur_Electric_ThunderWhip": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "ACTION_SKILL_Unique_FlowerDinosaur_Electric_ThunderWhip_TextData",
+          "SourceString": "Colisão Relâmpago",
+          "LocalizedString": "Colisão Relâmpago"
         }
       },
       "ACTION_SKILL_Unique_SheepBall_Roll": {
@@ -1500,6 +1516,14 @@
           "LocalizedString": "Combo Terrestre do Gorila"
         }
       },
+      "ACTION_SKILL_Unique_Gorilla_Ground_EarthPunch": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "ACTION_SKILL_Unique_Gorilla_Ground_EarthPunch_TextData",
+          "SourceString": "Combo Trepidante do Gorila",
+          "LocalizedString": "Combo Trepidante do Gorila"
+        }
+      },
       "ACTION_SKILL_Unique_Grassmammoth_Earthquake": {
         "TextData": {
           "Namespace": "DT_SkillNameText_Common",
@@ -1554,6 +1578,14 @@
           "Key": "ACTION_SKILL_Unique_Baphomet_SwallowKite_TextData",
           "SourceString": "Garra do Fogo Infernal",
           "LocalizedString": "Garra do Fogo Infernal"
+        }
+      },
+      "ACTION_SKILL_Unique_Baphomet_Dark_DarkKite": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "ACTION_SKILL_Unique_Baphomet_Dark_DarkKite_TextData",
+          "SourceString": "Garra Pesadelo",
+          "LocalizedString": "Garra Pesadelo"
         }
       },
       "ACTION_SKILL_Unique_BirdDragon_FireBreath": {
@@ -1740,6 +1772,14 @@
           "LocalizedString": "Asas de Cristal"
         }
       },
+      "ACTION_SKILL_Unique_IceHorse_Dark_DarkBladeAttack": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "ACTION_SKILL_Unique_IceHorse_Dark_DarkBladeAttack_TextData",
+          "SourceString": "Asas Negras",
+          "LocalizedString": "Asas Negras"
+        }
+      },
       "ACTION_SKILL_Unique_JetDragon_JumpBeam": {
         "TextData": {
           "Namespace": "DT_SkillNameText_Common",
@@ -1754,6 +1794,14 @@
           "Key": "ACTION_SKILL_Unique_KingAlpaca_BodyPress_TextData",
           "SourceString": "Prensa Real",
           "LocalizedString": "Prensa Real"
+        }
+      },
+      "ACTION_SKILL_Unique_KingAlpaca_Ice_IcePress": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "ACTION_SKILL_Unique_KingAlpaca_Ice_IcePress_TextData",
+          "SourceString": "Prensa Regelante",
+          "LocalizedString": "Prensa Regelante"
         }
       },
       "ACTION_SKILL_Unique_KingBahamut_AirCrash": {
@@ -1834,6 +1882,14 @@
           "Key": "ACTION_SKILL_Unique_SakuraSaurus_SideTackle_TextData",
           "SourceString": "Colisão de Corpo",
           "LocalizedString": "Colisão de Corpo"
+        }
+      },
+      "ACTION_SKILL_Unique_SakuraSaurus_Water_SplashTackle": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "ACTION_SKILL_Unique_SakuraSaurus_Water_SplashTackle_TextData",
+          "SourceString": "Empurrão Salpicador",
+          "LocalizedString": "Empurrão Salpicador"
         }
       },
       "ACTION_SKILL_Unique_SoldierBee_NeedleLance": {
@@ -2436,6 +2492,590 @@
           "LocalizedString": "Luz da Purificação"
         }
       },
+      "ACTION_SKILL_Unique_KingWhale_WaveTackle": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "ACTION_SKILL_Unique_KingWhale_WaveTackle_TextData",
+          "SourceString": "Investida de Tsunâmi",
+          "LocalizedString": "Investida de Tsunâmi"
+        }
+      },
+      "ACTION_SKILL_Unique_KingWhale_Breaching": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "ACTION_SKILL_Unique_KingWhale_Breaching_TextData",
+          "SourceString": "Salto Grandioso",
+          "LocalizedString": "Salto Grandioso"
+        }
+      },
+      "ACTION_SKILL_Unique_KingWhale_HomingBubble": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "ACTION_SKILL_Unique_KingWhale_HomingBubble_TextData",
+          "SourceString": "Chuva de Bolhas",
+          "LocalizedString": "Chuva de Bolhas"
+        }
+      },
+      "ACTION_SKILL_CreepingBubble": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "ACTION_SKILL_CreepingBubble_TextData",
+          "SourceString": "Marcha de Bolhas",
+          "LocalizedString": "Marcha de Bolhas"
+        }
+      },
+      "ACTION_SKILL_Unique_KingWhale_AquaBlade": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "ACTION_SKILL_Unique_KingWhale_AquaBlade_TextData",
+          "SourceString": "Lâmina Marinha",
+          "LocalizedString": "Lâmina Marinha"
+        }
+      },
+      "ACTION_SKILL_Unique_KingWhale_Maelstrom": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "ACTION_SKILL_Unique_KingWhale_Maelstrom_TextData",
+          "SourceString": "Voragem",
+          "LocalizedString": "Voragem"
+        }
+      },
+      "ACTION_SKILL_Unique_KingWhale_AquaTornado": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "ACTION_SKILL_Unique_KingWhale_AquaTornado_TextData",
+          "SourceString": "Tornado de Água",
+          "LocalizedString": "Tornado de Água"
+        }
+      },
+      "ACTION_SKILL_Unique_BlueSkyDragon_Tossin": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "ACTION_SKILL_Unique_BlueSkyDragon_Tossin_TextData",
+          "SourceString": "Acometida do Dragão das Águas",
+          "LocalizedString": "Acometida do Dragão das Águas"
+        }
+      },
+      "ACTION_SKILL_Unique_BlueSkyDragon_SweepBreath": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "ACTION_SKILL_Unique_BlueSkyDragon_SweepBreath_TextData",
+          "SourceString": "Chama do Dragão Azul",
+          "LocalizedString": "Chama do Dragão Azul"
+        }
+      },
+      "ACTION_SKILL_Unique_BlueSkyDragon_DrainStorm": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "ACTION_SKILL_Unique_BlueSkyDragon_DrainStorm_TextData",
+          "SourceString": "Redemoinho Cataclísmico",
+          "LocalizedString": "Redemoinho Cataclísmico"
+        }
+      },
+      "ACTION_SKILL_Unique_VolcanoDragon_VolcanicLaser": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "ACTION_SKILL_Unique_VolcanoDragon_VolcanicLaser_TextData",
+          "SourceString": "Laser de Magma",
+          "LocalizedString": "Laser de Magma"
+        }
+      },
+      "ACTION_SKILL_Unique_VolcanoDragon_MagmaSpit": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "ACTION_SKILL_Unique_VolcanoDragon_MagmaSpit_TextData",
+          "SourceString": "Cuspe de Magma",
+          "LocalizedString": "Cuspe de Magma"
+        }
+      },
+      "ACTION_SKILL_Unique_VolcanoDragon_Ice_IceLaser": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "ACTION_SKILL_Unique_VolcanoDragon_Ice_IceLaser_TextData",
+          "SourceString": "Laser de Gelo",
+          "LocalizedString": "Laser de Gelo"
+        }
+      },
+      "ACTION_SKILL_Unique_VolcanoDragon_Ice_IcicleSpit": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "ACTION_SKILL_Unique_VolcanoDragon_Ice_IcicleSpit_TextData",
+          "SourceString": "Cuspe de Gelo",
+          "LocalizedString": "Cuspe de Gelo"
+        }
+      },
+      "ACTION_SKILL_Unique_GrassGolem_RocketPunch": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "ACTION_SKILL_Unique_GrassGolem_RocketPunch_TextData",
+          "SourceString": "Braço-Foguete",
+          "LocalizedString": "Braço-Foguete"
+        }
+      },
+      "ACTION_SKILL_Unique_GrassGolem_ArmCannon": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "ACTION_SKILL_Unique_GrassGolem_ArmCannon_TextData",
+          "SourceString": "Canhão de Raízes",
+          "LocalizedString": "Canhão de Raízes"
+        }
+      },
+      "ACTION_SKILL_Unique_GrassGolem_Dark_DarkArmCannon": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "ACTION_SKILL_Unique_GrassGolem_Dark_DarkArmCannon_TextData",
+          "SourceString": "Raiz Escura",
+          "LocalizedString": "Raiz Escura"
+        }
+      },
+      "ACTION_SKILL_Unique_Sekhmet_SomersaultScratch": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "ACTION_SKILL_Unique_Sekhmet_SomersaultScratch_TextData",
+          "SourceString": "Arranhão Acrobático",
+          "LocalizedString": "Arranhão Acrobático"
+        }
+      },
+      "ACTION_SKILL_Unique_Sekhmet_RollingScratch": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "ACTION_SKILL_Unique_Sekhmet_RollingScratch_TextData",
+          "SourceString": "Arranhão Rolante",
+          "LocalizedString": "Arranhão Rolante"
+        }
+      },
+      "ACTION_SKILL_Unique_MonochromeQueen_BalletJump": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "ACTION_SKILL_Unique_MonochromeQueen_BalletJump_TextData",
+          "SourceString": "Dança de Plumas Negras",
+          "LocalizedString": "Dança de Plumas Negras"
+        }
+      },
+      "ACTION_SKILL_Unique_LanternButler_LanternFlame": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "ACTION_SKILL_Unique_LanternButler_LanternFlame_TextData",
+          "SourceString": "Chama de Lampião",
+          "LocalizedString": "Chama de Lampião"
+        }
+      },
+      "ACTION_SKILL_Unique_RockBeast_RockHorn": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "ACTION_SKILL_Unique_RockBeast_RockHorn_TextData",
+          "SourceString": "Estouro de Chifre",
+          "LocalizedString": "Estouro de Chifre"
+        }
+      },
+      "ACTION_SKILL_Unique_RockBeast_Ice_IceHorn": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "ACTION_SKILL_Unique_RockBeast_Ice_IceHorn_TextData",
+          "SourceString": "Estouro de Gelo",
+          "LocalizedString": "Estouro de Gelo"
+        }
+      },
+      "ACTION_SKILL_Unique_ClownRabbit_TrickShow": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "ACTION_SKILL_Unique_ClownRabbit_TrickShow_TextData",
+          "SourceString": "Espetáculo de Truques",
+          "LocalizedString": "Espetáculo de Truques"
+        }
+      },
+      "ACTION_SKILL_Unique_CubeTurtle_CubePress": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "ACTION_SKILL_Unique_CubeTurtle_CubePress_TextData",
+          "SourceString": "Prensa de Pedra",
+          "LocalizedString": "Prensa de Pedra"
+        }
+      },
+      "ACTION_SKILL_Unique_CubeTurtle_Neutral_HolyPress": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "ACTION_SKILL_Unique_CubeTurtle_Neutral_HolyPress_TextData",
+          "SourceString": "Prensa Sagrada",
+          "LocalizedString": "Prensa Sagrada"
+        }
+      },
+      "ACTION_SKILL_Unique_SamuraiDog_DashSlash": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "ACTION_SKILL_Unique_SamuraiDog_DashSlash_TextData",
+          "SourceString": "Corte Tenaz",
+          "LocalizedString": "Corte Tenaz"
+        }
+      },
+      "ACTION_SKILL_Unique_MummyPal_MummyAttack": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "ACTION_SKILL_Unique_MummyPal_MummyAttack_TextData",
+          "SourceString": "Arranque da Múmia",
+          "LocalizedString": "Arranque da Múmia"
+        }
+      },
+      "ACTION_SKILL_Unique_SumoDog_SumoStomp": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "ACTION_SKILL_Unique_SumoDog_SumoStomp_TextData",
+          "SourceString": "Pisada de Sumô",
+          "LocalizedString": "Pisada de Sumô"
+        }
+      },
+      "ACTION_SKILL_Unique_LotusDragon_LotusBloom": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "ACTION_SKILL_Unique_LotusDragon_LotusBloom_TextData",
+          "SourceString": "Florescer dos Nenúfares",
+          "LocalizedString": "Florescer dos Nenúfares"
+        }
+      },
+      "ACTION_SKILL_Unique_DomeArmorDragon_ExplosiveMissile": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "ACTION_SKILL_Unique_DomeArmorDragon_ExplosiveMissile_TextData",
+          "SourceString": "Mísseis Explosivos",
+          "LocalizedString": "Mísseis Explosivos"
+        }
+      },
+      "ACTION_SKILL_Unique_GhostDragon_TailSlash": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "ACTION_SKILL_Unique_GhostDragon_TailSlash_TextData",
+          "SourceString": "Corte de Cauda",
+          "LocalizedString": "Corte de Cauda"
+        }
+      },
+      "ACTION_SKILL_Unique_GhostDragon_PhosphorousBeam": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "ACTION_SKILL_Unique_GhostDragon_PhosphorousBeam_TextData",
+          "SourceString": "Raio Refulgente",
+          "LocalizedString": "Raio Refulgente"
+        }
+      },
+      "ACTION_SKILL_Unique_GrassMinotaur_BullRush_Lower": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "ACTION_SKILL_Unique_GrassMinotaur_BullRush_Lower_TextData",
+          "SourceString": "Arranque Táureo",
+          "LocalizedString": "Arranque Táureo"
+        }
+      },
+      "ACTION_SKILL_Unique_GrassMinotaur_BullRush": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "ACTION_SKILL_Unique_GrassMinotaur_BullRush_TextData",
+          "SourceString": "Arranque Táureo Furioso",
+          "LocalizedString": "Arranque Táureo Furioso"
+        }
+      },
+      "ACTION_SKILL_Unique_GrassMinotaur_Ice_BullRush_Lower": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "ACTION_SKILL_Unique_GrassMinotaur_Ice_BullRush_Lower_TextData",
+          "SourceString": "Arranque de Neve",
+          "LocalizedString": "Arranque de Neve"
+        }
+      },
+      "ACTION_SKILL_Unique_GrassMinotaur_Ice_BullRush": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "ACTION_SKILL_Unique_GrassMinotaur_Ice_BullRush_TextData",
+          "SourceString": "Arranque de Neve Furioso",
+          "LocalizedString": "Arranque de Neve Furioso"
+        }
+      },
+      "ACTION_SKILL_Unique_PandaGirl_RapidKick": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "ACTION_SKILL_Unique_PandaGirl_RapidKick_TextData",
+          "SourceString": "Sequência de Chutes Giratórios",
+          "LocalizedString": "Sequência de Chutes Giratórios"
+        }
+      },
+      "ACTION_SKILL_Unique_ElecSnail_ShellCharge": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "ACTION_SKILL_Unique_ElecSnail_ShellCharge_TextData",
+          "SourceString": "Investida de Concha",
+          "LocalizedString": "Investida de Concha"
+        }
+      },
+      "ACTION_SKILL_Unique_CuteMole_DiggingAttack": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "ACTION_SKILL_Unique_CuteMole_DiggingAttack_TextData",
+          "SourceString": "Tunelador Fuddler",
+          "LocalizedString": "Tunelador Fuddler"
+        }
+      },
+      "ACTION_SKILL_Unique_BlueThunderHorse_Tossin": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "ACTION_SKILL_Unique_BlueThunderHorse_Tossin_TextData",
+          "SourceString": "Investida Relâmpago",
+          "LocalizedString": "Investida Relâmpago"
+        }
+      },
+      "ACTION_SKILL_Unique_NightBlueHorse_Tossin": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "ACTION_SKILL_Unique_NightBlueHorse_Tossin_TextData",
+          "SourceString": "Galope do Cavalo Soturno",
+          "LocalizedString": "Galope do Cavalo Soturno"
+        }
+      },
+      "ACTION_SKILL_Unique_NightBlueHorse_Neutral_Tossin": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "ACTION_SKILL_Unique_NightBlueHorse_Neutral_Tossin_TextData",
+          "SourceString": "Galope do Cavalo Prateado",
+          "LocalizedString": "Galope do Cavalo Prateado"
+        }
+      },
+      "ACTION_SKILL_Unique_NightBlueHorse_Neutral_AirStep": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "ACTION_SKILL_Unique_NightBlueHorse_Neutral_AirStep_TextData",
+          "SourceString": "Passo Real",
+          "LocalizedString": "Passo Real"
+        }
+      },
+      "ACTION_SKILL_Unique_Kirin_Ice_IceTackle": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "ACTION_SKILL_Unique_Kirin_Ice_IceTackle_TextData",
+          "SourceString": "Vendaval Gelado",
+          "LocalizedString": "Vendaval Gelado"
+        }
+      },
+      "ACTION_SKILL_Unique_ThunderDog_Ice_KoriShorai": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "ACTION_SKILL_Unique_ThunderDog_Ice_KoriShorai_TextData",
+          "SourceString": "Invocar Neve",
+          "LocalizedString": "Invocar Neve"
+        }
+      },
+      "ACTION_SKILL_Unique_ScorpionMan_Erectric_UpperThunder": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "ACTION_SKILL_Unique_ScorpionMan_Erectric_UpperThunder_TextData",
+          "SourceString": "Gancho de Trovão",
+          "LocalizedString": "Gancho de Trovão"
+        }
+      },
+      "ACTION_SKILL_Unique_WingGolem_Fire_FlameCutter": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "ACTION_SKILL_Unique_WingGolem_Fire_FlameCutter_TextData",
+          "SourceString": "Cortador de Chamas",
+          "LocalizedString": "Cortador de Chamas"
+        }
+      },
+      "ACTION_SKILL_Unique_ThunderBird_Ice_SnowStrom": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "ACTION_SKILL_Unique_ThunderBird_Ice_SnowStrom_TextData",
+          "SourceString": "Mergulho de Gelo",
+          "LocalizedString": "Mergulho de Gelo"
+        }
+      },
+      "ACTION_SKILL_Unique_WhiteDeer_Dark_DarkPillar": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "ACTION_SKILL_Unique_WhiteDeer_Dark_DarkPillar_TextData",
+          "SourceString": "Nova Escura",
+          "LocalizedString": "Nova Escura"
+        }
+      },
+      "ACTION_SKILL_Unique_Garm_BiteV2": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "ACTION_SKILL_Unique_Garm_BiteV2_TextData",
+          "SourceString": "Presas Duplas",
+          "LocalizedString": "Presas Duplas"
+        }
+      },
+      "ACTION_SKILL_Unique_GuardianDog_Bite": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "ACTION_SKILL_Unique_GuardianDog_Bite_TextData",
+          "SourceString": "Presas Selvagens",
+          "LocalizedString": "Presas Selvagens"
+        }
+      },
+      "ACTION_SKILL_Unique_GuardianDog_BiteV2": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "ACTION_SKILL_Unique_GuardianDog_BiteV2_TextData",
+          "SourceString": "Presas Duplas",
+          "LocalizedString": "Presas Duplas"
+        }
+      },
+      "ACTION_SKILL_Unique_ThunderDog_Bite": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "ACTION_SKILL_Unique_ThunderDog_Bite_TextData",
+          "SourceString": "Presas Selvagens (Raio)",
+          "LocalizedString": "Presas Selvagens (Raio)"
+        }
+      },
+      "ACTION_SKILL_Unique_ThunderDog_BiteV2": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "ACTION_SKILL_Unique_ThunderDog_BiteV2_TextData",
+          "SourceString": "Presas Duplas (Raio)",
+          "LocalizedString": "Presas Duplas (Raio)"
+        }
+      },
+      "ACTION_SKILL_Unique_ElecPomeranian_Bite": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "ACTION_SKILL_Unique_ElecPomeranian_Bite_TextData",
+          "SourceString": "Presas Selvagens (Raio)",
+          "LocalizedString": "Presas Selvagens (Raio)"
+        }
+      },
+      "ACTION_SKILL_Unique_ElecPomeranian_BiteV2": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "ACTION_SKILL_Unique_ElecPomeranian_BiteV2_TextData",
+          "SourceString": "Presas Duplas (Raio)",
+          "LocalizedString": "Presas Duplas (Raio)"
+        }
+      },
+      "ACTION_SKILL_Unique_ThunderDog_Ice_Bite": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "ACTION_SKILL_Unique_ThunderDog_Ice_Bite_TextData",
+          "SourceString": "Presas Selvagens (Gelo)",
+          "LocalizedString": "Presas Selvagens (Gelo)"
+        }
+      },
+      "ACTION_SKILL_Unique_ThunderDog_Ice_BiteV2": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "ACTION_SKILL_Unique_ThunderDog_Ice_BiteV2_TextData",
+          "SourceString": "Presas Duplas (Gelo)",
+          "LocalizedString": "Presas Duplas (Gelo)"
+        }
+      },
+      "ACTION_SKILL_Unique_GoldenHorse_Bite": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "ACTION_SKILL_Unique_GoldenHorse_Bite_TextData",
+          "SourceString": "Presas Selvagens (Terra)",
+          "LocalizedString": "Presas Selvagens (Terra)"
+        }
+      },
+      "ACTION_SKILL_Unique_GoldenHorse_BiteV2": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "ACTION_SKILL_Unique_GoldenHorse_BiteV2_TextData",
+          "SourceString": "Presas Duplas (Terra)",
+          "LocalizedString": "Presas Duplas (Terra)"
+        }
+      },
+      "ACTION_SKILL_Unique_SamuraiDog_Bite": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "ACTION_SKILL_Unique_SamuraiDog_Bite_TextData",
+          "SourceString": "Presas Selvagens (Terra)",
+          "LocalizedString": "Presas Selvagens (Terra)"
+        }
+      },
+      "ACTION_SKILL_Unique_SamuraiDog_BiteV2": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "ACTION_SKILL_Unique_SamuraiDog_BiteV2_TextData",
+          "SourceString": "Presas Duplas (Terra)",
+          "LocalizedString": "Presas Duplas (Terra)"
+        }
+      },
+      "ACTION_SKILL_Unique_AmaterasuWolf_Bite": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "ACTION_SKILL_Unique_AmaterasuWolf_Bite_TextData",
+          "SourceString": "Presas Selvagens (Fogo)",
+          "LocalizedString": "Presas Selvagens (Fogo)"
+        }
+      },
+      "ACTION_SKILL_Unique_AmaterasuWolf_BiteV2": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "ACTION_SKILL_Unique_AmaterasuWolf_BiteV2_TextData",
+          "SourceString": "Presas Duplas (Fogo)",
+          "LocalizedString": "Presas Duplas (Fogo)"
+        }
+      },
+      "ACTION_SKILL_Unique_AmaterasuWolf_Dark_Bite": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "ACTION_SKILL_Unique_AmaterasuWolf_Dark_Bite_TextData",
+          "SourceString": "Presas Selvagens (Escuridão)",
+          "LocalizedString": "Presas Selvagens (Escuridão)"
+        }
+      },
+      "ACTION_SKILL_Unique_AmaterasuWolf_Dark_BiteV2": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "ACTION_SKILL_Unique_AmaterasuWolf_Dark_BiteV2_TextData",
+          "SourceString": "Presas Duplas (Escuridão)",
+          "LocalizedString": "Presas Duplas (Escuridão)"
+        }
+      },
+      "ACTION_SKILL_Unique_BlackPuppy_Bite": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "ACTION_SKILL_Unique_BlackPuppy_Bite_TextData",
+          "SourceString": "Presas Selvagens (Escuridão)",
+          "LocalizedString": "Presas Selvagens (Escuridão)"
+        }
+      },
+      "ACTION_SKILL_Unique_BlackPuppy_BiteV2": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "ACTION_SKILL_Unique_BlackPuppy_BiteV2_TextData",
+          "SourceString": "Presas Duplas (Escuridão)",
+          "LocalizedString": "Presas Duplas (Escuridão)"
+        }
+      },
+      "ACTION_SKILL_Unique_FlowerPrince_PoisonGasDance": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "ACTION_SKILL_Unique_FlowerPrince_PoisonGasDance_TextData",
+          "SourceString": "Dança Venenosa",
+          "LocalizedString": "Dança Venenosa"
+        }
+      },
+      "ACTION_SKILL_Unique_FlowerPrince_PoisonGasTackle": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "ACTION_SKILL_Unique_FlowerPrince_PoisonGasTackle_TextData",
+          "SourceString": "Passeio Venenoso",
+          "LocalizedString": "Passeio Venenoso"
+        }
+      },
+      "ACTION_SKILL_Unique_Mothman_GiantSpore": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "ACTION_SKILL_Unique_Mothman_GiantSpore_TextData",
+          "SourceString": "Esporo Gigante",
+          "LocalizedString": "Esporo Gigante"
+        }
+      },
+      "ACTION_SKILL_Unique_Mothman_SporeScatter": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "ACTION_SKILL_Unique_Mothman_SporeScatter_TextData",
+          "SourceString": "Estouro de Esporos",
+          "LocalizedString": "Estouro de Esporos"
+        }
+      },
       "ACTION_SKILL_Weapon_Use": {
         "TextData": {
           "Namespace": "DT_SkillNameText_Common",
@@ -2868,6 +3508,14 @@
           "LocalizedString": "Folha Refletora"
         }
       },
+      "ACTION_SKILL_WindBurst": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "ACTION_SKILL_WindBurst_TextData",
+          "SourceString": "Rajada de Vento",
+          "LocalizedString": "Rajada de Vento"
+        }
+      },
       "ACTION_SKILL_ThunderRain": {
         "TextData": {
           "Namespace": "DT_SkillNameText_Common",
@@ -3272,8 +3920,8 @@
         "TextData": {
           "Namespace": "DT_SkillNameText_Common",
           "Key": "ACTION_SKILL_ChaosLaser_TextData",
-          "SourceString": "Laser do Caos",
-          "LocalizedString": "Laser do Caos"
+          "SourceString": "-",
+          "LocalizedString": "-"
         }
       },
       "ACTION_SKILL_BubbleShower": {
@@ -3376,8 +4024,8 @@
         "TextData": {
           "Namespace": "DT_SkillNameText_Common",
           "Key": "ACTION_SKILL_TripleCanon_TextData",
-          "SourceString": "Canhão Triplo",
-          "LocalizedString": "Canhão Triplo"
+          "SourceString": "-",
+          "LocalizedString": "-"
         }
       },
       "PASSIVE_Attack_ACC_up1": {
@@ -3544,8 +4192,8 @@
         "TextData": {
           "Namespace": "DT_SkillNameText_Common",
           "Key": "PARTNERSKILL_AmaterasuWolf_TextData",
-          "SourceString": "Limpeza da Alma",
-          "LocalizedString": "Limpeza da Alma"
+          "SourceString": "Lobo do Sol",
+          "LocalizedString": "Lobo do Sol"
         }
       },
       "PARTNERSKILL_Anubis": {
@@ -3584,8 +4232,8 @@
         "TextData": {
           "Namespace": "DT_SkillNameText_Common",
           "Key": "PARTNERSKILL_Bastet_Ice_TextData",
-          "SourceString": "Pérolas aos Porcos",
-          "LocalizedString": "Pérolas aos Porcos"
+          "SourceString": "Congelado de Surpresa",
+          "LocalizedString": "Congelado de Surpresa"
         }
       },
       "PARTNERSKILL_BeardedDragon": {
@@ -3688,16 +4336,16 @@
         "TextData": {
           "Namespace": "DT_SkillNameText_Common",
           "Key": "PARTNERSKILL_CatBat_TextData",
-          "SourceString": "Sensor Ultrassônico",
-          "LocalizedString": "Sensor Ultrassônico"
+          "SourceString": "Sentido de Gato Mágico",
+          "LocalizedString": "Sentido de Gato Mágico"
         }
       },
       "PARTNERSKILL_CatMage": {
         "TextData": {
           "Namespace": "DT_SkillNameText_Common",
           "Key": "PARTNERSKILL_CatMage_TextData",
-          "SourceString": "Colecionador de Tomos Mágicos",
-          "LocalizedString": "Colecionador de Tomos Mágicos"
+          "SourceString": "Magia Negra Peculiar",
+          "LocalizedString": "Magia Negra Peculiar"
         }
       },
       "PARTNERSKILL_CatVampire": {
@@ -3760,16 +4408,16 @@
         "TextData": {
           "Namespace": "DT_SkillNameText_Common",
           "Key": "PARTNERSKILL_CuteMole_TextData",
-          "SourceString": "Detecção de Minérios",
-          "LocalizedString": "Detecção de Minérios"
+          "SourceString": "Torcida Escavadora",
+          "LocalizedString": "Torcida Escavadora"
         }
       },
       "PARTNERSKILL_DarkCrow": {
         "TextData": {
           "Namespace": "DT_SkillNameText_Common",
           "Key": "PARTNERSKILL_DarkCrow_TextData",
-          "SourceString": "Bicada Telecinética",
-          "LocalizedString": "Bicada Telecinética"
+          "SourceString": "Ave Mística do Céu Noturno",
+          "LocalizedString": "Ave Mística do Céu Noturno"
         }
       },
       "PARTNERSKILL_DarkMutant": {
@@ -4024,8 +4672,8 @@
         "TextData": {
           "Namespace": "DT_SkillNameText_Common",
           "Key": "PARTNERSKILL_GrassRabbitMan_TextData",
-          "SourceString": "Velocista dos Pampas",
-          "LocalizedString": "Velocista dos Pampas"
+          "SourceString": "Acrobata das Pradarias",
+          "LocalizedString": "Acrobata das Pradarias"
         }
       },
       "PARTNERSKILL_GuardianDog": {
@@ -4144,8 +4792,8 @@
         "TextData": {
           "Namespace": "DT_SkillNameText_Common",
           "Key": "PARTNERSKILL_KingAlpaca_Ice_TextData",
-          "SourceString": "Rei Vigoroso",
-          "LocalizedString": "Rei Vigoroso"
+          "SourceString": "Rei Frio",
+          "LocalizedString": "Rei Frio"
         }
       },
       "PARTNERSKILL_KingBahamut": {
@@ -4216,16 +4864,16 @@
         "TextData": {
           "Namespace": "DT_SkillNameText_Common",
           "Key": "PARTNERSKILL_LizardMan_TextData",
-          "SourceString": "Sexto Sentido",
-          "LocalizedString": "Sexto Sentido"
+          "SourceString": "Invisibilidade",
+          "LocalizedString": "Invisibilidade"
         }
       },
       "PARTNERSKILL_LizardMan_Fire": {
         "TextData": {
           "Namespace": "DT_SkillNameText_Common",
           "Key": "PARTNERSKILL_LizardMan_Fire_TextData",
-          "SourceString": "Sexto Sentido",
-          "LocalizedString": "Sexto Sentido"
+          "SourceString": "Invisibilidade",
+          "LocalizedString": "Invisibilidade"
         }
       },
       "PARTNERSKILL_Manticore": {
@@ -4280,8 +4928,8 @@
         "TextData": {
           "Namespace": "DT_SkillNameText_Common",
           "Key": "PARTNERSKILL_NaughtyCat_TextData",
-          "SourceString": "Corpo Rechonchudo",
-          "LocalizedString": "Corpo Rechonchudo"
+          "SourceString": "Olho de Gato Ofuscante",
+          "LocalizedString": "Olho de Gato Ofuscante"
         }
       },
       "PARTNERSKILL_NegativeKoala": {
@@ -4344,8 +4992,8 @@
         "TextData": {
           "Namespace": "DT_SkillNameText_Common",
           "Key": "PARTNERSKILL_PinkRabbit_TextData",
-          "SourceString": "Mãos Ligeiras",
-          "LocalizedString": "Mãos Ligeiras"
+          "SourceString": "Princesa Coelha Sorridente",
+          "LocalizedString": "Princesa Coelha Sorridente"
         }
       },
       "PARTNERSKILL_PlantSlime": {
@@ -4392,16 +5040,16 @@
         "TextData": {
           "Namespace": "DT_SkillNameText_Common",
           "Key": "PARTNERSKILL_RobinHood_TextData",
-          "SourceString": "Olhos de Águia",
-          "LocalizedString": "Olhos de Águia"
+          "SourceString": "Mestre Puxa-Corda",
+          "LocalizedString": "Mestre Puxa-Corda"
         }
       },
       "PARTNERSKILL_RobinHood_Ground": {
         "TextData": {
           "Namespace": "DT_SkillNameText_Common",
           "Key": "PARTNERSKILL_RobinHood_Ground_TextData",
-          "SourceString": "Olhos de Águia",
-          "LocalizedString": "Olhos de Águia"
+          "SourceString": "Mestre Solta-Corda",
+          "LocalizedString": "Mestre Solta-Corda"
         }
       },
       "PARTNERSKILL_SaintCentaur": {
@@ -4416,16 +5064,16 @@
         "TextData": {
           "Namespace": "DT_SkillNameText_Common",
           "Key": "PARTNERSKILL_SakuraSaurus_TextData",
-          "SourceString": "Sobrecarga de Amor",
-          "LocalizedString": "Sobrecarga de Amor"
+          "SourceString": "Dragão da Primeira Paixão em Flor",
+          "LocalizedString": "Dragão da Primeira Paixão em Flor"
         }
       },
       "PARTNERSKILL_SakuraSaurus_Water": {
         "TextData": {
           "Namespace": "DT_SkillNameText_Common",
           "Key": "PARTNERSKILL_SakuraSaurus_Water_TextData",
-          "SourceString": "Sobrecarga de Amor",
-          "LocalizedString": "Sobrecarga de Amor"
+          "SourceString": "Dragão da Castidade em Flor",
+          "LocalizedString": "Dragão da Castidade em Flor"
         }
       },
       "PARTNERSKILL_Serpent": {
@@ -4512,8 +5160,8 @@
         "TextData": {
           "Namespace": "DT_SkillNameText_Common",
           "Key": "PARTNERSKILL_ThunderDog_TextData",
-          "SourceString": "Poder de Salto",
-          "LocalizedString": "Poder de Salto"
+          "SourceString": "Cão do Trovão",
+          "LocalizedString": "Cão do Trovão"
         }
       },
       "PARTNERSKILL_ThunderDragonMan": {
@@ -4592,8 +5240,8 @@
         "TextData": {
           "Namespace": "DT_SkillNameText_Common",
           "Key": "PARTNERSKILL_WhiteMoth_TextData",
-          "SourceString": "Produtora de Seda",
-          "LocalizedString": "Produtora de Seda"
+          "SourceString": "Casulo de Seda Enigmático",
+          "LocalizedString": "Casulo de Seda Enigmático"
         }
       },
       "PARTNERSKILL_WhiteTiger": {
@@ -4656,8 +5304,8 @@
         "TextData": {
           "Namespace": "DT_SkillNameText_Common",
           "Key": "PARTNERSKILL_HerculesBeetle_TextData",
-          "SourceString": "Armadura Rígida",
-          "LocalizedString": "Armadura Rígida"
+          "SourceString": "Carapaça Negra Dualista",
+          "LocalizedString": "Carapaça Negra Dualista"
         }
       },
       "PARTNERSKILL_WoolFox": {
@@ -4712,8 +5360,8 @@
         "TextData": {
           "Namespace": "DT_SkillNameText_Common",
           "Key": "PARTNERSKILL_BrownRabbit_TextData",
-          "SourceString": "pt-BR_Text",
-          "LocalizedString": "pt-BR_Text"
+          "SourceString": "Amigo da Terra",
+          "LocalizedString": "Amigo da Terra"
         }
       },
       "PARTNERSKILL_FeatherOstrich": {
@@ -4728,8 +5376,8 @@
         "TextData": {
           "Namespace": "DT_SkillNameText_Common",
           "Key": "PARTNERSKILL_ScorpionMan_TextData",
-          "SourceString": "Sonar Escorpião",
-          "LocalizedString": "Sonar Escorpião"
+          "SourceString": "Escorpião sem Peçonha",
+          "LocalizedString": "Escorpião sem Peçonha"
         }
       },
       "PARTNERSKILL_NightLady": {
@@ -4752,16 +5400,16 @@
         "TextData": {
           "Namespace": "DT_SkillNameText_Common",
           "Key": "PARTNERSKILL_MushroomDragon_TextData",
-          "SourceString": "Esporos Fofinhos",
-          "LocalizedString": "Esporos Fofinhos"
+          "SourceString": "Esporos Impetuosos",
+          "LocalizedString": "Esporos Impetuosos"
         }
       },
       "PARTNERSKILL_MushroomDragon_Dark": {
         "TextData": {
           "Namespace": "DT_SkillNameText_Common",
           "Key": "PARTNERSKILL_MushroomDragon_Dark_TextData",
-          "SourceString": "Esporos Fofinhos",
-          "LocalizedString": "Esporos Fofinhos"
+          "SourceString": "Esporos Volumosos",
+          "LocalizedString": "Esporos Volumosos"
         }
       },
       "PARTNERSKILL_LeafPrincess": {
@@ -4784,8 +5432,8 @@
         "TextData": {
           "Namespace": "DT_SkillNameText_Common",
           "Key": "PARTNERSKILL_SmallArmadillo_TextData",
-          "SourceString": "Óleo de Pança Cheia",
-          "LocalizedString": "Óleo de Pança Cheia"
+          "SourceString": "Bola Rolando na Areia",
+          "LocalizedString": "Bola Rolando na Areia"
         }
       },
       "PARTNERSKILL_CandleGhost": {
@@ -4808,8 +5456,8 @@
         "TextData": {
           "Namespace": "DT_SkillNameText_Common",
           "Key": "PARTNERSKILL_DarkAlien_TextData",
-          "SourceString": "Maníaco por Meteoritos",
-          "LocalizedString": "Maníaco por Meteoritos"
+          "SourceString": "Invasor Desconhecido",
+          "LocalizedString": "Invasor Desconhecido"
         }
       },
       "PARTNERSKILL_MimicDog": {
@@ -5124,12 +5772,12 @@
           "LocalizedString": "Aumento de Peso Máximo Nv. 3"
         }
       },
-      "PASSIVE_Nocturnal": {
+      "PASSIVE_NightOwl": {
         "TextData": {
           "Namespace": "DT_SkillNameText_Common",
-          "Key": "PASSIVE_Nocturnal_TextData",
-          "SourceString": "Noturno",
-          "LocalizedString": "Noturno"
+          "Key": "PASSIVE_NightOwl_TextData",
+          "SourceString": "Notivaguismo",
+          "LocalizedString": "Notivaguismo"
         }
       },
       "PASSIVE_CoolTimeReduction_Up_1": {
@@ -5248,16 +5896,16 @@
         "TextData": {
           "Namespace": "DT_SkillNameText_Common",
           "Key": "PARTNERSKILL_HerculesBeetle_Ground_TextData",
-          "SourceString": "Armadura Rígida",
-          "LocalizedString": "Armadura Rígida"
+          "SourceString": "Carapaça Dourada Dualista",
+          "LocalizedString": "Carapaça Dourada Dualista"
         }
       },
       "PARTNERSKILL_Gorilla_Ground": {
         "TextData": {
           "Namespace": "DT_SkillNameText_Common",
           "Key": "PARTNERSKILL_Gorilla_Ground_TextData",
-          "SourceString": "Modo Gorila Total",
-          "LocalizedString": "Modo Gorila Total"
+          "SourceString": "Braço Gorila Total",
+          "LocalizedString": "Braço Gorila Total"
         }
       },
       "PARTNERSKILL_HadesBird_Electric": {
@@ -5272,24 +5920,24 @@
         "TextData": {
           "Namespace": "DT_SkillNameText_Common",
           "Key": "PARTNERSKILL_DarkScorpion_Ground_TextData",
-          "SourceString": "Escorpião de Aço",
-          "LocalizedString": "Escorpião de Aço"
+          "SourceString": "Escorpião Dourado",
+          "LocalizedString": "Escorpião Dourado"
         }
       },
       "PARTNERSKILL_Ronin_Dark": {
         "TextData": {
           "Namespace": "DT_SkillNameText_Common",
           "Key": "PARTNERSKILL_Ronin_Dark_TextData",
-          "SourceString": "Lampejo de Raio Púrpura",
-          "LocalizedString": "Lampejo de Raio Púrpura"
+          "SourceString": "Lampejo de Raio Púrpura Secreto",
+          "LocalizedString": "Lampejo de Raio Púrpura Secreto"
         }
       },
       "PARTNERSKILL_CatMage_Fire": {
         "TextData": {
           "Namespace": "DT_SkillNameText_Common",
           "Key": "PARTNERSKILL_CatMage_Fire_TextData",
-          "SourceString": "Enciclopédia Botânica",
-          "LocalizedString": "Enciclopédia Botânica"
+          "SourceString": "Magia Negra Fervorosa",
+          "LocalizedString": "Magia Negra Fervorosa"
         }
       },
       "PARTNERSKILL_FoxMage_Dark": {
@@ -5320,8 +5968,8 @@
         "TextData": {
           "Namespace": "DT_SkillNameText_Common",
           "Key": "PARTNERSKILL_WhiteAlienDragon_TextData",
-          "SourceString": "Maníaco por Crateras",
-          "LocalizedString": "Maníaco por Crateras"
+          "SourceString": "Intruso Desconhecido",
+          "LocalizedString": "Intruso Desconhecido"
         }
       },
       "PASSIVE_EternalFlame": {
@@ -5624,8 +6272,8 @@
         "TextData": {
           "Namespace": "DT_SkillNameText_Common",
           "Key": "PARTNERSKILL_PinkRabbit_Grass_TextData",
-          "SourceString": "Artesão de Junco",
-          "LocalizedString": "Artesão de Junco"
+          "SourceString": "Coelho de Grama Destrambelhado",
+          "LocalizedString": "Coelho de Grama Destrambelhado"
         }
       },
       "PARTNERSKILL_Werewolf_Ice": {
@@ -5640,8 +6288,8 @@
         "TextData": {
           "Namespace": "DT_SkillNameText_Common",
           "Key": "PARTNERSKILL_AmaterasuWolf_Dark_TextData",
-          "SourceString": "Aprisionamento de Sombras",
-          "LocalizedString": "Aprisionamento de Sombras"
+          "SourceString": "Lobo Soturno",
+          "LocalizedString": "Lobo Soturno"
         }
       },
       "PARTNERSKILL_RaijinDaughter_Water": {
@@ -5656,8 +6304,8 @@
         "TextData": {
           "Namespace": "DT_SkillNameText_Common",
           "Key": "PARTNERSKILL_WhiteTiger_Ground_TextData",
-          "SourceString": "Caçador de Eletricidade",
-          "LocalizedString": "Caçador de Eletricidade"
+          "SourceString": "Braço Esmigalhador",
+          "LocalizedString": "Braço Esmigalhador"
         }
       },
       "PARTNERSKILL_FengyunDeeper_Electric": {
@@ -5688,8 +6336,8 @@
         "TextData": {
           "Namespace": "DT_SkillNameText_Common",
           "Key": "PARTNERSKILL_GhostRabbit_TextData",
-          "SourceString": "Colecionador de Almas",
-          "LocalizedString": "Colecionador de Almas"
+          "SourceString": "Coelho Espectral Ladrão de Almas",
+          "LocalizedString": "Coelho Espectral Ladrão de Almas"
         }
       },
       "PARTNERSKILL_NightBlueHorse": {
@@ -5712,8 +6360,8 @@
         "TextData": {
           "Namespace": "DT_SkillNameText_Common",
           "Key": "PARTNERSKILL_BlackPuppy_TextData",
-          "SourceString": "Cachorrinho Cave Aqui",
-          "LocalizedString": "Cachorrinho Cave Aqui"
+          "SourceString": "Smokie Fiel",
+          "LocalizedString": "Smokie Fiel"
         }
       },
       "PARTNERSKILL_WhiteDeer": {
@@ -6536,8 +7184,8 @@
         "TextData": {
           "Namespace": "DT_SkillNameText_Common",
           "Key": "PARTNERSKILL_GhostAnglerfish_Fire_TextData",
-          "SourceString": "Lampião de Chamas",
-          "LocalizedString": "Lampião de Chamas"
+          "SourceString": "Mestre-Cuca da Zona Abissal",
+          "LocalizedString": "Mestre-Cuca da Zona Abissal"
         }
       },
       "PARTNERSKILL_StuffedShark_Fire": {
@@ -6592,8 +7240,8 @@
         "TextData": {
           "Namespace": "DT_SkillNameText_Common",
           "Key": "PARTNERSKILL_GhostAnglerfish_TextData",
-          "SourceString": "Terror da Pesca Noturna",
-          "LocalizedString": "Terror da Pesca Noturna"
+          "SourceString": "Líder da Escuridão Noturna",
+          "LocalizedString": "Líder da Escuridão Noturna"
         }
       },
       "PARTNERSKILL_IceWitch": {
@@ -6624,8 +7272,8 @@
         "TextData": {
           "Namespace": "DT_SkillNameText_Common",
           "Key": "PARTNERSKILL_StuffedShark_TextData",
-          "SourceString": "Estofinsider",
-          "LocalizedString": "Estofinsider"
+          "SourceString": "Gatilho de Água",
+          "LocalizedString": "Gatilho de Água"
         }
       },
       "PARTNERSKILL_IceSeal": {
@@ -7244,12 +7892,1380 @@
           "LocalizedString": "Combustível Sangrento"
         }
       },
+      "PASSIVE_MiniNushi": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_MiniNushi_TextData",
+          "SourceString": "Imponência",
+          "LocalizedString": "Imponência"
+        }
+      },
       "PASSIVE_Deffence_up2_2": {
         "TextData": {
           "Namespace": "DT_SkillNameText_Common",
           "Key": "PASSIVE_Deffence_up2_2_TextData",
-          "SourceString": "en_text",
-          "LocalizedString": "en_text"
+          "SourceString": "Peso Pesado",
+          "LocalizedString": "Peso Pesado"
+        }
+      },
+      "PASSIVE_WorldTree_ATK": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_WorldTree_ATK_TextData",
+          "SourceString": "Espada Sagrada de Dois Gumes",
+          "LocalizedString": "Espada Sagrada de Dois Gumes"
+        }
+      },
+      "PASSIVE_WorldTree_DEF": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_WorldTree_DEF_TextData",
+          "SourceString": "Muralha de Músculos da Terra Santa",
+          "LocalizedString": "Muralha de Músculos da Terra Santa"
+        }
+      },
+      "PASSIVE_WorldTree_CraftSpeed": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_WorldTree_CraftSpeed_TextData",
+          "SourceString": "Mão Demoníaca",
+          "LocalizedString": "Mão Demoníaca"
+        }
+      },
+      "PASSIVE_WorldTree_FullStomach": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_WorldTree_FullStomach_TextData",
+          "SourceString": "Viveiro da Árvore Divina",
+          "LocalizedString": "Viveiro da Árvore Divina"
+        }
+      },
+      "PASSIVE_WorldTree_Sanity": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_WorldTree_Sanity_TextData",
+          "SourceString": "Sábio Ermitão",
+          "LocalizedString": "Sábio Ermitão"
+        }
+      },
+      "PASSIVE_WorldTree_MoveSpeed": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_WorldTree_MoveSpeed_TextData",
+          "SourceString": "Salto Dimensional",
+          "LocalizedString": "Salto Dimensional"
+        }
+      },
+      "PASSIVE_WorldTree_ATK_DEF": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_WorldTree_ATK_DEF_TextData",
+          "SourceString": "Deus da Destruição",
+          "LocalizedString": "Deus da Destruição"
+        }
+      },
+      "PARTNERSKILL_WhiteMoth_Neutral": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PARTNERSKILL_WhiteMoth_Neutral_TextData",
+          "SourceString": "Casulo de Ouro Enigmático",
+          "LocalizedString": "Casulo de Ouro Enigmático"
+        }
+      },
+      "PARTNERSKILL_ElecSnail": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PARTNERSKILL_ElecSnail_TextData",
+          "SourceString": "Bateria Ressoante",
+          "LocalizedString": "Bateria Ressoante"
+        }
+      },
+      "PARTNERSKILL_ElecSnail_Ground": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PARTNERSKILL_ElecSnail_Ground_TextData",
+          "SourceString": "Concha Ribombante",
+          "LocalizedString": "Concha Ribombante"
+        }
+      },
+      "PARTNERSKILL_IceSeal_Ground": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PARTNERSKILL_IceSeal_Ground_TextData",
+          "SourceString": "Escorregador da Montanha Nevada",
+          "LocalizedString": "Escorregador da Montanha Nevada"
+        }
+      },
+      "PARTNERSKILL_Kirin_Ice": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PARTNERSKILL_Kirin_Ice_TextData",
+          "SourceString": "Caos de Flores no Vento Gélido",
+          "LocalizedString": "Caos de Flores no Vento Gélido"
+        }
+      },
+      "PARTNERSKILL_ClioneTwins": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PARTNERSKILL_ClioneTwins_TextData",
+          "SourceString": "Poder dos Gêmeos Mágicos",
+          "LocalizedString": "Poder dos Gêmeos Mágicos"
+        }
+      },
+      "PARTNERSKILL_FluffyBird": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PARTNERSKILL_FluffyBird_TextData",
+          "SourceString": "Ave Fofa e Rechonchuda",
+          "LocalizedString": "Ave Fofa e Rechonchuda"
+        }
+      },
+      "PARTNERSKILL_MoonChild": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PARTNERSKILL_MoonChild_TextData",
+          "SourceString": "Energia Escura Latente",
+          "LocalizedString": "Energia Escura Latente"
+        }
+      },
+      "PARTNERSKILL_CloverFairy": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PARTNERSKILL_CloverFairy_TextData",
+          "SourceString": "Trevo da Felicidade",
+          "LocalizedString": "Trevo da Felicidade"
+        }
+      },
+      "PARTNERSKILL_ClownRabbit": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PARTNERSKILL_ClownRabbit_TextData",
+          "SourceString": "Espetáculo de Truques Dupin",
+          "LocalizedString": "Espetáculo de Truques Dupin"
+        }
+      },
+      "PARTNERSKILL_BlackPuppy_Ice": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PARTNERSKILL_BlackPuppy_Ice_TextData",
+          "SourceString": "Smokie Cryst Fiel",
+          "LocalizedString": "Smokie Cryst Fiel"
+        }
+      },
+      "PARTNERSKILL_SwordCutlassfish": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PARTNERSKILL_SwordCutlassfish_TextData",
+          "SourceString": "Dilacerador",
+          "LocalizedString": "Dilacerador"
+        }
+      },
+      "PARTNERSKILL_SwordCutlassfish_Fire": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PARTNERSKILL_SwordCutlassfish_Fire_TextData",
+          "SourceString": "Incinerador",
+          "LocalizedString": "Incinerador"
+        }
+      },
+      "PARTNERSKILL_GrassGolem": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PARTNERSKILL_GrassGolem_TextData",
+          "SourceString": "Laser da Floresta",
+          "LocalizedString": "Laser da Floresta"
+        }
+      },
+      "PARTNERSKILL_GrassGolem_Dark": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PARTNERSKILL_GrassGolem_Dark_TextData",
+          "SourceString": "Laser da Corrupção",
+          "LocalizedString": "Laser da Corrupção"
+        }
+      },
+      "PARTNERSKILL_FlowerDoll_Fire": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PARTNERSKILL_FlowerDoll_Fire_TextData",
+          "SourceString": "Ardor do Espírito da Flor",
+          "LocalizedString": "Ardor do Espírito da Flor"
+        }
+      },
+      "PARTNERSKILL_MushroomLady": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PARTNERSKILL_MushroomLady_TextData",
+          "SourceString": "Esporo Encantador",
+          "LocalizedString": "Esporo Encantador"
+        }
+      },
+      "PARTNERSKILL_SumoDog": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PARTNERSKILL_SumoDog_TextData",
+          "SourceString": "Grandeza Campeã",
+          "LocalizedString": "Grandeza Campeã"
+        }
+      },
+      "PARTNERSKILL_CactusDoll": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PARTNERSKILL_CactusDoll_TextData",
+          "SourceString": "Um Abraço, Por Favor",
+          "LocalizedString": "Um Abraço, Por Favor"
+        }
+      },
+      "PARTNERSKILL_CactusDoll_Dark": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PARTNERSKILL_CactusDoll_Dark_TextData",
+          "SourceString": "Muitos Abraços",
+          "LocalizedString": "Muitos Abraços"
+        }
+      },
+      "PARTNERSKILL_RockBeast": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PARTNERSKILL_RockBeast_TextData",
+          "SourceString": "Pedra do Poder",
+          "LocalizedString": "Pedra do Poder"
+        }
+      },
+      "PARTNERSKILL_RockBeast_Ice": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PARTNERSKILL_RockBeast_Ice_TextData",
+          "SourceString": "Cristal do Poder",
+          "LocalizedString": "Cristal do Poder"
+        }
+      },
+      "PARTNERSKILL_ThiefBird": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PARTNERSKILL_ThiefBird_TextData",
+          "SourceString": "Ave Mítica Espreitando nas Sombras",
+          "LocalizedString": "Ave Mítica Espreitando nas Sombras"
+        }
+      },
+      "PARTNERSKILL_SleeveRabbit": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PARTNERSKILL_SleeveRabbit_TextData",
+          "SourceString": "Torcida de Manga Longa",
+          "LocalizedString": "Torcida de Manga Longa"
+        }
+      },
+      "PARTNERSKILL_SnakeGirl": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PARTNERSKILL_SnakeGirl_TextData",
+          "SourceString": "Sabedoria da Serpente",
+          "LocalizedString": "Sabedoria da Serpente"
+        }
+      },
+      "PARTNERSKILL_KabukiMan": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PARTNERSKILL_KabukiMan_TextData",
+          "SourceString": "Grande Tumulto",
+          "LocalizedString": "Grande Tumulto"
+        }
+      },
+      "PARTNERSKILL_SamuraiDog": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PARTNERSKILL_SamuraiDog_TextData",
+          "SourceString": "Suporte Tenaz",
+          "LocalizedString": "Suporte Tenaz"
+        }
+      },
+      "PARTNERSKILL_Sekhmet": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PARTNERSKILL_Sekhmet_TextData",
+          "SourceString": "Imperatriz do Deserto",
+          "LocalizedString": "Imperatriz do Deserto"
+        }
+      },
+      "PARTNERSKILL_GhostRabbit_Grass": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PARTNERSKILL_GhostRabbit_Grass_TextData",
+          "SourceString": "Coelho Espectral Aprisionador de Almas",
+          "LocalizedString": "Coelho Espectral Aprisionador de Almas"
+        }
+      },
+      "PARTNERSKILL_LotusDragon": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PARTNERSKILL_LotusDragon_TextData",
+          "SourceString": "Névoa Gloriosa",
+          "LocalizedString": "Névoa Gloriosa"
+        }
+      },
+      "PARTNERSKILL_Monkey_Fire": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PARTNERSKILL_Monkey_Fire_TextData",
+          "SourceString": "Tiroteio Animado",
+          "LocalizedString": "Tiroteio Animado"
+        }
+      },
+      "PARTNERSKILL_DarkFlameFox": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PARTNERSKILL_DarkFlameFox_TextData",
+          "SourceString": "Feitiço Secreto da Raposa Negra",
+          "LocalizedString": "Feitiço Secreto da Raposa Negra"
+        }
+      },
+      "PARTNERSKILL_FoxExorcist": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PARTNERSKILL_FoxExorcist_TextData",
+          "SourceString": "Futuro Ardente",
+          "LocalizedString": "Futuro Ardente"
+        }
+      },
+      "PARTNERSKILL_VenusFlytrap": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PARTNERSKILL_VenusFlytrap_TextData",
+          "SourceString": "Grande Língua Capturadora",
+          "LocalizedString": "Grande Língua Capturadora"
+        }
+      },
+      "PARTNERSKILL_ElecLizard": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PARTNERSKILL_ElecLizard_TextData",
+          "SourceString": "Relaxamento Ativado",
+          "LocalizedString": "Relaxamento Ativado"
+        }
+      },
+      "PARTNERSKILL_MonochromeQueen": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PARTNERSKILL_MonochromeQueen_TextData",
+          "SourceString": "Princesa Circunspecta e Imaculada",
+          "LocalizedString": "Princesa Circunspecta e Imaculada"
+        }
+      },
+      "PARTNERSKILL_OctopusGirl_Neutral": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PARTNERSKILL_OctopusGirl_Neutral_TextData",
+          "SourceString": "Princesa Mordiscadora",
+          "LocalizedString": "Princesa Mordiscadora"
+        }
+      },
+      "PARTNERSKILL_HoodGhost": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PARTNERSKILL_HoodGhost_TextData",
+          "SourceString": "Aquele que Espreita no Vazio",
+          "LocalizedString": "Aquele que Espreita no Vazio"
+        }
+      },
+      "PARTNERSKILL_BlueSkyDragon": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PARTNERSKILL_BlueSkyDragon_TextData",
+          "SourceString": "Regente Celeste",
+          "LocalizedString": "Regente Celeste"
+        }
+      },
+      "PARTNERSKILL_GhostDragon": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PARTNERSKILL_GhostDragon_TextData",
+          "SourceString": "Dragão Alado da Liberdade",
+          "LocalizedString": "Dragão Alado da Liberdade"
+        }
+      },
+      "PARTNERSKILL_GhostDragon_Fire": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PARTNERSKILL_GhostDragon_Fire_TextData",
+          "SourceString": "Dragão Alado da Ira",
+          "LocalizedString": "Dragão Alado da Ira"
+        }
+      },
+      "PARTNERSKILL_PandaGirl": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PARTNERSKILL_PandaGirl_TextData",
+          "SourceString": "Treino de Abnegação",
+          "LocalizedString": "Treino de Abnegação"
+        }
+      },
+      "PARTNERSKILL_VolcanoDragon": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PARTNERSKILL_VolcanoDragon_TextData",
+          "SourceString": "Sobrecarga de Magma",
+          "LocalizedString": "Sobrecarga de Magma"
+        }
+      },
+      "PARTNERSKILL_VolcanoDragon_Ice": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PARTNERSKILL_VolcanoDragon_Ice_TextData",
+          "SourceString": "Sobrecarga de Gelo",
+          "LocalizedString": "Sobrecarga de Gelo"
+        }
+      },
+      "PARTNERSKILL_MummyPal": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PARTNERSKILL_MummyPal_TextData",
+          "SourceString": "Ressurreição",
+          "LocalizedString": "Ressurreição"
+        }
+      },
+      "PARTNERSKILL_SweetsSheep_Ground": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PARTNERSKILL_SweetsSheep_Ground_TextData",
+          "SourceString": "Algodão-Amargo",
+          "LocalizedString": "Algodão-Amargo"
+        }
+      },
+      "PARTNERSKILL_KingWhale": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PARTNERSKILL_KingWhale_TextData",
+          "SourceString": "Protetor do Eco",
+          "LocalizedString": "Protetor do Eco"
+        }
+      },
+      "PARTNERSKILL_LanternButler": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PARTNERSKILL_LanternButler_TextData",
+          "SourceString": "Encanto do Lampião",
+          "LocalizedString": "Encanto do Lampião"
+        }
+      },
+      "PARTNERSKILL_LongCat": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PARTNERSKILL_LongCat_TextData",
+          "SourceString": "Gato Espichado",
+          "LocalizedString": "Gato Espichado"
+        }
+      },
+      "PARTNERSKILL_CubeTurtle": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PARTNERSKILL_CubeTurtle_TextData",
+          "SourceString": "Tartaruga Antiga Empilha-Pedras",
+          "LocalizedString": "Tartaruga Antiga Empilha-Pedras"
+        }
+      },
+      "PARTNERSKILL_CubeTurtle_Neutral": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PARTNERSKILL_CubeTurtle_Neutral_TextData",
+          "SourceString": "Tartaruga Antiga Caça-Pedras",
+          "LocalizedString": "Tartaruga Antiga Caça-Pedras"
+        }
+      },
+      "PARTNERSKILL_ScorpionMan_Electric": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PARTNERSKILL_ScorpionMan_Electric_TextData",
+          "SourceString": "Escorpião de Baixa Frequência",
+          "LocalizedString": "Escorpião de Baixa Frequência"
+        }
+      },
+      "PARTNERSKILL_DandelionGirl": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PARTNERSKILL_DandelionGirl_TextData",
+          "SourceString": "Fada de Felpas",
+          "LocalizedString": "Fada de Felpas"
+        }
+      },
+      "PARTNERSKILL_RedFlowerBird": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PARTNERSKILL_RedFlowerBird_TextData",
+          "SourceString": "Dança das Flores",
+          "LocalizedString": "Dança das Flores"
+        }
+      },
+      "PARTNERSKILL_ThunderFluffyBird": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PARTNERSKILL_ThunderFluffyBird_TextData",
+          "SourceString": "Incubação com Massagem Elétrica",
+          "LocalizedString": "Incubação com Massagem Elétrica"
+        }
+      },
+      "PARTNERSKILL_SmallYeti": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PARTNERSKILL_SmallYeti_TextData",
+          "SourceString": "Olhos Ocultos",
+          "LocalizedString": "Olhos Ocultos"
+        }
+      },
+      "PARTNERSKILL_Mothman": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PARTNERSKILL_Mothman_TextData",
+          "SourceString": "Guardião dos Esporos",
+          "LocalizedString": "Guardião dos Esporos"
+        }
+      },
+      "PARTNERSKILL_KingSunfish": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PARTNERSKILL_KingSunfish_TextData",
+          "SourceString": "Molídeo Carismático",
+          "LocalizedString": "Molídeo Carismático"
+        }
+      },
+      "PARTNERSKILL_KingSunfish_Thunder": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PARTNERSKILL_KingSunfish_Thunder_TextData",
+          "SourceString": "Molídeo Plasmático",
+          "LocalizedString": "Molídeo Plasmático"
+        }
+      },
+      "PARTNERSKILL_ThunderBird_Ice": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PARTNERSKILL_ThunderBird_Ice_TextData",
+          "SourceString": "Granizo dos Céus",
+          "LocalizedString": "Granizo dos Céus"
+        }
+      },
+      "PARTNERSKILL_WhiteDeer_Dark": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PARTNERSKILL_WhiteDeer_Dark_TextData",
+          "SourceString": "Bênção do Caos",
+          "LocalizedString": "Bênção do Caos"
+        }
+      },
+      "PARTNERSKILL_NightBlueHorse_Neutral": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PARTNERSKILL_NightBlueHorse_Neutral_TextData",
+          "SourceString": "Dançarino da Luz",
+          "LocalizedString": "Dançarino da Luz"
+        }
+      },
+      "PARTNERSKILL_DomeArmorDragon": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PARTNERSKILL_DomeArmorDragon_TextData",
+          "SourceString": "Dragão-Fortaleza Indestrutível",
+          "LocalizedString": "Dragão-Fortaleza Indestrutível"
+        }
+      },
+      "PARTNERSKILL_OniGhostGirl": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PARTNERSKILL_OniGhostGirl_TextData",
+          "SourceString": "Finada Distribuidora de Sorrisos",
+          "LocalizedString": "Finada Distribuidora de Sorrisos"
+        }
+      },
+      "PARTNERSKILL_WorldTreeDragon": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PARTNERSKILL_WorldTreeDragon_TextData",
+          "SourceString": "-",
+          "LocalizedString": "-"
+        }
+      },
+      "PARTNERSKILL_GrassMinotaur": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PARTNERSKILL_GrassMinotaur_TextData",
+          "SourceString": "Ameaça da Mãe Natureza",
+          "LocalizedString": "Ameaça da Mãe Natureza"
+        }
+      },
+      "PARTNERSKILL_GrassMinotaur_Ice": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PARTNERSKILL_GrassMinotaur_Ice_TextData",
+          "SourceString": "Ameaça da Eterna Terra Regelante",
+          "LocalizedString": "Ameaça da Eterna Terra Regelante"
+        }
+      },
+      "PARTNERSKILL_GhostBlackCat": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PARTNERSKILL_GhostBlackCat_TextData",
+          "SourceString": "Encosto Felino",
+          "LocalizedString": "Encosto Felino"
+        }
+      },
+      "PARTNERSKILL_ElecPomeranian": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PARTNERSKILL_ElecPomeranian_TextData",
+          "SourceString": "Intensificador de Estalidos",
+          "LocalizedString": "Intensificador de Estalidos"
+        }
+      },
+      "PARTNERSKILL_FlowerPrince": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PARTNERSKILL_FlowerPrince_TextData",
+          "SourceString": "Guardião da Neblina",
+          "LocalizedString": "Guardião da Neblina"
+        }
+      },
+      "PARTNERSKILL_WingGolem_Fire": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PARTNERSKILL_WingGolem_Fire_TextData",
+          "SourceString": "Modo Guardião de Sangue e Ferro",
+          "LocalizedString": "Modo Guardião de Sangue e Ferro"
+        }
+      },
+      "PARTNERSKILL_ThunderDog_Ice": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PARTNERSKILL_ThunderDog_Ice_TextData",
+          "SourceString": "Cão da Nevasca",
+          "LocalizedString": "Cão da Nevasca"
+        }
+      },
+      "PASSIVE_Nocturnal": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_Nocturnal_TextData",
+          "SourceString": "Insônia",
+          "LocalizedString": "Insônia"
+        }
+      },
+      "PASSIVE_SelfDeathAddItemDrop_up_1": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_SelfDeathAddItemDrop_up_1_TextData",
+          "SourceString": "Compartilhamento",
+          "LocalizedString": "Compartilhamento"
+        }
+      },
+      "PASSIVE_SelfDeathAddItemDrop_up_2": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_SelfDeathAddItemDrop_up_2_TextData",
+          "SourceString": "Mentalidade Altruísta",
+          "LocalizedString": "Mentalidade Altruísta"
+        }
+      },
+      "PASSIVE_SelfDeathAddItemDrop_up_3": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_SelfDeathAddItemDrop_up_3_TextData",
+          "SourceString": "Banquete Generoso",
+          "LocalizedString": "Banquete Generoso"
+        }
+      },
+      "PASSIVE_WorkSuitabilityAddRank_MonsterFarm_1": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_WorkSuitabilityAddRank_MonsterFarm_1_TextData",
+          "SourceString": "Jovem Pecuarista",
+          "LocalizedString": "Jovem Pecuarista"
+        }
+      },
+      "PASSIVE_WorkSuitabilityAddRank_MonsterFarm_2": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_WorkSuitabilityAddRank_MonsterFarm_2_TextData",
+          "SourceString": "Mestre Pecuarista",
+          "LocalizedString": "Mestre Pecuarista"
+        }
+      },
+      "PASSIVE_MutationPal_Babysitter": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_MutationPal_Babysitter_TextData",
+          "SourceString": "Babá",
+          "LocalizedString": "Babá"
+        }
+      },
+      "PASSIVE_MutationPal_Mutant": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_MutationPal_Mutant_TextData",
+          "SourceString": "Constituição Peculiar",
+          "LocalizedString": "Constituição Peculiar"
+        }
+      },
+      "PASSIVE_MutationPal_Immortal": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_MutationPal_Immortal_TextData",
+          "SourceString": "Imortalidade",
+          "LocalizedString": "Imortalidade"
+        }
+      },
+      "PASSIVE_MutationPal_ExplosionResist": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_MutationPal_ExplosionResist_TextData",
+          "SourceString": "Blindagem Pesada",
+          "LocalizedString": "Blindagem Pesada"
+        }
+      },
+      "PASSIVE_WoodDrop_Boost_1": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_WoodDrop_Boost_1_TextData",
+          "SourceString": "Aumento de Madeira Cortada Nv. 1",
+          "LocalizedString": "Aumento de Madeira Cortada Nv. 1"
+        }
+      },
+      "PASSIVE_WoodDrop_Boost_2": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_WoodDrop_Boost_2_TextData",
+          "SourceString": "Aumento de Madeira Cortada Nv. 2",
+          "LocalizedString": "Aumento de Madeira Cortada Nv. 2"
+        }
+      },
+      "PASSIVE_WoodDrop_Boost_3": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_WoodDrop_Boost_3_TextData",
+          "SourceString": "Aumento de Madeira Cortada Nv. 3",
+          "LocalizedString": "Aumento de Madeira Cortada Nv. 3"
+        }
+      },
+      "PASSIVE_WoodDrop_Boost_4": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_WoodDrop_Boost_4_TextData",
+          "SourceString": "Aumento de Madeira Cortada Nv. 4",
+          "LocalizedString": "Aumento de Madeira Cortada Nv. 4"
+        }
+      },
+      "PASSIVE_WoodDrop_Boost_5": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_WoodDrop_Boost_5_TextData",
+          "SourceString": "Aumento de Madeira Cortada Nv. 5",
+          "LocalizedString": "Aumento de Madeira Cortada Nv. 5"
+        }
+      },
+      "PASSIVE_StonDrop_Boost_1": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_StonDrop_Boost_1_TextData",
+          "SourceString": "Aumento de Minério Garimpado Nv. 1",
+          "LocalizedString": "Aumento de Minério Garimpado Nv. 1"
+        }
+      },
+      "PASSIVE_StonDrop_Boost_2": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_StonDrop_Boost_2_TextData",
+          "SourceString": "Aumento de Minério Garimpado Nv. 2",
+          "LocalizedString": "Aumento de Minério Garimpado Nv. 2"
+        }
+      },
+      "PASSIVE_StonDrop_Boost_3": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_StonDrop_Boost_3_TextData",
+          "SourceString": "Aumento de Minério Garimpado Nv. 3",
+          "LocalizedString": "Aumento de Minério Garimpado Nv. 3"
+        }
+      },
+      "PASSIVE_StonDrop_Boost_4": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_StonDrop_Boost_4_TextData",
+          "SourceString": "Aumento de Minério Garimpado Nv. 4",
+          "LocalizedString": "Aumento de Minério Garimpado Nv. 4"
+        }
+      },
+      "PASSIVE_StonDrop_Boost_5": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_StonDrop_Boost_5_TextData",
+          "SourceString": "Aumento de Minério Garimpado Nv. 5",
+          "LocalizedString": "Aumento de Minério Garimpado Nv. 5"
+        }
+      },
+      "PASSIVE_RideJumpCount_Increase1": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_RideJumpCount_Increase1_TextData",
+          "SourceString": "Leveza",
+          "LocalizedString": "Leveza"
+        }
+      },
+      "PASSIVE_RideJumpCount_Increase2": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_RideJumpCount_Increase2_TextData",
+          "SourceString": "Cruza-Céus",
+          "LocalizedString": "Cruza-Céus"
+        }
+      },
+      "PASSIVE_FriendshipPoint_Increase_EquipSkill": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_FriendshipPoint_Increase_EquipSkill_TextData",
+          "SourceString": "Maior Aumento de Confiança dos Pals no Grupo",
+          "LocalizedString": "Maior Aumento de Confiança dos Pals no Grupo"
+        }
+      },
+      "PASSIVE_AvoidDurationUp_EquipSkill_2": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_AvoidDurationUp_EquipSkill_2_TextData",
+          "SourceString": "Maior Tempo de Invencibilidade na Esquiva",
+          "LocalizedString": "Maior Tempo de Invencibilidade na Esquiva"
+        }
+      },
+      "PASSIVE_Defuser_ExplosiveSpore_EquipSkill": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_Defuser_ExplosiveSpore_EquipSkill_TextData",
+          "SourceString": "Redução de Dano por Explosão",
+          "LocalizedString": "Redução de Dano por Explosão"
+        }
+      },
+      "ACTION_SKILL_Unique_RedFlowerBird_JumpKick": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "ACTION_SKILL_Unique_RedFlowerBird_JumpKick_TextData",
+          "SourceString": "Pisada Floral",
+          "LocalizedString": "Pisada Floral"
+        }
+      },
+      "ACTION_SKILL_Unique_SnakeGirl_SnakeShot": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "ACTION_SKILL_Unique_SnakeGirl_SnakeShot_TextData",
+          "SourceString": "Dispersão de Peçonha",
+          "LocalizedString": "Dispersão de Peçonha"
+        }
+      },
+      "PARTNERSKILL_DUMMY_None": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PARTNERSKILL_DUMMY_None_TextData",
+          "SourceString": "None",
+          "LocalizedString": "None"
+        }
+      },
+      "PASSIVE_Invalid_ToxicGas_EquipSkill": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_Invalid_ToxicGas_EquipSkill_TextData",
+          "SourceString": "Dano por Gás Venenoso Anulado",
+          "LocalizedString": "Dano por Gás Venenoso Anulado"
+        }
+      },
+      "PASSIVE_HP_ACC_up4": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_HP_ACC_up4_TextData",
+          "SourceString": "Aumento de PV Nv. 4",
+          "LocalizedString": "Aumento de PV Nv. 4"
+        }
+      },
+      "PASSIVE_defense_ACC_up4": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_defense_ACC_up4_TextData",
+          "SourceString": "Aumento de Defesa Nv. 4",
+          "LocalizedString": "Aumento de Defesa Nv. 4"
+        }
+      },
+      "PASSIVE_WorkSpeed_ACC_up4": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_WorkSpeed_ACC_up4_TextData",
+          "SourceString": "Velocidade de Trabalho Nv. 4",
+          "LocalizedString": "Velocidade de Trabalho Nv. 4"
+        }
+      },
+      "PASSIVE_Attack_ACC_up4": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_Attack_ACC_up4_TextData",
+          "SourceString": "Aumento de Ataque Nv. 4",
+          "LocalizedString": "Aumento de Ataque Nv. 4"
+        }
+      },
+      "PASSIVE_MaxInventoryWeight_up_Equip_4": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_MaxInventoryWeight_up_Equip_4_TextData",
+          "SourceString": "Aumento de Peso Máximo Nv. 4",
+          "LocalizedString": "Aumento de Peso Máximo Nv. 4"
+        }
+      },
+      "PASSIVE_ElementResist_Normal_4": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_ElementResist_Normal_4_TextData",
+          "SourceString": "Redução de Dano Não Elemental Nv. 4",
+          "LocalizedString": "Redução de Dano Não Elemental Nv. 4"
+        }
+      },
+      "PASSIVE_ElementResist_Fire_4": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_ElementResist_Fire_4_TextData",
+          "SourceString": "Redução de Dano de Fogo Nv. 4",
+          "LocalizedString": "Redução de Dano de Fogo Nv. 4"
+        }
+      },
+      "PASSIVE_ElementResist_Aqua_4": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_ElementResist_Aqua_4_TextData",
+          "SourceString": "Redução de Dano de Água Nv. 4",
+          "LocalizedString": "Redução de Dano de Água Nv. 4"
+        }
+      },
+      "PASSIVE_ElementResist_Thunder_4": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_ElementResist_Thunder_4_TextData",
+          "SourceString": "Redução de Dano Elétrico Nv. 4",
+          "LocalizedString": "Redução de Dano Elétrico Nv. 4"
+        }
+      },
+      "PASSIVE_ElementResist_Leaf_4": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_ElementResist_Leaf_4_TextData",
+          "SourceString": "Redução de Dano de Grama Nv. 4",
+          "LocalizedString": "Redução de Dano de Grama Nv. 4"
+        }
+      },
+      "PASSIVE_ElementResist_Ice_4": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_ElementResist_Ice_4_TextData",
+          "SourceString": "Redução de Dano de Gelo Nv. 4",
+          "LocalizedString": "Redução de Dano de Gelo Nv. 4"
+        }
+      },
+      "PASSIVE_ElementResist_Earth_4": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_ElementResist_Earth_4_TextData",
+          "SourceString": "Redução de Dano de Terra Nv. 4",
+          "LocalizedString": "Redução de Dano de Terra Nv. 4"
+        }
+      },
+      "PASSIVE_ElementResist_Dark_4": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_ElementResist_Dark_4_TextData",
+          "SourceString": "Redução de Dano de Escuridão Nv. 4",
+          "LocalizedString": "Redução de Dano de Escuridão Nv. 4"
+        }
+      },
+      "PASSIVE_ElementResist_Dragon_4": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_ElementResist_Dragon_4_TextData",
+          "SourceString": "Redução de Dano Dracônico Nv. 4",
+          "LocalizedString": "Redução de Dano Dracônico Nv. 4"
+        }
+      },
+      "PASSIVE_ElementBoost_Normal_4_Otomo_Only_Equip": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_ElementBoost_Normal_4_Otomo_Only_Equip_TextData",
+          "SourceString": "Aumento de Dano Não Elemental de Pals Nv. 4",
+          "LocalizedString": "Aumento de Dano Não Elemental de Pals Nv. 4"
+        }
+      },
+      "PASSIVE_ElementBoost_Fire_4_Otomo_Only_Equip": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_ElementBoost_Fire_4_Otomo_Only_Equip_TextData",
+          "SourceString": "Aumento de Dano de Fogo de Pals Nv. 4",
+          "LocalizedString": "Aumento de Dano de Fogo de Pals Nv. 4"
+        }
+      },
+      "PASSIVE_ElementBoost_Water_4_Otomo_Only_Equip": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_ElementBoost_Water_4_Otomo_Only_Equip_TextData",
+          "SourceString": "Aumento de Dano de Água de Pals Nv. 4",
+          "LocalizedString": "Aumento de Dano de Água de Pals Nv. 4"
+        }
+      },
+      "PASSIVE_ElementBoost_Electricity_4_Otomo_Only_Equip": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_ElementBoost_Electricity_4_Otomo_Only_Equip_TextData",
+          "SourceString": "Aumento de Dano Elétrico de Pals Nv. 4",
+          "LocalizedString": "Aumento de Dano Elétrico de Pals Nv. 4"
+        }
+      },
+      "PASSIVE_ElementBoost_Leaf_4_Otomo_Only_Equip": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_ElementBoost_Leaf_4_Otomo_Only_Equip_TextData",
+          "SourceString": "Aumento de Dano de Grama de Pals Nv. 4",
+          "LocalizedString": "Aumento de Dano de Grama de Pals Nv. 4"
+        }
+      },
+      "PASSIVE_ElementBoost_Ice_4_Otomo_Only_Equip": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_ElementBoost_Ice_4_Otomo_Only_Equip_TextData",
+          "SourceString": "Aumento de Dano de Gelo de Pals Nv. 4",
+          "LocalizedString": "Aumento de Dano de Gelo de Pals Nv. 4"
+        }
+      },
+      "PASSIVE_ElementBoost_Earth_4_Otomo_Only_Equip": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_ElementBoost_Earth_4_Otomo_Only_Equip_TextData",
+          "SourceString": "Aumento de Dano de Terra de Pals Nv. 4",
+          "LocalizedString": "Aumento de Dano de Terra de Pals Nv. 4"
+        }
+      },
+      "PASSIVE_ElementBoost_Dark_4_Otomo_Only_Equip": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_ElementBoost_Dark_4_Otomo_Only_Equip_TextData",
+          "SourceString": "Aumento de Dano de Escuridão de Pals Nv. 4",
+          "LocalizedString": "Aumento de Dano de Escuridão de Pals Nv. 4"
+        }
+      },
+      "PASSIVE_ElementBoost_Dragon_4_Otomo_Only_Equip": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_ElementBoost_Dragon_4_Otomo_Only_Equip_TextData",
+          "SourceString": "Aumento de Dano Dracônico de Pals Nv. 4",
+          "LocalizedString": "Aumento de Dano Dracônico de Pals Nv. 4"
+        }
+      },
+      "PASSIVE_Attack_ACC_up4_Otomo_Only_Equip": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_Attack_ACC_up4_Otomo_Only_Equip_TextData",
+          "SourceString": "Aumento de Ataque de Pals Nv. 4",
+          "LocalizedString": "Aumento de Ataque de Pals Nv. 4"
+        }
+      },
+      "PASSIVE_Defense_ACC_up4_Otomo_Only_Equip": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_Defense_ACC_up4_Otomo_Only_Equip_TextData",
+          "SourceString": "Aumento de Defesa de Pals Nv. 4",
+          "LocalizedString": "Aumento de Defesa de Pals Nv. 4"
+        }
+      },
+      "PASSIVE_PlayerSP_DecreaseRate_Passive": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_PlayerSP_DecreaseRate_Passive_TextData",
+          "SourceString": "Prevenção de Exaustão",
+          "LocalizedString": "Prevenção de Exaustão"
+        }
+      },
+      "PASSIVE_AutoHPRegeneRate_Passive": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_AutoHPRegeneRate_Passive_TextData",
+          "SourceString": "Terapeuta",
+          "LocalizedString": "Terapeuta"
+        }
+      },
+      "PASSIVE_ReloadSpeedUp_Passive": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_ReloadSpeedUp_Passive_TextData",
+          "SourceString": "Mestre da Recarga",
+          "LocalizedString": "Mestre da Recarga"
+        }
+      },
+      "PASSIVE_BossDefeatReward_FireKirin": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_BossDefeatReward_FireKirin_TextData",
+          "SourceString": "Aumento Pequeno de Dano de Fogo",
+          "LocalizedString": "Aumento Pequeno de Dano de Fogo"
+        }
+      },
+      "PASSIVE_BossDefeatReward_CubeTurtle": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_BossDefeatReward_CubeTurtle_TextData",
+          "SourceString": "Aumento Pequeno de Dano de Terra",
+          "LocalizedString": "Aumento Pequeno de Dano de Terra"
+        }
+      },
+      "PASSIVE_BossDefeatReward_VolcanicMonster": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_BossDefeatReward_VolcanicMonster_TextData",
+          "SourceString": "Aumento Pequeno de Dano de Terra",
+          "LocalizedString": "Aumento Pequeno de Dano de Terra"
+        }
+      },
+      "PASSIVE_BossDefeatReward_KabukiMan": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_BossDefeatReward_KabukiMan_TextData",
+          "SourceString": "Aumento Médio de Dano de Fogo",
+          "LocalizedString": "Aumento Médio de Dano de Fogo"
+        }
+      },
+      "PASSIVE_BossDefeatReward_VolcanoDragon_Ice": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_BossDefeatReward_VolcanoDragon_Ice_TextData",
+          "SourceString": "Aumento Médio de Dano de Gelo",
+          "LocalizedString": "Aumento Médio de Dano de Gelo"
+        }
+      },
+      "PASSIVE_BossDefeatReward_GrassGolem": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_BossDefeatReward_GrassGolem_TextData",
+          "SourceString": "Aumento Médio de Dano de Grama",
+          "LocalizedString": "Aumento Médio de Dano de Grama"
+        }
+      },
+      "PASSIVE_BossDefeatReward_MushroomLady": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_BossDefeatReward_MushroomLady_TextData",
+          "SourceString": "Aumento Pequeno de Dano de Grama",
+          "LocalizedString": "Aumento Pequeno de Dano de Grama"
+        }
+      },
+      "PASSIVE_BossDefeatReward_WhiteDeer_Dark": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_BossDefeatReward_WhiteDeer_Dark_TextData",
+          "SourceString": "Aumento Médio de Dano de Escuridão",
+          "LocalizedString": "Aumento Médio de Dano de Escuridão"
+        }
+      },
+      "PASSIVE_BossDefeatReward_RockBeast_Ice": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_BossDefeatReward_RockBeast_Ice_TextData",
+          "SourceString": "Aumento Médio de Dano de Gelo",
+          "LocalizedString": "Aumento Médio de Dano de Gelo"
+        }
+      },
+      "PASSIVE_BossDefeatReward_LotusDragon": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_BossDefeatReward_LotusDragon_TextData",
+          "SourceString": "Aumento Médio de Dano de Água",
+          "LocalizedString": "Aumento Médio de Dano de Água"
+        }
+      },
+      "PASSIVE_BossDefeatReward_FoxExorcist": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_BossDefeatReward_FoxExorcist_TextData",
+          "SourceString": "Aumento Médio de Dano de Fogo",
+          "LocalizedString": "Aumento Médio de Dano de Fogo"
+        }
+      },
+      "PASSIVE_BossDefeatReward_ThunderFluffyBird": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_BossDefeatReward_ThunderFluffyBird_TextData",
+          "SourceString": "Aumento Pequeno de Dano Elétrico",
+          "LocalizedString": "Aumento Pequeno de Dano Elétrico"
+        }
+      },
+      "PASSIVE_BossDefeatReward_ElecLizard": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_BossDefeatReward_ElecLizard_TextData",
+          "SourceString": "Aumento Pequeno de Dano Elétrico",
+          "LocalizedString": "Aumento Pequeno de Dano Elétrico"
+        }
+      },
+      "PASSIVE_BossDefeatReward_ElecSnail": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_BossDefeatReward_ElecSnail_TextData",
+          "SourceString": "Aumento Pequeno de Dano Elétrico",
+          "LocalizedString": "Aumento Pequeno de Dano Elétrico"
+        }
+      },
+      "PASSIVE_BossDefeatReward_GhostDragon": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_BossDefeatReward_GhostDragon_TextData",
+          "SourceString": "Aumento Médio de Dano Dracônico",
+          "LocalizedString": "Aumento Médio de Dano Dracônico"
+        }
+      },
+      "PASSIVE_BossDefeatReward_LilyQueen": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_BossDefeatReward_LilyQueen_TextData",
+          "SourceString": "Aumento Grande de Dano de Grama",
+          "LocalizedString": "Aumento Grande de Dano de Grama"
+        }
+      },
+      "PASSIVE_BossDefeatReward_ElecPanda": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_BossDefeatReward_ElecPanda_TextData",
+          "SourceString": "Aumento Médio de Dano Elétrico",
+          "LocalizedString": "Aumento Médio de Dano Elétrico"
+        }
+      },
+      "PASSIVE_BossDefeatReward_GrassGolem_Dark": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_BossDefeatReward_GrassGolem_Dark_TextData",
+          "SourceString": "Aumento Médio de Dano de Escuridão",
+          "LocalizedString": "Aumento Médio de Dano de Escuridão"
+        }
+      },
+      "PASSIVE_BossDefeatReward_Manticore": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_BossDefeatReward_Manticore_TextData",
+          "SourceString": "Aumento Pequeno de Dano de Fogo",
+          "LocalizedString": "Aumento Pequeno de Dano de Fogo"
+        }
+      },
+      "PASSIVE_BossDefeatReward_FlameBuffalo": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_BossDefeatReward_FlameBuffalo_TextData",
+          "SourceString": "Aumento Pequeno de Dano de Fogo",
+          "LocalizedString": "Aumento Pequeno de Dano de Fogo"
+        }
+      },
+      "PASSIVE_BossDefeatReward_IceFox": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_BossDefeatReward_IceFox_TextData",
+          "SourceString": "Aumento Pequeno de Dano de Gelo",
+          "LocalizedString": "Aumento Pequeno de Dano de Gelo"
+        }
+      },
+      "PASSIVE_BossDefeatReward_FoxMage": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_BossDefeatReward_FoxMage_TextData",
+          "SourceString": "Aumento Pequeno de Dano de Fogo",
+          "LocalizedString": "Aumento Pequeno de Dano de Fogo"
+        }
+      },
+      "PASSIVE_BossDefeatReward_CubeTurtle_Neutral": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_BossDefeatReward_CubeTurtle_Neutral_TextData",
+          "SourceString": "Aumento Médio de Dano Não Elemental",
+          "LocalizedString": "Aumento Médio de Dano Não Elemental"
+        }
+      },
+      "PASSIVE_BossDefeatReward_MoonChild": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_BossDefeatReward_MoonChild_TextData",
+          "SourceString": "Aumento Médio de Dano de Escuridão",
+          "LocalizedString": "Aumento Médio de Dano de Escuridão"
+        }
+      },
+      "PASSIVE_BossDefeatReward_ScorpionMan_Electric": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_BossDefeatReward_ScorpionMan_Electric_TextData",
+          "SourceString": "Aumento Pequeno de Dano Elétrico",
+          "LocalizedString": "Aumento Pequeno de Dano Elétrico"
+        }
+      },
+      "PASSIVE_BossDefeatReward_RockBeast": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_BossDefeatReward_RockBeast_TextData",
+          "SourceString": "Aumento Médio de Dano de Terra",
+          "LocalizedString": "Aumento Médio de Dano de Terra"
+        }
+      },
+      "PASSIVE_BossDefeatReward_VolcanoDragon": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_BossDefeatReward_VolcanoDragon_TextData",
+          "SourceString": "Aumento Pequeno de Dano de Fogo",
+          "LocalizedString": "Aumento Pequeno de Dano de Fogo"
+        }
+      },
+      "PASSIVE_BossDefeatReward_CactusDoll": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_BossDefeatReward_CactusDoll_TextData",
+          "SourceString": "Aumento Pequeno de Dano de Grama",
+          "LocalizedString": "Aumento Pequeno de Dano de Grama"
+        }
+      },
+      "PASSIVE_Attack_ACC_up1_Armor": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_Attack_ACC_up1_Armor_TextData",
+          "SourceString": "Aumento de Ataque (Peq.) Nv. 1",
+          "LocalizedString": "Aumento de Ataque (Peq.) Nv. 1"
+        }
+      },
+      "PASSIVE_Attack_ACC_up2_Armor": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_Attack_ACC_up2_Armor_TextData",
+          "SourceString": "Aumento de Ataque (Peq.) Nv. 2",
+          "LocalizedString": "Aumento de Ataque (Peq.) Nv. 2"
+        }
+      },
+      "PASSIVE_Attack_ACC_up3_Armor": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_Attack_ACC_up3_Armor_TextData",
+          "SourceString": "Aumento de Ataque (Peq.) Nv. 3",
+          "LocalizedString": "Aumento de Ataque (Peq.) Nv. 3"
+        }
+      },
+      "PASSIVE_Attack_ACC_up4_Armor": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_Attack_ACC_up4_Armor_TextData",
+          "SourceString": "Aumento de Ataque (Peq.) Nv. 4",
+          "LocalizedString": "Aumento de Ataque (Peq.) Nv. 4"
+        }
+      },
+      "PASSIVE_StonWoodDrop_Boost": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_StonWoodDrop_Boost_TextData",
+          "SourceString": "Aumento de Minério Garimpado e Madeira Cortada",
+          "LocalizedString": "Aumento de Minério Garimpado e Madeira Cortada"
+        }
+      },
+      "PASSIVE_BossDefeatReward_DomeArmorDragon": {
+        "TextData": {
+          "Namespace": "DT_SkillNameText_Common",
+          "Key": "PASSIVE_BossDefeatReward_DomeArmorDragon_TextData",
+          "SourceString": "Aumento Grande de Dano de Terra",
+          "LocalizedString": "Aumento Grande de Dano de Terra"
         }
       }
     }
