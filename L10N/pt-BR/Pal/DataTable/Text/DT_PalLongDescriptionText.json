@@ -164,6 +164,14 @@
           "LocalizedString": "A chama negra emite um calor tão sutil que é possível tocá-la.\r\nNo entanto, tudo que mantém contato prolongado começa a derreter por dentro.\r\nBasta colocar um pedaço de queijo sobre a chama por um momento para que fique delicioso."
         }
       },
+      "PAL_LONG_DESC_BlackPuppy_Ice": {
+        "TextData": {
+          "Namespace": "DT_PalLongDescriptionText",
+          "Key": "PAL_LONG_DESC_BlackPuppy_Ice_TextData",
+          "SourceString": "Sua chama pálida é um tanto fria ao toque,\r\nmas congela tudo que mantiver contato prolongado.\r\nBasta deixar uma garrafa de leite sobre a chama para ter leite congelado!",
+          "LocalizedString": "Sua chama pálida é um tanto fria ao toque,\r\nmas congela tudo que mantiver contato prolongado.\r\nBasta deixar uma garrafa de leite sobre a chama para ter leite congelado!"
+        }
+      },
       "PAL_LONG_DESC_BlueberryFairy": {
         "TextData": {
           "Namespace": "DT_PalLongDescriptionText",
@@ -208,8 +216,8 @@
         "TextData": {
           "Namespace": "DT_PalLongDescriptionText",
           "Key": "PAL_LONG_DESC_BrownRabbit_TextData",
-          "SourceString": "-",
-          "LocalizedString": "-"
+          "SourceString": "Escuta a voz da terra para evitar áreas instáveis enquanto corre.\r\nMas costuma ser enganado por terrenos com os quais não se dá muito bem,\r\nentão acaba tropeçando bastante em alguns lugares.",
+          "LocalizedString": "Escuta a voz da terra para evitar áreas instáveis enquanto corre.\r\nMas costuma ser enganado por terrenos com os quais não se dá muito bem,\r\nentão acaba tropeçando bastante em alguns lugares."
         }
       },
       "PAL_LONG_DESC_CandleGhost": {
@@ -420,14 +428,6 @@
           "LocalizedString": "pr-BR_Text"
         }
       },
-      "PAL_LONG_DESC_ElecLizard": {
-        "TextData": {
-          "Namespace": "DT_PalLongDescriptionText",
-          "Key": "PAL_LONG_DESC_ElecLizard_TextData",
-          "SourceString": "-",
-          "LocalizedString": "-"
-        }
-      },
       "PAL_LONG_DESC_ElecPanda": {
         "TextData": {
           "Namespace": "DT_PalLongDescriptionText",
@@ -604,6 +604,14 @@
           "LocalizedString": "A alma que ele carrega é a sua própria.\r\nQuando se apaixona por alguém, sente o desejo de arrancar também a alma\r\ndo alvo de sua adoração para misturar ambas e fazer delas uma só."
         }
       },
+      "PAL_LONG_DESC_GhostRabbit_Grass": {
+        "TextData": {
+          "Namespace": "DT_PalLongDescriptionText",
+          "Key": "PAL_LONG_DESC_GhostRabbit_Grass_TextData",
+          "SourceString": "A alma que carrega é a sua própria.\r\nQuando se apaixona por alguém, lança-a contra\r\no alvo de sua adoração para misturar as almas de ambos e fazer delas uma só.",
+          "LocalizedString": "A alma que carrega é a sua própria.\r\nQuando se apaixona por alguém, lança-a contra\r\no alvo de sua adoração para misturar as almas de ambos e fazer delas uma só."
+        }
+      },
       "PAL_LONG_DESC_GoldenHorse": {
         "TextData": {
           "Namespace": "DT_PalLongDescriptionText",
@@ -746,14 +754,6 @@
           "Key": "PAL_LONG_DESC_HerculesBeetle_Ground_TextData",
           "SourceString": "A carapaça super-resistente que envolve seu corpo inteiro\r\npossui rigidez e durabilidade impressionantes.\r\nPermanece tranquilo mesmo se pisoteado por um <characterName id=|GrassMammoth|/>.",
           "LocalizedString": "A carapaça super-resistente que envolve seu corpo inteiro\r\npossui rigidez e durabilidade impressionantes.\r\nPermanece tranquilo mesmo se pisoteado por um <characterName id=|GrassMammoth|/>."
-        }
-      },
-      "PAL_LONG_DESC_HoodGhost": {
-        "TextData": {
-          "Namespace": "DT_PalLongDescriptionText",
-          "Key": "PAL_LONG_DESC_HoodGhost_TextData",
-          "SourceString": "-",
-          "LocalizedString": "-"
         }
       },
       "PAL_LONG_DESC_Horus": {
@@ -940,6 +940,14 @@
           "LocalizedString": "Antigamente jamais eram caçados, pois as pessoas os consideravam mensageiros do deus do trovão.\r\nQuando avistaram um espécime ser morto por um raio, no entanto,\r\na crença perdeu força e estes Pals passaram a ser tratados como animais de carga."
         }
       },
+      "PAL_LONG_DESC_Kirin_Ice": {
+        "TextData": {
+          "Namespace": "DT_PalLongDescriptionText",
+          "Key": "PAL_LONG_DESC_Kirin_Ice_TextData",
+          "SourceString": "Antigamente jamais eram caçados, pois as pessoas os consideravam mensageiros do deus do inverno.\r\nQuando avistaram um espécime escorregar no gelo, no entanto,\r\na crença perdeu força e estes Pals passaram a ser tratados como animais de carga.",
+          "LocalizedString": "Antigamente jamais eram caçados, pois as pessoas os consideravam mensageiros do deus do inverno.\r\nQuando avistaram um espécime escorregar no gelo, no entanto,\r\na crença perdeu força e estes Pals passaram a ser tratados como animais de carga."
+        }
+      },
       "PAL_LONG_DESC_Kitsunebi": {
         "TextData": {
           "Namespace": "DT_PalLongDescriptionText",
@@ -1076,6 +1084,14 @@
           "LocalizedString": "Dizem que antigamente eles usavam galhos e objetos similares como armas.\r\nConforme foram se relacionando com os humanos, abandonaram esse costume.\r\nAfinal, descobriram que as armas de fogo são muito mais eficientes."
         }
       },
+      "PAL_LONG_DESC_Monkey_Fire": {
+        "TextData": {
+          "Namespace": "DT_PalLongDescriptionText",
+          "Key": "PAL_LONG_DESC_Monkey_Fire_TextData",
+          "SourceString": "Suas palmas evoluíram para que ele pudesse\r\nsegurar objetos ardentes sem se queimar.\r\nTalvez seja capaz até de agarrar uma arma superaquecida\r\ne usá-la para golpear o inimigo se sua munição acabar.",
+          "LocalizedString": "Suas palmas evoluíram para que ele pudesse\r\nsegurar objetos ardentes sem se queimar.\r\nTalvez seja capaz até de agarrar uma arma superaquecida\r\ne usá-la para golpear o inimigo se sua munição acabar."
+        }
+      },
       "PAL_LONG_DESC_MoonQueen": {
         "TextData": {
           "Namespace": "DT_PalLongDescriptionText",
@@ -1164,6 +1180,14 @@
           "LocalizedString": "A bela crina voluptuosa é seu maior orgulho.\r\nQuando encontra pontas duplas, sente tanta vergonha que não consegue se concentrar ao correr.\r\nComo os pelos se desgrenham com eletricidade estática,\r\nevita chegar perto de um <characterName id=|BlueThunderHorse|/> a todo custo."
         }
       },
+      "PAL_LONG_DESC_NightBlueHorse_Neutral": {
+        "TextData": {
+          "Namespace": "DT_PalLongDescriptionText",
+          "Key": "PAL_LONG_DESC_NightBlueHorse_Neutral_TextData",
+          "SourceString": "A bela crina cintilante é seu maior orgulho.\r\nQuando ela se suja um pouco que seja, sente tanta vergonha que não consegue se concentrar ao correr.\r\nPor mais que adore seu domador, não deixa que toque demais na crina\r\npara evitar a oleosidade dos seus dedos.",
+          "LocalizedString": "A bela crina cintilante é seu maior orgulho.\r\nQuando ela se suja um pouco que seja, sente tanta vergonha que não consegue se concentrar ao correr.\r\nPor mais que adore seu domador, não deixa que toque demais na crina\r\npara evitar a oleosidade dos seus dedos."
+        }
+      },
       "PAL_LONG_DESC_NightFox": {
         "TextData": {
           "Namespace": "DT_PalLongDescriptionText",
@@ -1194,6 +1218,14 @@
           "Key": "PAL_LONG_DESC_OctopusGirl_TextData",
           "SourceString": "Quando for dormir junto com ela, confira primeiro sua agenda para o dia seguinte.\r\nAs marcas das ventosas se parecem muito com marcas de beijo,\r\nentão tome cuidado para não acabar sendo chupado por acidente e causar um mal-entendido terrível.",
           "LocalizedString": "Quando for dormir junto com ela, confira primeiro sua agenda para o dia seguinte.\r\nAs marcas das ventosas se parecem muito com marcas de beijo,\r\nentão tome cuidado para não acabar sendo chupado por acidente e causar um mal-entendido terrível."
+        }
+      },
+      "PAL_LONG_DESC_OctopusGirl_Neutral": {
+        "TextData": {
+          "Namespace": "DT_PalLongDescriptionText",
+          "Key": "PAL_LONG_DESC_OctopusGirl_Neutral_TextData",
+          "SourceString": "Quando for dormir junto com ela, confira primeiro sua agenda para o dia seguinte.\r\nAs marcas das ventosas se parecem muito com dentadas,\r\nentão tome cuidado para não acabar sendo enlaçado por acidente e causar preocupação desnecessária aos outros.",
+          "LocalizedString": "Quando for dormir junto com ela, confira primeiro sua agenda para o dia seguinte.\r\nAs marcas das ventosas se parecem muito com dentadas,\r\nentão tome cuidado para não acabar sendo enlaçado por acidente e causar preocupação desnecessária aos outros."
         }
       },
       "PAL_LONG_DESC_Penguin": {
@@ -1308,14 +1340,6 @@
           "LocalizedString": "Um Pal de hábitos muito semelhantes aos humanos, que leva a vida como caçador em meio às rochas.\r\nQuando encontram ossos de um <characterName id=|RobinHood_Ground|/> em alguma ruína,\r\nsempre encontram também ossos humanos nas redondezas."
         }
       },
-      "PAL_LONG_DESC_RockBeast": {
-        "TextData": {
-          "Namespace": "DT_PalLongDescriptionText",
-          "Key": "PAL_LONG_DESC_RockBeast_TextData",
-          "SourceString": "-",
-          "LocalizedString": "-"
-        }
-      },
       "PAL_LONG_DESC_Ronin": {
         "TextData": {
           "Namespace": "DT_PalLongDescriptionText",
@@ -1364,12 +1388,12 @@
           "LocalizedString": "Carrega cerca de cinco mil variedades de toxinas.\r\nAlgumas seriam capazes de causar até mesmo morte instantânea,\r\nmas todas existem em tão baixa quantidade que acabam não surtindo efeito nenhum."
         }
       },
-      "PAL_LONG_DESC_Sekhmet": {
+      "PAL_LONG_DESC_ScorpionMan_Electric": {
         "TextData": {
           "Namespace": "DT_PalLongDescriptionText",
-          "Key": "PAL_LONG_DESC_Sekhmet_TextData",
-          "SourceString": "-",
-          "LocalizedString": "-"
+          "Key": "PAL_LONG_DESC_ScorpionMan_Electric_TextData",
+          "SourceString": "Espeta a cauda no inimigo para passar energia elétrica pelo seu corpo.\r\nNo entanto, como a corrente elétrica é bem fraca,\r\npoderia causar muito mais dano com um soco bem dado.",
+          "LocalizedString": "Espeta a cauda no inimigo para passar energia elétrica pelo seu corpo.\r\nNo entanto, como a corrente elétrica é bem fraca,\r\npoderia causar muito mais dano com um soco bem dado."
         }
       },
       "PAL_LONG_DESC_Serpent": {
@@ -1492,6 +1516,14 @@
           "LocalizedString": "Cada parte de seu corpo é 18 mil vezes mais doce que o açúcar.\r\nPals carnívoros que são atraídos por seu cheiro e tentam mordê-lo\r\nacabam desmaiando devido ao choque da doçura extrema."
         }
       },
+      "PAL_LONG_DESC_SweetsSheep_Ground": {
+        "TextData": {
+          "Namespace": "DT_PalLongDescriptionText",
+          "Key": "PAL_LONG_DESC_SweetsSheep_Ground_TextData",
+          "SourceString": "Apesar do aroma doce que emana de seu pelo, sua carne é terrivelmente amarga.\r\nPals carnívoros que são atraídos por seu cheiro e tentam mordê-lo\r\nacabam desmaiando devido ao choque do amargor extremo.",
+          "LocalizedString": "Apesar do aroma doce que emana de seu pelo, sua carne é terrivelmente amarga.\r\nPals carnívoros que são atraídos por seu cheiro e tentam mordê-lo\r\nacabam desmaiando devido ao choque do amargor extremo."
+        }
+      },
       "PAL_LONG_DESC_TentacleTurtle": {
         "TextData": {
           "Namespace": "DT_PalLongDescriptionText",
@@ -1514,6 +1546,14 @@
           "Key": "PAL_LONG_DESC_ThunderDog_TextData",
           "SourceString": "Como seu nome sugere, lembra um relâmpago quando corre à toda velocidade.\r\nE, caso colida com outro <characterName id=|ThunderDog|/>,\r\nfaz-se ouvir um estrondo como o de um trovão.",
           "LocalizedString": "Como seu nome sugere, lembra um relâmpago quando corre à toda velocidade.\r\nE, caso colida com outro <characterName id=|ThunderDog|/>,\r\nfaz-se ouvir um estrondo como o de um trovão."
+        }
+      },
+      "PAL_LONG_DESC_ThunderDog_Ice": {
+        "TextData": {
+          "Namespace": "DT_PalLongDescriptionText",
+          "Key": "PAL_LONG_DESC_ThunderDog_Ice_TextData",
+          "SourceString": "Levanta uma cortina de neve ao correr a toda velocidade pelos campos nevados.\r\nSão comuns os acidentes de colisão entre <characterName id=|ThunderDog_Ice|/>,\r\npois não conseguem enxergar uns aos outros.",
+          "LocalizedString": "Levanta uma cortina de neve ao correr a toda velocidade pelos campos nevados.\r\nSão comuns os acidentes de colisão entre <characterName id=|ThunderDog_Ice|/>,\r\npois não conseguem enxergar uns aos outros."
         }
       },
       "PAL_LONG_DESC_ThunderDragonMan": {
@@ -1570,14 +1610,6 @@
           "Key": "PAL_LONG_DESC_VolcanicMonster_Ice_TextData",
           "SourceString": "Sangue de temperatura ultrabaixa percorre seu corpo inteiro.\r\nCaso seja aquecido repentinamente, o sangue se vaporiza\r\ne causa uma erupção freática impressionante.",
           "LocalizedString": "Sangue de temperatura ultrabaixa percorre seu corpo inteiro.\r\nCaso seja aquecido repentinamente, o sangue se vaporiza\r\ne causa uma erupção freática impressionante."
-        }
-      },
-      "PAL_LONG_DESC_VolcanoDragon": {
-        "TextData": {
-          "Namespace": "DT_PalLongDescriptionText",
-          "Key": "PAL_LONG_DESC_VolcanoDragon_TextData",
-          "SourceString": "-",
-          "LocalizedString": "-"
         }
       },
       "PAL_LONG_DESC_WaterLizard": {
@@ -1922,6 +1954,542 @@
           "Key": "PAL_LONG_DESC_LegendDeer_TextData",
           "SourceString": "|Chega a ser sinistro de tão silencioso, mas é incrivelmente calmo aqui.\r\nJá não há mais ninguém. Todos foram salvos muito tempo atrás.\r\nÓ Rei da Salvação, levai-me também à quietude infinita!|\r\nO texto antigo para aqui.",
           "LocalizedString": "|Chega a ser sinistro de tão silencioso, mas é incrivelmente calmo aqui.\r\nJá não há mais ninguém. Todos foram salvos muito tempo atrás.\r\nÓ Rei da Salvação, levai-me também à quietude infinita!|\r\nO texto antigo para aqui."
+        }
+      },
+      "PAL_LONG_DESC_VolcanoDragon": {
+        "TextData": {
+          "Namespace": "DT_PalLongDescriptionText",
+          "Key": "PAL_LONG_DESC_VolcanoDragon_TextData",
+          "SourceString": "Espécimes saudáveis apresentam um fluxo de lava mais constante nas costas.\r\nCaso mantenham hábitos ruins, o fluxo vai piorando até que,\r\nnos piores casos, a lava pode estagnar e causar uma grande explosão de repente.",
+          "LocalizedString": "Espécimes saudáveis apresentam um fluxo de lava mais constante nas costas.\r\nCaso mantenham hábitos ruins, o fluxo vai piorando até que,\r\nnos piores casos, a lava pode estagnar e causar uma grande explosão de repente."
+        }
+      },
+      "PAL_LONG_DESC_HoodGhost": {
+        "TextData": {
+          "Namespace": "DT_PalLongDescriptionText",
+          "Key": "PAL_LONG_DESC_HoodGhost_TextData",
+          "SourceString": "Murcha quando dorme.\r\nMurcha e desaparece.\r\nComo um <characterName id=|HoodGhost|/> adormecido não existe,\r\nnão existe <characterName id=|HoodGhost|/> que adormeça.",
+          "LocalizedString": "Murcha quando dorme.\r\nMurcha e desaparece.\r\nComo um <characterName id=|HoodGhost|/> adormecido não existe,\r\nnão existe <characterName id=|HoodGhost|/> que adormeça."
+        }
+      },
+      "PAL_LONG_DESC_Sekhmet": {
+        "TextData": {
+          "Namespace": "DT_PalLongDescriptionText",
+          "Key": "PAL_LONG_DESC_Sekhmet_TextData",
+          "SourceString": "Com um temperamento selvagem, costumava servir como símbolo da morte.\r\nDepois que <characterName id=|Anubis|/> assumiu esse papel, indivíduos de posses desejosos de alguém para substituí-lo\r\nembriagaram e persuadiram membros desta espécie.\r\nE assim, num dado momento, <characterName id=|Sekhmet|/> se tornou um símbolo da nobreza.",
+          "LocalizedString": "Com um temperamento selvagem, costumava servir como símbolo da morte.\r\nDepois que <characterName id=|Anubis|/> assumiu esse papel, indivíduos de posses desejosos de alguém para substituí-lo\r\nembriagaram e persuadiram membros desta espécie.\r\nE assim, num dado momento, <characterName id=|Sekhmet|/> se tornou um símbolo da nobreza."
+        }
+      },
+      "PAL_LONG_DESC_RockBeast": {
+        "TextData": {
+          "Namespace": "DT_PalLongDescriptionText",
+          "Key": "PAL_LONG_DESC_RockBeast_TextData",
+          "SourceString": "Choca-se contra rochas ainda mais duras para manter o corpo na forma desejada.\r\nCaso encontre um espécime com alguma depressão, é melhor deixá-lo sozinho.\r\nQuando isso acontece, ficam tão amuados quanto alguém que cortou demais a franja.",
+          "LocalizedString": "Choca-se contra rochas ainda mais duras para manter o corpo na forma desejada.\r\nCaso encontre um espécime com alguma depressão, é melhor deixá-lo sozinho.\r\nQuando isso acontece, ficam tão amuados quanto alguém que cortou demais a franja."
+        }
+      },
+      "PAL_LONG_DESC_RockBeast_Ice": {
+        "TextData": {
+          "Namespace": "DT_PalLongDescriptionText",
+          "Key": "PAL_LONG_DESC_RockBeast_Ice_TextData",
+          "SourceString": "Toma banho de sol enquanto vai mudando de posição para derreter o gelo do corpo na forma desejada.\r\nCaso encontre um espécime um tanto disforme, é melhor deixá-lo sozinho.\r\nQuando isso acontece, ficam tão amuados quanto alguém que cortou demais as costeletas.",
+          "LocalizedString": "Toma banho de sol enquanto vai mudando de posição para derreter o gelo do corpo na forma desejada.\r\nCaso encontre um espécime um tanto disforme, é melhor deixá-lo sozinho.\r\nQuando isso acontece, ficam tão amuados quanto alguém que cortou demais as costeletas."
+        }
+      },
+      "PAL_LONG_DESC_MoonChild": {
+        "TextData": {
+          "Namespace": "DT_PalLongDescriptionText",
+          "Key": "PAL_LONG_DESC_MoonChild_TextData",
+          "SourceString": "Quando atingem o fim da vida,\r\nem algum lugar do céu surge uma nova estrela cintilante.\r\nE, quanto mais recordações possuírem, maior será seu brilho.",
+          "LocalizedString": "Quando atingem o fim da vida,\r\nem algum lugar do céu surge uma nova estrela cintilante.\r\nE, quanto mais recordações possuírem, maior será seu brilho."
+        }
+      },
+      "PAL_LONG_DESC_ClownRabbit": {
+        "TextData": {
+          "Namespace": "DT_PalLongDescriptionText",
+          "Key": "PAL_LONG_DESC_ClownRabbit_TextData",
+          "SourceString": "Às vezes é derrotado pelo clone que ele mesmo criou e acaba sendo substituído.\r\nNem mesmo um <characterName id=|ClownRabbit|/> sabe ao certo se continua sendo\r\no mesmo <characterName id=|ClownRabbit|/> do dia anterior.",
+          "LocalizedString": "Às vezes é derrotado pelo clone que ele mesmo criou e acaba sendo substituído.\r\nNem mesmo um <characterName id=|ClownRabbit|/> sabe ao certo se continua sendo\r\no mesmo <characterName id=|ClownRabbit|/> do dia anterior."
+        }
+      },
+      "PAL_LONG_DESC_CactusDoll": {
+        "TextData": {
+          "Namespace": "DT_PalLongDescriptionText",
+          "Key": "PAL_LONG_DESC_CactusDoll_TextData",
+          "SourceString": "Seus espinhos podem crescer ou encolher quando sente uma forte emoção.\r\nÉ comum que as pessoas queiram dar um abraço apertado num <characterName id=|CactusDoll|/> criado com carinho,\r\nmas, na grande maioria das vezes, isso só termina num triste acidente.",
+          "LocalizedString": "Seus espinhos podem crescer ou encolher quando sente uma forte emoção.\r\nÉ comum que as pessoas queiram dar um abraço apertado num <characterName id=|CactusDoll|/> criado com carinho,\r\nmas, na grande maioria das vezes, isso só termina num triste acidente."
+        }
+      },
+      "PAL_LONG_DESC_CactusDoll_Dark": {
+        "TextData": {
+          "Namespace": "DT_PalLongDescriptionText",
+          "Key": "PAL_LONG_DESC_CactusDoll_Dark_TextData",
+          "SourceString": "Seus espinhos podem crescer ou encolher quando sente uma forte emoção.\r\nUm <characterName id=|CactusDoll_Dark|/> criado com muito afeto geralmente tenta dar um abraço apertado em seu dono,\r\nmas, se for aceitar essa demonstração de amor,\r\né bom se preparar também para encarar a dor.",
+          "LocalizedString": "Seus espinhos podem crescer ou encolher quando sente uma forte emoção.\r\nUm <characterName id=|CactusDoll_Dark|/> criado com muito afeto geralmente tenta dar um abraço apertado em seu dono,\r\nmas, se for aceitar essa demonstração de amor,\r\né bom se preparar também para encarar a dor."
+        }
+      },
+      "PAL_LONG_DESC_GrassGolem": {
+        "TextData": {
+          "Namespace": "DT_PalLongDescriptionText",
+          "Key": "PAL_LONG_DESC_GrassGolem_TextData",
+          "SourceString": "Uma forma de vida com duas consciências.\r\nÀs vezes elas brigam entre si por discordarem sobre o modo de agir.\r\nAté fazerem as pazes, não se sabe por onde a armadura vai seguir!",
+          "LocalizedString": "Uma forma de vida com duas consciências.\r\nÀs vezes elas brigam entre si por discordarem sobre o modo de agir.\r\nAté fazerem as pazes, não se sabe por onde a armadura vai seguir!"
+        }
+      },
+      "PAL_LONG_DESC_GrassGolem_Dark": {
+        "TextData": {
+          "Namespace": "DT_PalLongDescriptionText",
+          "Key": "PAL_LONG_DESC_GrassGolem_Dark_TextData",
+          "SourceString": "Uma forma de vida com duas consciências.\r\nEm geral pensam de maneira diferente e estão sempre brigando,\r\nmas, quando surge um inimigo em comum, logo se unem de corpo e alma!",
+          "LocalizedString": "Uma forma de vida com duas consciências.\r\nEm geral pensam de maneira diferente e estão sempre brigando,\r\nmas, quando surge um inimigo em comum, logo se unem de corpo e alma!"
+        }
+      },
+      "PAL_LONG_DESC_CubeTurtle": {
+        "TextData": {
+          "Namespace": "DT_PalLongDescriptionText",
+          "Key": "PAL_LONG_DESC_CubeTurtle_TextData",
+          "SourceString": "As pedras empilhadas em suas costas parecem ter consciência própria.\r\nSe alguém as remover e colocar num local afastado,\r\nelas se movem sozinhas e retornam ao seu lugar de origem.",
+          "LocalizedString": "As pedras empilhadas em suas costas parecem ter consciência própria.\r\nSe alguém as remover e colocar num local afastado,\r\nelas se movem sozinhas e retornam ao seu lugar de origem."
+        }
+      },
+      "PAL_LONG_DESC_SamuraiDog": {
+        "TextData": {
+          "Namespace": "DT_PalLongDescriptionText",
+          "Key": "PAL_LONG_DESC_SamuraiDog_TextData",
+          "SourceString": "Depois de encarar um adversário, termina qualquer briga por território com um único golpe.\r\nA propósito, não é recomendado ensinar um <characterName id=|SamuraiDog|/> a |sentar| na hora do adestramento,\r\nou ele pode pensar que é um comando para |sentar o pau|.",
+          "LocalizedString": "Depois de encarar um adversário, termina qualquer briga por território com um único golpe.\r\nA propósito, não é recomendado ensinar um <characterName id=|SamuraiDog|/> a |sentar| na hora do adestramento,\r\nou ele pode pensar que é um comando para |sentar o pau|."
+        }
+      },
+      "PAL_LONG_DESC_MummyPal": {
+        "TextData": {
+          "Namespace": "DT_PalLongDescriptionText",
+          "Key": "PAL_LONG_DESC_MummyPal_TextData",
+          "SourceString": "Seu órgão dourado em forma de faixa é capaz de se esticar e encolher.\r\nComo ele pode se romper quando a umidade está extremamente baixa,\r\né essencial cuidar da hidratação da pele todos os dias.",
+          "LocalizedString": "Seu órgão dourado em forma de faixa é capaz de se esticar e encolher.\r\nComo ele pode se romper quando a umidade está extremamente baixa,\r\né essencial cuidar da hidratação da pele todos os dias."
+        }
+      },
+      "PAL_LONG_DESC_KingSunfish": {
+        "TextData": {
+          "Namespace": "DT_PalLongDescriptionText",
+          "Key": "PAL_LONG_DESC_KingSunfish_TextData",
+          "SourceString": "É capaz de se propulsionar girando sua cauda em formato de parafuso.\r\nDe acordo com pesquisas passadas, teoricamente é capaz de nadar\r\na velocidades superiores a 88 mph, embora precise sacrificar o próprio corpo para isso.",
+          "LocalizedString": "É capaz de se propulsionar girando sua cauda em formato de parafuso.\r\nDe acordo com pesquisas passadas, teoricamente é capaz de nadar\r\na velocidades superiores a 88 mph, embora precise sacrificar o próprio corpo para isso."
+        }
+      },
+      "PAL_LONG_DESC_KingSunfish_Thunder": {
+        "TextData": {
+          "Namespace": "DT_PalLongDescriptionText",
+          "Key": "PAL_LONG_DESC_KingSunfish_Thunder_TextData",
+          "SourceString": "É capaz de gerar eletricidade girando sua cauda em formato de parafuso.\r\nTeoricamente poderia gerar uma potência de até 1,21 gigawatts,\r\nmas isso tem pouco valor prático, já que seu corpo se destruiria no mesmo instante.",
+          "LocalizedString": "É capaz de gerar eletricidade girando sua cauda em formato de parafuso.\r\nTeoricamente poderia gerar uma potência de até 1,21 gigawatts,\r\nmas isso tem pouco valor prático, já que seu corpo se destruiria no mesmo instante."
+        }
+      },
+      "PAL_LONG_DESC_MonochromeQueen": {
+        "TextData": {
+          "Namespace": "DT_PalLongDescriptionText",
+          "Key": "PAL_LONG_DESC_MonochromeQueen_TextData",
+          "SourceString": "Depois de uma boa experiência, não sossega enquanto não tiver\r\ntambém uma experiência proporcionalmente ruim.\r\nPara criar bem uma <characterName id=|MonochromeQueen|/>, é preciso ter bastante disposição.",
+          "LocalizedString": "Depois de uma boa experiência, não sossega enquanto não tiver\r\ntambém uma experiência proporcionalmente ruim.\r\nPara criar bem uma <characterName id=|MonochromeQueen|/>, é preciso ter bastante disposição."
+        }
+      },
+      "PAL_LONG_DESC_ElecSnail": {
+        "TextData": {
+          "Namespace": "DT_PalLongDescriptionText",
+          "Key": "PAL_LONG_DESC_ElecSnail_TextData",
+          "SourceString": "Jogar um <characterName id=|ElecSnail|/> na banheira para aproveitar um banho eletrizante\r\né uma prática terapêutica bastante tradicional.\r\nTambém não deixa de ser uma atividade que envolve um risco fenomenal.",
+          "LocalizedString": "Jogar um <characterName id=|ElecSnail|/> na banheira para aproveitar um banho eletrizante\r\né uma prática terapêutica bastante tradicional.\r\nTambém não deixa de ser uma atividade que envolve um risco fenomenal."
+        }
+      },
+      "PAL_LONG_DESC_ElecSnail_Ground": {
+        "TextData": {
+          "Namespace": "DT_PalLongDescriptionText",
+          "Key": "PAL_LONG_DESC_ElecSnail_Ground_TextData",
+          "SourceString": "Jogar um <characterName id=|ElecSnail_Ground|/> aquecido na água para tomar um banho escaldante\r\njá era uma prática esquecida,\r\nmas essa moda voltou a pegar fogo nos últimos tempos.",
+          "LocalizedString": "Jogar um <characterName id=|ElecSnail_Ground|/> aquecido na água para tomar um banho escaldante\r\njá era uma prática esquecida,\r\nmas essa moda voltou a pegar fogo nos últimos tempos."
+        }
+      },
+      "PAL_LONG_DESC_SumoDog": {
+        "TextData": {
+          "Namespace": "DT_PalLongDescriptionText",
+          "Key": "PAL_LONG_DESC_SumoDog_TextData",
+          "SourceString": "Antigamente, havia na ilha um passatempo conhecido como |sumô de <characterName id=|SumoDog|/>|.\r\nDizem que, se um <characterName id=|Boar|/> tentasse investir contra\r\num lutador <characterName id=|SumoDog|/> de primeira classe,\r\nera o <characterName id=|Boar|/> que acabava voando para longe.",
+          "LocalizedString": "Antigamente, havia na ilha um passatempo conhecido como |sumô de <characterName id=|SumoDog|/>|.\r\nDizem que, se um <characterName id=|Boar|/> tentasse investir contra\r\num lutador <characterName id=|SumoDog|/> de primeira classe,\r\nera o <characterName id=|Boar|/> que acabava voando para longe."
+        }
+      },
+      "PAL_LONG_DESC_VolcanicTurtle": {
+        "TextData": {
+          "Namespace": "DT_PalLongDescriptionText",
+          "Key": "PAL_LONG_DESC_VolcanicTurtle_TextData",
+          "SourceString": "en_text",
+          "LocalizedString": "en_text"
+        }
+      },
+      "PAL_LONG_DESC_ElecPomeranian": {
+        "TextData": {
+          "Namespace": "DT_PalLongDescriptionText",
+          "Key": "PAL_LONG_DESC_ElecPomeranian_TextData",
+          "SourceString": "Sua pelagem macia absorve uma grande quantidade de água ao se molhar.\r\nDevido à descarga elétrica violenta que ocorre quando ele se sacode para secar o corpo,\r\ntomar banho junto com ele significa colocar a própria vida em risco.",
+          "LocalizedString": "Sua pelagem macia absorve uma grande quantidade de água ao se molhar.\r\nDevido à descarga elétrica violenta que ocorre quando ele se sacode para secar o corpo,\r\ntomar banho junto com ele significa colocar a própria vida em risco."
+        }
+      },
+      "PAL_LONG_DESC_ElecLizard": {
+        "TextData": {
+          "Namespace": "DT_PalLongDescriptionText",
+          "Key": "PAL_LONG_DESC_ElecLizard_TextData",
+          "SourceString": "Faz aquilo que lhe dá na telha, dorme quando bem entende e come tudo o que quer.\r\nPara manter esse estilo de vida, sem dúvida os <characterName id=|ElecLizard|/>\r\ndevem se esforçar muito quando ninguém está olhando.\r\nPelo menos é assim que os antigos habitantes da ilha preferiam pensar…",
+          "LocalizedString": "Faz aquilo que lhe dá na telha, dorme quando bem entende e come tudo o que quer.\r\nPara manter esse estilo de vida, sem dúvida os <characterName id=|ElecLizard|/>\r\ndevem se esforçar muito quando ninguém está olhando.\r\nPelo menos é assim que os antigos habitantes da ilha preferiam pensar…"
+        }
+      },
+      "PAL_LONG_DESC_RedFlowerBird": {
+        "TextData": {
+          "Namespace": "DT_PalLongDescriptionText",
+          "Key": "PAL_LONG_DESC_RedFlowerBird_TextData",
+          "SourceString": "Acredita-se que ele anda sempre agitando o corpo\r\npara se disfarçar de flores balançando ao vento e escapar dos inimigos,\r\nmas também há quem diga que o movimento rápido das flores vermelhas\r\né tão horrendo que faz com que ninguém queira chegar perto dele.",
+          "LocalizedString": "Acredita-se que ele anda sempre agitando o corpo\r\npara se disfarçar de flores balançando ao vento e escapar dos inimigos,\r\nmas também há quem diga que o movimento rápido das flores vermelhas\r\né tão horrendo que faz com que ninguém queira chegar perto dele."
+        }
+      },
+      "PAL_LONG_DESC_ThiefBird": {
+        "TextData": {
+          "Namespace": "DT_PalLongDescriptionText",
+          "Key": "PAL_LONG_DESC_ThiefBird_TextData",
+          "SourceString": "Com uma leve tendência cleptomaníaca, costuma roubar dos outros sem que eles percebam.\r\nE, mesmo que percebam, não há problema:\r\nbasta roubar também a visão das vítimas que já não poderão enxergar mais nada.",
+          "LocalizedString": "Com uma leve tendência cleptomaníaca, costuma roubar dos outros sem que eles percebam.\r\nE, mesmo que percebam, não há problema:\r\nbasta roubar também a visão das vítimas que já não poderão enxergar mais nada."
+        }
+      },
+      "PAL_LONG_DESC_ThunderFluffyBird": {
+        "TextData": {
+          "Namespace": "DT_PalLongDescriptionText",
+          "Key": "PAL_LONG_DESC_ThunderFluffyBird_TextData",
+          "SourceString": "Como vive nas alturas, onde há pouca comida disponível,\r\nàs vezes devora até mesmo os miolos dos inimigos.\r\nAcredita-se que foi um bando que se aproximou do solo\r\nem busca de uma dieta mais consistente que acabou evoluindo para o <characterName id=|ThunderBird|/>.",
+          "LocalizedString": "Como vive nas alturas, onde há pouca comida disponível,\r\nàs vezes devora até mesmo os miolos dos inimigos.\r\nAcredita-se que foi um bando que se aproximou do solo\r\nem busca de uma dieta mais consistente que acabou evoluindo para o <characterName id=|ThunderBird|/>."
+        }
+      },
+      "PAL_LONG_DESC_FluffyBird": {
+        "TextData": {
+          "Namespace": "DT_PalLongDescriptionText",
+          "Key": "PAL_LONG_DESC_FluffyBird_TextData",
+          "SourceString": "A plumagem almofadada ao redor do seu rosto é capaz de absorver ataques.\r\nEmbora não sofra dano mesmo sendo arremessado até um certo ponto,\r\nvive em constante aflição pela dificuldade para alisar suas penas e para se coçar.",
+          "LocalizedString": "A plumagem almofadada ao redor do seu rosto é capaz de absorver ataques.\r\nEmbora não sofra dano mesmo sendo arremessado até um certo ponto,\r\nvive em constante aflição pela dificuldade para alisar suas penas e para se coçar."
+        }
+      },
+      "PAL_LONG_DESC_FoxExorcist": {
+        "TextData": {
+          "Namespace": "DT_PalLongDescriptionText",
+          "Key": "PAL_LONG_DESC_FoxExorcist_TextData",
+          "SourceString": "Concentra sua mente para poder ver o futuro dentro das chamas.\r\nQuando vê um futuro que lhe desagrada, tenta de novo e de novo até ver algo melhor.\r\nE é por isso que todo <characterName id=|FoxExorcist|/> tem sempre um futuro brilhante!",
+          "LocalizedString": "Concentra sua mente para poder ver o futuro dentro das chamas.\r\nQuando vê um futuro que lhe desagrada, tenta de novo e de novo até ver algo melhor.\r\nE é por isso que todo <characterName id=|FoxExorcist|/> tem sempre um futuro brilhante!"
+        }
+      },
+      "PAL_LONG_DESC_ClioneTwins": {
+        "TextData": {
+          "Namespace": "DT_PalLongDescriptionText",
+          "Key": "PAL_LONG_DESC_ClioneTwins_TextData",
+          "SourceString": "Quando um dos dois desaparece, logo surge um substituto sabe-se lá de onde.\r\nE assim o novo par começa a se entrosar\r\ncomo se nada tivesse acontecido.\r\nPara os <characterName id=|ClioneTwins|/>, o mais importante é manter uma boa relação.",
+          "LocalizedString": "Quando um dos dois desaparece, logo surge um substituto sabe-se lá de onde.\r\nE assim o novo par começa a se entrosar\r\ncomo se nada tivesse acontecido.\r\nPara os <characterName id=|ClioneTwins|/>, o mais importante é manter uma boa relação."
+        }
+      },
+      "PAL_LONG_DESC_DandelionGirl": {
+        "TextData": {
+          "Namespace": "DT_PalLongDescriptionText",
+          "Key": "PAL_LONG_DESC_DandelionGirl_TextData",
+          "SourceString": "É capaz de armazenar memórias ruins dentro de seu corpo plumoso.\r\nPor isso, basta deixar que sua pluma voe para longe com o vento\r\npara dar adeus ao mau humor.",
+          "LocalizedString": "É capaz de armazenar memórias ruins dentro de seu corpo plumoso.\r\nPor isso, basta deixar que sua pluma voe para longe com o vento\r\npara dar adeus ao mau humor."
+        }
+      },
+      "PAL_LONG_DESC_SleeveRabbit": {
+        "TextData": {
+          "Namespace": "DT_PalLongDescriptionText",
+          "Key": "PAL_LONG_DESC_SleeveRabbit_TextData",
+          "SourceString": "Usa os longos pelos das mãos para encantar os outros.\r\nBastante sensível à sujeira, mantém-se sempre bem asseada\r\ne faz uma cara de desgosto terrível caso alguém levante poeira ao seu redor.",
+          "LocalizedString": "Usa os longos pelos das mãos para encantar os outros.\r\nBastante sensível à sujeira, mantém-se sempre bem asseada\r\ne faz uma cara de desgosto terrível caso alguém levante poeira ao seu redor."
+        }
+      },
+      "PAL_LONG_DESC_SmallYeti": {
+        "TextData": {
+          "Namespace": "DT_PalLongDescriptionText",
+          "Key": "PAL_LONG_DESC_SmallYeti_TextData",
+          "SourceString": "|Ver os olhos de um <characterName id=|SmallYeti|/>| é uma expressão\r\nque significa procurar pela natureza oculta de alguma coisa.\r\nO curioso é que não existe nenhum cientista\r\nque tenha tentado investigar se os <characterName id=|SmallYeti|/> realmente têm olhos.",
+          "LocalizedString": "|Ver os olhos de um <characterName id=|SmallYeti|/>| é uma expressão\r\nque significa procurar pela natureza oculta de alguma coisa.\r\nO curioso é que não existe nenhum cientista\r\nque tenha tentado investigar se os <characterName id=|SmallYeti|/> realmente têm olhos."
+        }
+      },
+      "PAL_LONG_DESC_StrawHatCat": {
+        "TextData": {
+          "Namespace": "DT_PalLongDescriptionText",
+          "Key": "PAL_LONG_DESC_StrawHatCat_TextData",
+          "SourceString": "en_text",
+          "LocalizedString": "en_text"
+        }
+      },
+      "PAL_LONG_DESC_CandleWitch": {
+        "TextData": {
+          "Namespace": "DT_PalLongDescriptionText",
+          "Key": "PAL_LONG_DESC_CandleWitch_TextData",
+          "SourceString": "en_text",
+          "LocalizedString": "en_text"
+        }
+      },
+      "PAL_LONG_DESC_CloverFairy": {
+        "TextData": {
+          "Namespace": "DT_PalLongDescriptionText",
+          "Key": "PAL_LONG_DESC_CloverFairy_TextData",
+          "SourceString": "Antigamente, havia espécimes com três ou mais folhas na testa,\r\nmas eram considerados um símbolo de sorte e acabaram sendo caçados de forma indiscriminada.\r\nIsso fez com que a espécie evoluísse para ter menos folhas.",
+          "LocalizedString": "Antigamente, havia espécimes com três ou mais folhas na testa,\r\nmas eram considerados um símbolo de sorte e acabaram sendo caçados de forma indiscriminada.\r\nIsso fez com que a espécie evoluísse para ter menos folhas."
+        }
+      },
+      "PAL_LONG_DESC_GhostBlackCat": {
+        "TextData": {
+          "Namespace": "DT_PalLongDescriptionText",
+          "Key": "PAL_LONG_DESC_GhostBlackCat_TextData",
+          "SourceString": "As mãos em suas costas concentram os pensamentos\r\nde todos os humanos que já criaram membros de sua espécie.\r\nNos últimos tempos, mimar os <characterName id=|GhostBlackCat|/> já parece ter se tornado um consenso.",
+          "LocalizedString": "As mãos em suas costas concentram os pensamentos\r\nde todos os humanos que já criaram membros de sua espécie.\r\nNos últimos tempos, mimar os <characterName id=|GhostBlackCat|/> já parece ter se tornado um consenso."
+        }
+      },
+      "PAL_LONG_DESC_OniGhostGirl": {
+        "TextData": {
+          "Namespace": "DT_PalLongDescriptionText",
+          "Key": "PAL_LONG_DESC_OniGhostGirl_TextData",
+          "SourceString": "Espantar os outros é sua razão de viver — apesar de não ser nada assustadora.\r\nAinda assim, encantadas por sua fofura, muitas pessoas se espantam de qualquer forma,\r\no que a tornou uma verdadeira embaixadora de sorrisos.",
+          "LocalizedString": "Espantar os outros é sua razão de viver — apesar de não ser nada assustadora.\r\nAinda assim, encantadas por sua fofura, muitas pessoas se espantam de qualquer forma,\r\no que a tornou uma verdadeira embaixadora de sorrisos."
+        }
+      },
+      "PAL_LONG_DESC_LongCat": {
+        "TextData": {
+          "Namespace": "DT_PalLongDescriptionText",
+          "Key": "PAL_LONG_DESC_LongCat_TextData",
+          "SourceString": "Pareciam ter um porte menor em pinturas antigas.\r\nAcredita-se que, por algum motivo, várias partes de seu corpo vêm se alongando em tempos recentes.\r\nDentro de 100 anos, prevê-se que devem atingir 10 vezes seu tamanho atual.",
+          "LocalizedString": "Pareciam ter um porte menor em pinturas antigas.\r\nAcredita-se que, por algum motivo, várias partes de seu corpo vêm se alongando em tempos recentes.\r\nDentro de 100 anos, prevê-se que devem atingir 10 vezes seu tamanho atual."
+        }
+      },
+      "PAL_LONG_DESC_DarkFlameFox": {
+        "TextData": {
+          "Namespace": "DT_PalLongDescriptionText",
+          "Key": "PAL_LONG_DESC_DarkFlameFox_TextData",
+          "SourceString": "Com as mãos na cintura, parece estar sempre posando para um retrato.\r\nMas a verdade é que seus pelos da cauda e da cabeça são tão pesados\r\nque ela está apenas se segurando para não cair.",
+          "LocalizedString": "Com as mãos na cintura, parece estar sempre posando para um retrato.\r\nMas a verdade é que seus pelos da cauda e da cabeça são tão pesados\r\nque ela está apenas se segurando para não cair."
+        }
+      },
+      "PAL_LONG_DESC_LanternButler": {
+        "TextData": {
+          "Namespace": "DT_PalLongDescriptionText",
+          "Key": "PAL_LONG_DESC_LanternButler_TextData",
+          "SourceString": "O brilho fantástico do seu lampião ilumina as verdades do mundo.\r\nSe alguém achar essa luz ofuscante demais,\r\ncertamente é porque tem algo pesando na consciência.",
+          "LocalizedString": "O brilho fantástico do seu lampião ilumina as verdades do mundo.\r\nSe alguém achar essa luz ofuscante demais,\r\ncertamente é porque tem algo pesando na consciência."
+        }
+      },
+      "PAL_LONG_DESC_VenusFlytrap": {
+        "TextData": {
+          "Namespace": "DT_PalLongDescriptionText",
+          "Key": "PAL_LONG_DESC_VenusFlytrap_TextData",
+          "SourceString": "Como devora até as coisas mais esquisitas sem pensar duas vezes,\r\nfrequentemente a boca no alto de sua cabeça fica cheia de aftas.\r\nQuando isso acontece, ela passa a comer com a boca que tem no rosto.\r\nMas, como mantém seus maus hábitos alimentares, acaba com aftas nela também.",
+          "LocalizedString": "Como devora até as coisas mais esquisitas sem pensar duas vezes,\r\nfrequentemente a boca no alto de sua cabeça fica cheia de aftas.\r\nQuando isso acontece, ela passa a comer com a boca que tem no rosto.\r\nMas, como mantém seus maus hábitos alimentares, acaba com aftas nela também."
+        }
+      },
+      "PAL_LONG_DESC_SwordCutlassfish": {
+        "TextData": {
+          "Namespace": "DT_PalLongDescriptionText",
+          "Key": "PAL_LONG_DESC_SwordCutlassfish_TextData",
+          "SourceString": "Possui hábitos insanos, pois separa o próprio corpo temporariamente para fatiar os inimigos com sua espinha.\r\nCaso não se recomponha logo em seguida, acaba esgotando suas próprias forças também.\r\nDizem que, entre os espécimes mais jovens, está na moda competir\r\npara ver quem aguenta ficar mais tempo com o corpo separado.",
+          "LocalizedString": "Possui hábitos insanos, pois separa o próprio corpo temporariamente para fatiar os inimigos com sua espinha.\r\nCaso não se recomponha logo em seguida, acaba esgotando suas próprias forças também.\r\nDizem que, entre os espécimes mais jovens, está na moda competir\r\npara ver quem aguenta ficar mais tempo com o corpo separado."
+        }
+      },
+      "PAL_LONG_DESC_SnakeGirl": {
+        "TextData": {
+          "Namespace": "DT_PalLongDescriptionText",
+          "Key": "PAL_LONG_DESC_SnakeGirl_TextData",
+          "SourceString": "Quando não entende alguma coisa, consulta com as serpentes que tem na cabeça.\r\nPorém, como todas são parte dela mesma,\r\nlogo entende que não entende nada mesmo.",
+          "LocalizedString": "Quando não entende alguma coisa, consulta com as serpentes que tem na cabeça.\r\nPorém, como todas são parte dela mesma,\r\nlogo entende que não entende nada mesmo."
+        }
+      },
+      "PAL_LONG_DESC_MushroomLady": {
+        "TextData": {
+          "Namespace": "DT_PalLongDescriptionText",
+          "Key": "PAL_LONG_DESC_MushroomLady_TextData",
+          "SourceString": "Vê os humanos apenas como bons hospedeiros.\r\nA <characterName id=|MushroomLady|/> evoluiu para essa forma justamente para fazer com que\r\nos humanos baixassem a guarda, facilitando a introdução de seus esporos.",
+          "LocalizedString": "Vê os humanos apenas como bons hospedeiros.\r\nA <characterName id=|MushroomLady|/> evoluiu para essa forma justamente para fazer com que\r\nos humanos baixassem a guarda, facilitando a introdução de seus esporos."
+        }
+      },
+      "PAL_LONG_DESC_KingWhale": {
+        "TextData": {
+          "Namespace": "DT_PalLongDescriptionText",
+          "Key": "PAL_LONG_DESC_KingWhale_TextData",
+          "SourceString": "Último sobrevivente de sua espécie, este Pal aguardava o dia de completar sua missão.\r\nNo entanto, mesmo que tente chamar pela mãe depois de cumprir seu dever,\r\na única resposta que o espera agora é o eco de sua própria voz.",
+          "LocalizedString": "Último sobrevivente de sua espécie, este Pal aguardava o dia de completar sua missão.\r\nNo entanto, mesmo que tente chamar pela mãe depois de cumprir seu dever,\r\na única resposta que o espera agora é o eco de sua própria voz."
+        }
+      },
+      "PAL_LONG_DESC_BlueSkyDragon": {
+        "TextData": {
+          "Namespace": "DT_PalLongDescriptionText",
+          "Key": "PAL_LONG_DESC_BlueSkyDragon_TextData",
+          "SourceString": "Quando encontram um par com quem desejam passar o resto da vida,\r\nremovem o anel que trazem flutuando no meio do corpo\r\ne o oferecem um ao outro.",
+          "LocalizedString": "Quando encontram um par com quem desejam passar o resto da vida,\r\nremovem o anel que trazem flutuando no meio do corpo\r\ne o oferecem um ao outro."
+        }
+      },
+      "PAL_LONG_DESC_Mothman": {
+        "TextData": {
+          "Namespace": "DT_PalLongDescriptionText",
+          "Key": "PAL_LONG_DESC_Mothman_TextData",
+          "SourceString": "Desde tempos remotos, protege algo enquanto se mantém parado sobre a Árvore Mundial.\r\nO próprio <characterName id=|Mothman|/> não sabe o que protege, nem por qual motivo.\r\nAfinal é a árvore quem lhe ensina tudo.\r\nOs esporos que ele controla conhecem bem o inimigo.",
+          "LocalizedString": "Desde tempos remotos, protege algo enquanto se mantém parado sobre a Árvore Mundial.\r\nO próprio <characterName id=|Mothman|/> não sabe o que protege, nem por qual motivo.\r\nAfinal é a árvore quem lhe ensina tudo.\r\nOs esporos que ele controla conhecem bem o inimigo."
+        }
+      },
+      "PAL_LONG_DESC_GhostDragon": {
+        "TextData": {
+          "Namespace": "DT_PalLongDescriptionText",
+          "Key": "PAL_LONG_DESC_GhostDragon_TextData",
+          "SourceString": "Um novo Pal que passou a ser avistado nos últimos tempos.\r\nManso e sossegado, ele apenas leva sua vida em liberdade.\r\nJá não há mais nada que o prenda.",
+          "LocalizedString": "Um novo Pal que passou a ser avistado nos últimos tempos.\r\nManso e sossegado, ele apenas leva sua vida em liberdade.\r\nJá não há mais nada que o prenda."
+        }
+      },
+      "PAL_LONG_DESC_FlowerPrince": {
+        "TextData": {
+          "Namespace": "DT_PalLongDescriptionText",
+          "Key": "PAL_LONG_DESC_FlowerPrince_TextData",
+          "SourceString": "Desde tempos remotos, protege algo enquanto se mantém parado sobre a Árvore Mundial.\r\nO próprio <characterName id=|FlowerPrince|/> não entende o que protege, ou por que motivo.\r\nAfinal é a árvore quem sabe disso.\r\nA neblina que ele controla é a única que mostra a verdade.",
+          "LocalizedString": "Desde tempos remotos, protege algo enquanto se mantém parado sobre a Árvore Mundial.\r\nO próprio <characterName id=|FlowerPrince|/> não entende o que protege, ou por que motivo.\r\nAfinal é a árvore quem sabe disso.\r\nA neblina que ele controla é a única que mostra a verdade."
+        }
+      },
+      "PAL_LONG_DESC_WorldTreeDragon": {
+        "TextData": {
+          "Namespace": "DT_PalLongDescriptionText",
+          "Key": "PAL_LONG_DESC_WorldTreeDragon_TextData",
+          "SourceString": "A forma à qual foi reduzida a Pal misteriosa que, em um passado remoto, chegou voando até Palpagos.\r\nDepois de trazer a destruição como a |Calamidade|, passou um longo tempo aprisionada.\r\nNo entanto, finalmente foi derrotada por uma alma valente domadora de Pals.",
+          "LocalizedString": "A forma à qual foi reduzida a Pal misteriosa que, em um passado remoto, chegou voando até Palpagos.\r\nDepois de trazer a destruição como a |Calamidade|, passou um longo tempo aprisionada.\r\nNo entanto, finalmente foi derrotada por uma alma valente domadora de Pals."
+        }
+      },
+      "PAL_LONG_DESC_GrassMinotaur": {
+        "TextData": {
+          "Namespace": "DT_PalLongDescriptionText",
+          "Key": "PAL_LONG_DESC_GrassMinotaur_TextData",
+          "SourceString": "É impossível arrancar a folha presa ao seu chifre, por mais que se puxe.\r\nÉ quando essa folha enfim cai por conta própria\r\nque o <characterName id=|GrassMinotaur|/> entende que chegou a hora da sua morte.",
+          "LocalizedString": "É impossível arrancar a folha presa ao seu chifre, por mais que se puxe.\r\nÉ quando essa folha enfim cai por conta própria\r\nque o <characterName id=|GrassMinotaur|/> entende que chegou a hora da sua morte."
+        }
+      },
+      "PAL_LONG_DESC_GrassMinotaur_Ice": {
+        "TextData": {
+          "Namespace": "DT_PalLongDescriptionText",
+          "Key": "PAL_LONG_DESC_GrassMinotaur_Ice_TextData",
+          "SourceString": "Seus chifres de gelo jamais derretem durante toda a sua vida.\r\nÉ quando enfim escorre deles a primeira gota de água\r\nque o <characterName id=|GrassMinotaur_Ice|/> sente pela primeira vez seu corpo começar a esfriar.",
+          "LocalizedString": "Seus chifres de gelo jamais derretem durante toda a sua vida.\r\nÉ quando enfim escorre deles a primeira gota de água\r\nque o <characterName id=|GrassMinotaur_Ice|/> sente pela primeira vez seu corpo começar a esfriar."
+        }
+      },
+      "PAL_LONG_DESC_LotusDragon": {
+        "TextData": {
+          "Namespace": "DT_PalLongDescriptionText",
+          "Key": "PAL_LONG_DESC_LotusDragon_TextData",
+          "SourceString": "Nas águas onde <characterName id=|LotusDragon|/> habitam,\r\ncrescem muitas flores de aparência semelhante.\r\nJá foram realizados diversos estudos para tentar reproduzir essas flores,\r\nmas elas logo murcham quando cultivadas por humanos.",
+          "LocalizedString": "Nas águas onde <characterName id=|LotusDragon|/> habitam,\r\ncrescem muitas flores de aparência semelhante.\r\nJá foram realizados diversos estudos para tentar reproduzir essas flores,\r\nmas elas logo murcham quando cultivadas por humanos."
+        }
+      },
+      "PAL_LONG_DESC_PandaGirl": {
+        "TextData": {
+          "Namespace": "DT_PalLongDescriptionText",
+          "Key": "PAL_LONG_DESC_PandaGirl_TextData",
+          "SourceString": "Treina dia após dia para aperfeiçoar a arte marcial de seus antepassados!\r\nPerder tempo com amor é impensável — só o treino importa!\r\nQuando gosta de alguém, parte logo para o ataque — mas isso ninguém suporta!\r\nNunca aprendeu técnicas de amor — por isso não se conforta!",
+          "LocalizedString": "Treina dia após dia para aperfeiçoar a arte marcial de seus antepassados!\r\nPerder tempo com amor é impensável — só o treino importa!\r\nQuando gosta de alguém, parte logo para o ataque — mas isso ninguém suporta!\r\nNunca aprendeu técnicas de amor — por isso não se conforta!"
+        }
+      },
+      "PAL_LONG_DESC_KabukiMan": {
+        "TextData": {
+          "Namespace": "DT_PalLongDescriptionText",
+          "Key": "PAL_LONG_DESC_KabukiMan_TextData",
+          "SourceString": "Quando confronta um inimigo, à primeira vista\r\nparece baixar muito a guarda com os movimentos que faz.\r\nMas o curioso é que o oponente acaba se fascinando por isso e assiste compenetrado.",
+          "LocalizedString": "Quando confronta um inimigo, à primeira vista\r\nparece baixar muito a guarda com os movimentos que faz.\r\nMas o curioso é que o oponente acaba se fascinando por isso e assiste compenetrado."
+        }
+      },
+      "PAL_LONG_DESC_DomeArmorDragon": {
+        "TextData": {
+          "Namespace": "DT_PalLongDescriptionText",
+          "Key": "PAL_LONG_DESC_DomeArmorDragon_TextData",
+          "SourceString": "Em tempos remotos, quando eram escassos os meios de comunicação,\r\nàs vezes as pessoas faziam piscar a luz debaixo das asas do <characterName id=|DomeArmorDragon|/>\r\npara enviar mensagens simples.",
+          "LocalizedString": "Em tempos remotos, quando eram escassos os meios de comunicação,\r\nàs vezes as pessoas faziam piscar a luz debaixo das asas do <characterName id=|DomeArmorDragon|/>\r\npara enviar mensagens simples."
+        }
+      },
+      "PAL_LONG_DESC_WhiteDeer_Dark": {
+        "TextData": {
+          "Namespace": "DT_PalLongDescriptionText",
+          "Key": "PAL_LONG_DESC_WhiteDeer_Dark_TextData",
+          "SourceString": "A luz ofuscante cria também uma sombra.\r\nEla espalha uma escuridão que tudo envolve e reinstaura o caos que há de existir.\r\nAfinal, o mundo precisa de equilíbrio.",
+          "LocalizedString": "A luz ofuscante cria também uma sombra.\r\nEla espalha uma escuridão que tudo envolve e reinstaura o caos que há de existir.\r\nAfinal, o mundo precisa de equilíbrio."
+        }
+      },
+      "PAL_LONG_DESC_WingGolem_Fire": {
+        "TextData": {
+          "Namespace": "DT_PalLongDescriptionText",
+          "Key": "PAL_LONG_DESC_WingGolem_Fire_TextData",
+          "SourceString": "Um Pal misterioso que, mesmo se desfazendo, volta a andar normalmente depois de reconstruído.\r\nCaso suas partes se misturem com as de outro indivíduo,\r\nocorre um erro crítico de raciocínio e ele acaba sobreaquecendo.",
+          "LocalizedString": "Um Pal misterioso que, mesmo se desfazendo, volta a andar normalmente depois de reconstruído.\r\nCaso suas partes se misturem com as de outro indivíduo,\r\nocorre um erro crítico de raciocínio e ele acaba sobreaquecendo."
+        }
+      },
+      "PAL_LONG_DESC_GhostDragon_Fire": {
+        "TextData": {
+          "Namespace": "DT_PalLongDescriptionText",
+          "Key": "PAL_LONG_DESC_GhostDragon_Fire_TextData",
+          "SourceString": "Um novo Pal que passou a ser avistado nos últimos tempos.\r\nDe temperamento selvagem, está sempre descontando sua raiva em alguma coisa.\r\nJá não há mais nada em que ele acredite.",
+          "LocalizedString": "Um novo Pal que passou a ser avistado nos últimos tempos.\r\nDe temperamento selvagem, está sempre descontando sua raiva em alguma coisa.\r\nJá não há mais nada em que ele acredite."
+        }
+      },
+      "PAL_LONG_DESC_FlowerDoll_Fire": {
+        "TextData": {
+          "Namespace": "DT_PalLongDescriptionText",
+          "Key": "PAL_LONG_DESC_FlowerDoll_Fire_TextData",
+          "SourceString": "Ao atingir o fim da vida, queima por completo e vira cinzas.\r\nA terra ao redor se torna tão fértil que,\r\ncerca de dez anos mais tarde, fica repleta de vegetação.",
+          "LocalizedString": "Ao atingir o fim da vida, queima por completo e vira cinzas.\r\nA terra ao redor se torna tão fértil que,\r\ncerca de dez anos mais tarde, fica repleta de vegetação."
+        }
+      },
+      "PAL_LONG_DESC_IceSeal_Ground": {
+        "TextData": {
+          "Namespace": "DT_PalLongDescriptionText",
+          "Key": "PAL_LONG_DESC_IceSeal_Ground_TextData",
+          "SourceString": "O líder do bando é aquele capaz de deslizar mais rápido sobre a neve.\r\nÀs vezes acontece de um indivíduo mais empolgado saltar e se enterrar na neve,\r\nprincipalmente quando há alguma competição pela liderança.\r\nCuidado com congestionamentos de <characterName id=|IceSeal_Ground|/>.",
+          "LocalizedString": "O líder do bando é aquele capaz de deslizar mais rápido sobre a neve.\r\nÀs vezes acontece de um indivíduo mais empolgado saltar e se enterrar na neve,\r\nprincipalmente quando há alguma competição pela liderança.\r\nCuidado com congestionamentos de <characterName id=|IceSeal_Ground|/>."
+        }
+      },
+      "PAL_LONG_DESC_SwordCutlassfish_Fire": {
+        "TextData": {
+          "Namespace": "DT_PalLongDescriptionText",
+          "Key": "PAL_LONG_DESC_SwordCutlassfish_Fire_TextData",
+          "SourceString": "Separa o próprio corpo para fatiar os inimigos com sua espinha,\r\nmas, caso não se recomponha logo em seguida, acaba esgotando suas próprias forças também.\r\nDizem que, entre os espécimes mais velhos, há quem separe o corpo por um longo tempo\r\nde propósito para atiçar os instintos de sobrevivência e prolongar a vida.",
+          "LocalizedString": "Separa o próprio corpo para fatiar os inimigos com sua espinha,\r\nmas, caso não se recomponha logo em seguida, acaba esgotando suas próprias forças também.\r\nDizem que, entre os espécimes mais velhos, há quem separe o corpo por um longo tempo\r\nde propósito para atiçar os instintos de sobrevivência e prolongar a vida."
+        }
+      },
+      "PAL_LONG_DESC_WhiteMoth_Neutral": {
+        "TextData": {
+          "Namespace": "DT_PalLongDescriptionText",
+          "Key": "PAL_LONG_DESC_WhiteMoth_Neutral_TextData",
+          "SourceString": "Adoram olhar para o vazio, muitas vezes mantendo-se\r\nestáticas por longos períodos.\r\nCom frequência acabam servindo de local de encontro para Pals menores.",
+          "LocalizedString": "Adoram olhar para o vazio, muitas vezes mantendo-se\r\nestáticas por longos períodos.\r\nCom frequência acabam servindo de local de encontro para Pals menores."
+        }
+      },
+      "PAL_LONG_DESC_ThunderBird_Ice": {
+        "TextData": {
+          "Namespace": "DT_PalLongDescriptionText",
+          "Key": "PAL_LONG_DESC_ThunderBird_Ice_TextData",
+          "SourceString": "Adaptado a zonas congelantes, resiste ao frio apesar de seu corpo franzino.\r\nSeu ataque rasante é tão devastador\r\nque se assemelha a uma grande estaca de gelo caindo dos céus.",
+          "LocalizedString": "Adaptado a zonas congelantes, resiste ao frio apesar de seu corpo franzino.\r\nSeu ataque rasante é tão devastador\r\nque se assemelha a uma grande estaca de gelo caindo dos céus."
+        }
+      },
+      "PAL_LONG_DESC_CubeTurtle_Neutral": {
+        "TextData": {
+          "Namespace": "DT_PalLongDescriptionText",
+          "Key": "PAL_LONG_DESC_CubeTurtle_Neutral_TextData",
+          "SourceString": "Mesmo que levem as pedras de suas costas para outro lugar,\r\n<characterName id=|CubeTurtle_Neutral|/> sempre sabe onde elas estão.\r\nÉ capaz de encontrá-las até nas terras mais distantes.",
+          "LocalizedString": "Mesmo que levem as pedras de suas costas para outro lugar,\r\n<characterName id=|CubeTurtle_Neutral|/> sempre sabe onde elas estão.\r\nÉ capaz de encontrá-las até nas terras mais distantes."
+        }
+      },
+      "PAL_LONG_DESC_VolcanoDragon_Ice": {
+        "TextData": {
+          "Namespace": "DT_PalLongDescriptionText",
+          "Key": "PAL_LONG_DESC_VolcanoDragon_Ice_TextData",
+          "SourceString": "A substância que flui do dorso de espécimes saudáveis mantém uma temperatura estável.\r\nQuando ficam nervosos, no entanto, nos piores casos\r\nela pode acabar se vaporizando ou solidificando,\r\ncausando uma morte súbita.",
+          "LocalizedString": "A substância que flui do dorso de espécimes saudáveis mantém uma temperatura estável.\r\nQuando ficam nervosos, no entanto, nos piores casos\r\nela pode acabar se vaporizando ou solidificando,\r\ncausando uma morte súbita."
+        }
+      },
+      "PAL_LONG_DESC_WorldTreeDragon_2": {
+        "TextData": {
+          "Namespace": "DT_PalLongDescriptionText",
+          "Key": "PAL_LONG_DESC_WorldTreeDragon_2_TextData",
+          "SourceString": "Nunca pensou em ferir ninguém.\r\nSeu desejo era apenas estar ao lado de uma certa pessoa.\r\nComo isso não lhe foi permitido,\r\npensou em criar um mundo onde apenas elas duas existissem.",
+          "LocalizedString": "Nunca pensou em ferir ninguém.\r\nSeu desejo era apenas estar ao lado de uma certa pessoa.\r\nComo isso não lhe foi permitido,\r\npensou em criar um mundo onde apenas elas duas existissem."
         }
       }
     }

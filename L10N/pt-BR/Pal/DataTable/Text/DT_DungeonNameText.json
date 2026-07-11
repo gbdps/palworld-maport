@@ -96,64 +96,64 @@
         "TextData": {
           "Namespace": "DT_DungeonNameText",
           "Key": "NAME_FixedDungeon_grass_2_TextData",
-          "SourceString": "Domínios do Exímio Espadachim",
-          "LocalizedString": "Domínios do Exímio Espadachim"
+          "SourceString": "Domínios Escaldantes",
+          "LocalizedString": "Domínios Escaldantes"
         }
       },
       "NAME_FixedDungeon_grass_3": {
         "TextData": {
           "Namespace": "DT_DungeonNameText",
           "Key": "NAME_FixedDungeon_grass_3_TextData",
-          "SourceString": "Domínios do Dragão Alado",
-          "LocalizedString": "Domínios do Dragão Alado"
+          "SourceString": "Domínios das Cem Labaredas",
+          "LocalizedString": "Domínios das Cem Labaredas"
         }
       },
       "NAME_FixedDungeon_grass_4": {
         "TextData": {
           "Namespace": "DT_DungeonNameText",
           "Key": "NAME_FixedDungeon_grass_4_TextData",
-          "SourceString": "Domínios do Dragão Trovejante",
-          "LocalizedString": "Domínios do Dragão Trovejante"
+          "SourceString": "Domínios do Mestre Espadachim",
+          "LocalizedString": "Domínios do Mestre Espadachim"
         }
       },
       "NAME_FixedDungeon_grass_5": {
         "TextData": {
           "Namespace": "DT_DungeonNameText",
           "Key": "NAME_FixedDungeon_grass_5_TextData",
-          "SourceString": "Domínios da Noite Negra",
-          "LocalizedString": "Domínios da Noite Negra"
+          "SourceString": "Domínios da Flor de Gelo",
+          "LocalizedString": "Domínios da Flor de Gelo"
         }
       },
       "NAME_FixedDungeon_grass_6": {
         "TextData": {
           "Namespace": "DT_DungeonNameText",
           "Key": "NAME_FixedDungeon_grass_6_TextData",
-          "SourceString": "Domínios do Destemor",
-          "LocalizedString": "Domínios do Destemor"
+          "SourceString": "Domínios da Raposa de Gelo",
+          "LocalizedString": "Domínios da Raposa de Gelo"
         }
       },
       "NAME_FixedDungeon_grass_7": {
         "TextData": {
           "Namespace": "DT_DungeonNameText",
           "Key": "NAME_FixedDungeon_grass_7_TextData",
-          "SourceString": "Domínios do Milagre",
-          "LocalizedString": "Domínios do Milagre"
+          "SourceString": "Domínios do Grande Viço",
+          "LocalizedString": "Domínios do Grande Viço"
         }
       },
       "NAME_FixedDungeon_forest_1": {
         "TextData": {
           "Namespace": "DT_DungeonNameText",
           "Key": "NAME_FixedDungeon_forest_1_TextData",
-          "SourceString": "Domínios da Austeridade",
-          "LocalizedString": "Domínios da Austeridade"
+          "SourceString": "Domínios do Mago",
+          "LocalizedString": "Domínios do Mago"
         }
       },
       "NAME_FixedDungeon_forest_2": {
         "TextData": {
           "Namespace": "DT_DungeonNameText",
           "Key": "NAME_FixedDungeon_forest_2_TextData",
-          "SourceString": "Domínios dos Espíritos",
-          "LocalizedString": "Domínios dos Espíritos"
+          "SourceString": "Domínios do Guardião",
+          "LocalizedString": "Domínios do Guardião"
         }
       },
       "NAME_FixedDungeon_forest_3": {
@@ -168,8 +168,8 @@
         "TextData": {
           "Namespace": "DT_DungeonNameText",
           "Key": "NAME_FixedDungeon_forest_4_TextData",
-          "SourceString": "Domínios da Proteção",
-          "LocalizedString": "Domínios da Proteção"
+          "SourceString": "Domínios do Enigma",
+          "LocalizedString": "Domínios do Enigma"
         }
       },
       "NAME_FixedDungeon_forest_5": {
@@ -256,8 +256,8 @@
         "TextData": {
           "Namespace": "DT_DungeonNameText",
           "Key": "NAME_FixedDungeon_DarkIsland_1_TextData",
-          "SourceString": "Domínios do Cavalo do Céu Negro",
-          "LocalizedString": "Domínios do Cavalo do Céu Negro"
+          "SourceString": "Domínios do Monumento de Giz",
+          "LocalizedString": "Domínios do Monumento de Giz"
         }
       },
       "NAME_FixedDungeon_DarkIsland_2": {
@@ -298,6 +298,54 @@
           "Key": "NAME_RandomDungeon_Yakushima01_TextData",
           "SourceString": "???",
           "LocalizedString": "???"
+        }
+      },
+      "NAME_FixedDungeon_WorldTree_01": {
+        "TextData": {
+          "Namespace": "DT_DungeonNameText",
+          "Key": "NAME_FixedDungeon_WorldTree_01_TextData",
+          "SourceString": "pt-BR_Text",
+          "LocalizedString": "pt-BR_Text"
+        }
+      },
+      "NAME_FixedDungeon_WorldTree_02": {
+        "TextData": {
+          "Namespace": "DT_DungeonNameText",
+          "Key": "NAME_FixedDungeon_WorldTree_02_TextData",
+          "SourceString": "pt-BR_Text",
+          "LocalizedString": "pt-BR_Text"
+        }
+      },
+      "NAME_FixedDungeon_WorldTree_03": {
+        "TextData": {
+          "Namespace": "DT_DungeonNameText",
+          "Key": "NAME_FixedDungeon_WorldTree_03_TextData",
+          "SourceString": "pt-BR_Text",
+          "LocalizedString": "pt-BR_Text"
+        }
+      },
+      "NAME_FixedDungeon_WorldTree_04": {
+        "TextData": {
+          "Namespace": "DT_DungeonNameText",
+          "Key": "NAME_FixedDungeon_WorldTree_04_TextData",
+          "SourceString": "pt-BR_Text",
+          "LocalizedString": "pt-BR_Text"
+        }
+      },
+      "NAME_FixedDungeon_SkyIsland_01": {
+        "TextData": {
+          "Namespace": "DT_DungeonNameText",
+          "Key": "NAME_FixedDungeon_SkyIsland_01_TextData",
+          "SourceString": "Domínios do Desejo Estelar",
+          "LocalizedString": "Domínios do Desejo Estelar"
+        }
+      },
+      "NAME_RandomDungeon_Skyland01": {
+        "TextData": {
+          "Namespace": "DT_DungeonNameText",
+          "Key": "NAME_RandomDungeon_Skyland01_TextData",
+          "SourceString": "Espaço Aéreo do Esplendor Celeste",
+          "LocalizedString": "Espaço Aéreo do Esplendor Celeste"
         }
       }
     }

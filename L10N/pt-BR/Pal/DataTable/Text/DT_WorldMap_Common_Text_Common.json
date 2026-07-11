@@ -16,8 +16,8 @@
         "TextData": {
           "Namespace": "DT_WorldMap_Common_Text_Common",
           "Key": "REGION_Grass_1_TextData",
-          "SourceString": "Colina do Vento Alçante",
-          "LocalizedString": "Colina do Vento Alçante"
+          "SourceString": "Ilha do Vento Alçante",
+          "LocalizedString": "Ilha do Vento Alçante"
         }
       },
       "REGION_Grass_2": {
@@ -232,64 +232,64 @@
         "TextData": {
           "Namespace": "DT_WorldMap_Common_Text_Common",
           "Key": "REGION_FixedDungeon_grass_2_TextData",
-          "SourceString": "Domínios do Exímio Espadachim",
-          "LocalizedString": "Domínios do Exímio Espadachim"
+          "SourceString": "Domínios Escaldantes",
+          "LocalizedString": "Domínios Escaldantes"
         }
       },
       "REGION_FixedDungeon_grass_3": {
         "TextData": {
           "Namespace": "DT_WorldMap_Common_Text_Common",
           "Key": "REGION_FixedDungeon_grass_3_TextData",
-          "SourceString": "Domínios do Dragão Alado",
-          "LocalizedString": "Domínios do Dragão Alado"
+          "SourceString": "Domínios das Cem Labaredas",
+          "LocalizedString": "Domínios das Cem Labaredas"
         }
       },
       "REGION_FixedDungeon_grass_4": {
         "TextData": {
           "Namespace": "DT_WorldMap_Common_Text_Common",
           "Key": "REGION_FixedDungeon_grass_4_TextData",
-          "SourceString": "Domínios do Dragão Trovejante",
-          "LocalizedString": "Domínios do Dragão Trovejante"
+          "SourceString": "Domínios do Mestre Espadachim",
+          "LocalizedString": "Domínios do Mestre Espadachim"
         }
       },
       "REGION_FixedDungeon_grass_5": {
         "TextData": {
           "Namespace": "DT_WorldMap_Common_Text_Common",
           "Key": "REGION_FixedDungeon_grass_5_TextData",
-          "SourceString": "Domínios da Noite Negra",
-          "LocalizedString": "Domínios da Noite Negra"
+          "SourceString": "Domínios da Flor de Gelo",
+          "LocalizedString": "Domínios da Flor de Gelo"
         }
       },
       "REGION_FixedDungeon_grass_6": {
         "TextData": {
           "Namespace": "DT_WorldMap_Common_Text_Common",
           "Key": "REGION_FixedDungeon_grass_6_TextData",
-          "SourceString": "Domínios do Destemor",
-          "LocalizedString": "Domínios do Destemor"
+          "SourceString": "Domínios da Raposa de Gelo",
+          "LocalizedString": "Domínios da Raposa de Gelo"
         }
       },
       "REGION_FixedDungeon_grass_7": {
         "TextData": {
           "Namespace": "DT_WorldMap_Common_Text_Common",
           "Key": "REGION_FixedDungeon_grass_7_TextData",
-          "SourceString": "Domínios do Milagre",
-          "LocalizedString": "Domínios do Milagre"
+          "SourceString": "Domínios do Grande Viço",
+          "LocalizedString": "Domínios do Grande Viço"
         }
       },
       "REGION_FixedDungeon_forest_1": {
         "TextData": {
           "Namespace": "DT_WorldMap_Common_Text_Common",
           "Key": "REGION_FixedDungeon_forest_1_TextData",
-          "SourceString": "Domínios da Austeridade",
-          "LocalizedString": "Domínios da Austeridade"
+          "SourceString": "Domínios do Mago",
+          "LocalizedString": "Domínios do Mago"
         }
       },
       "REGION_FixedDungeon_forest_2": {
         "TextData": {
           "Namespace": "DT_WorldMap_Common_Text_Common",
           "Key": "REGION_FixedDungeon_forest_2_TextData",
-          "SourceString": "Domínios dos Espíritos",
-          "LocalizedString": "Domínios dos Espíritos"
+          "SourceString": "Domínios do Protetor",
+          "LocalizedString": "Domínios do Protetor"
         }
       },
       "REGION_FixedDungeon_forest_3": {
@@ -304,8 +304,8 @@
         "TextData": {
           "Namespace": "DT_WorldMap_Common_Text_Common",
           "Key": "REGION_FixedDungeon_forest_4_TextData",
-          "SourceString": "Domínios da Proteção",
-          "LocalizedString": "Domínios da Proteção"
+          "SourceString": "Domínios do Milagre",
+          "LocalizedString": "Domínios do Milagre"
         }
       },
       "REGION_FixedDungeon_forest_5": {
@@ -424,16 +424,16 @@
         "TextData": {
           "Namespace": "DT_WorldMap_Common_Text_Common",
           "Key": "REGION_PvP_2_TextData",
-          "SourceString": "Ilha Esquecida",
-          "LocalizedString": "Ilha Esquecida"
+          "SourceString": "Ilha da Quietude",
+          "LocalizedString": "Ilha da Quietude"
         }
       },
       "REGION_PvP_3": {
         "TextData": {
           "Namespace": "DT_WorldMap_Common_Text_Common",
           "Key": "REGION_PvP_3_TextData",
-          "SourceString": "Ilha dos Ventos Gélidos",
-          "LocalizedString": "Ilha dos Ventos Gélidos"
+          "SourceString": "Ilha Murmurante",
+          "LocalizedString": "Ilha Murmurante"
         }
       },
       "REGION_PvP_4": {
@@ -464,8 +464,8 @@
         "TextData": {
           "Namespace": "DT_WorldMap_Common_Text_Common",
           "Key": "REGION_PvP_2_Church_TextData",
-          "SourceString": "Ilha Esquecida: Ruínas da Igreja",
-          "LocalizedString": "Ilha Esquecida: Ruínas da Igreja"
+          "SourceString": "Ilha da Quietude: Ruínas da Igreja",
+          "LocalizedString": "Ilha da Quietude: Ruínas da Igreja"
         }
       },
       "REGION_PvP_3_Church": {
@@ -568,8 +568,8 @@
         "TextData": {
           "Namespace": "DT_WorldMap_Common_Text_Common",
           "Key": "REGION_Darkisland03_TextData",
-          "SourceString": "Naufrágio do Povo Decaído",
-          "LocalizedString": "Naufrágio do Povo Decaído"
+          "SourceString": "Naufrágio da Terra Decaída",
+          "LocalizedString": "Naufrágio da Terra Decaída"
         }
       },
       "REGION_Darkisland04": {
@@ -880,8 +880,8 @@
         "TextData": {
           "Namespace": "DT_WorldMap_Common_Text_Common",
           "Key": "REGION_FixedDungeon_DarkIsland_1_TextData",
-          "SourceString": "Domínios do Cavalo do Céu Negro",
-          "LocalizedString": "Domínios do Cavalo do Céu Negro"
+          "SourceString": "Domínios da Rocha Guardiã",
+          "LocalizedString": "Domínios da Rocha Guardiã"
         }
       },
       "REGION_FixedDungeon_DarkIsland_2": {
@@ -978,6 +978,286 @@
           "Key": "REGION_FixedDungeon_SmallIsland03_TextData",
           "SourceString": "Domínios do Gelo Maciço",
           "LocalizedString": "Domínios do Gelo Maciço"
+        }
+      },
+      "WORLDMAP_NAME_MainMap": {
+        "TextData": {
+          "Namespace": "DT_WorldMap_Common_Text_Common",
+          "Key": "WORLDMAP_NAME_MainMap_TextData",
+          "SourceString": "Palpagos",
+          "LocalizedString": "Palpagos"
+        }
+      },
+      "WORLDMAP_NAME_Tree": {
+        "TextData": {
+          "Namespace": "DT_WorldMap_Common_Text_Common",
+          "Key": "WORLDMAP_NAME_Tree_TextData",
+          "SourceString": "Árvore Mundial",
+          "LocalizedString": "Árvore Mundial"
+        }
+      },
+      "REGION_Boss_KingWhale": {
+        "TextData": {
+          "Namespace": "DT_WorldMap_Common_Text_Common",
+          "Key": "REGION_Boss_KingWhale_TextData",
+          "SourceString": "Ilha Solitária Esquecida",
+          "LocalizedString": "Ilha Solitária Esquecida"
+        }
+      },
+      "REGION_New_SmallIsland01": {
+        "TextData": {
+          "Namespace": "DT_WorldMap_Common_Text_Common",
+          "Key": "REGION_New_SmallIsland01_TextData",
+          "SourceString": "Ilha Solitária da Ruína Circular",
+          "LocalizedString": "Ilha Solitária da Ruína Circular"
+        }
+      },
+      "REGION_New_SmallIsland02": {
+        "TextData": {
+          "Namespace": "DT_WorldMap_Common_Text_Common",
+          "Key": "REGION_New_SmallIsland02_TextData",
+          "SourceString": "Ilha Solitária do Veio de Fogo",
+          "LocalizedString": "Ilha Solitária do Veio de Fogo"
+        }
+      },
+      "REGION_New_SmallIsland03": {
+        "TextData": {
+          "Namespace": "DT_WorldMap_Common_Text_Common",
+          "Key": "REGION_New_SmallIsland03_TextData",
+          "SourceString": "Ilha Solitária da Erosão Eólica",
+          "LocalizedString": "Ilha Solitária da Erosão Eólica"
+        }
+      },
+      "REGION_New_SmallIsland04": {
+        "TextData": {
+          "Namespace": "DT_WorldMap_Common_Text_Common",
+          "Key": "REGION_New_SmallIsland04_TextData",
+          "SourceString": "Ilha Solitária dos Chifres Duplos",
+          "LocalizedString": "Ilha Solitária dos Chifres Duplos"
+        }
+      },
+      "REGION_New_SmallIsland05": {
+        "TextData": {
+          "Namespace": "DT_WorldMap_Common_Text_Common",
+          "Key": "REGION_New_SmallIsland05_TextData",
+          "SourceString": "Ilha Solitária da Ruína Gelada",
+          "LocalizedString": "Ilha Solitária da Ruína Gelada"
+        }
+      },
+      "REGION_New_SmallIsland06": {
+        "TextData": {
+          "Namespace": "DT_WorldMap_Common_Text_Common",
+          "Key": "REGION_New_SmallIsland06_TextData",
+          "SourceString": "Ilha Solitária do Portão de Arenito",
+          "LocalizedString": "Ilha Solitária do Portão de Arenito"
+        }
+      },
+      "REGION_New_SmallIsland07": {
+        "TextData": {
+          "Namespace": "DT_WorldMap_Common_Text_Common",
+          "Key": "REGION_New_SmallIsland07_TextData",
+          "SourceString": "Ilha Solitária do Brasão Solar",
+          "LocalizedString": "Ilha Solitária do Brasão Solar"
+        }
+      },
+      "REGION_WorldTree01": {
+        "TextData": {
+          "Namespace": "DT_WorldMap_Common_Text_Common",
+          "Key": "REGION_WorldTree01_TextData",
+          "SourceString": "Campos do Verde Sagrado",
+          "LocalizedString": "Campos do Verde Sagrado"
+        }
+      },
+      "REGION_WorldTree02": {
+        "TextData": {
+          "Namespace": "DT_WorldMap_Common_Text_Common",
+          "Key": "REGION_WorldTree02_TextData",
+          "SourceString": "Bosque do Lilás Cativante",
+          "LocalizedString": "Bosque do Lilás Cativante"
+        }
+      },
+      "REGION_WorldTree03": {
+        "TextData": {
+          "Namespace": "DT_WorldMap_Common_Text_Common",
+          "Key": "REGION_WorldTree03_TextData",
+          "SourceString": "Vale da Nuvem de Poeira",
+          "LocalizedString": "Vale da Nuvem de Poeira"
+        }
+      },
+      "REGION_WorldTree04": {
+        "TextData": {
+          "Namespace": "DT_WorldMap_Common_Text_Common",
+          "Key": "REGION_WorldTree04_TextData",
+          "SourceString": "Margens do Rio Cadavérico",
+          "LocalizedString": "Margens do Rio Cadavérico"
+        }
+      },
+      "REGION_WorldTree05": {
+        "TextData": {
+          "Namespace": "DT_WorldMap_Common_Text_Common",
+          "Key": "REGION_WorldTree05_TextData",
+          "SourceString": "Oco Corroído da Árvore",
+          "LocalizedString": "Oco Corroído da Árvore"
+        }
+      },
+      "REGION_WorldTree06": {
+        "TextData": {
+          "Namespace": "DT_WorldMap_Common_Text_Common",
+          "Key": "REGION_WorldTree06_TextData",
+          "SourceString": "Beira-Lago da Cascata Sagrada",
+          "LocalizedString": "Beira-Lago da Cascata Sagrada"
+        }
+      },
+      "REGION_WorldTree07": {
+        "TextData": {
+          "Namespace": "DT_WorldMap_Common_Text_Common",
+          "Key": "REGION_WorldTree07_TextData",
+          "SourceString": "Cume do Gelo Sagrado",
+          "LocalizedString": "Cume do Gelo Sagrado"
+        }
+      },
+      "REGION_WorldTree08": {
+        "TextData": {
+          "Namespace": "DT_WorldMap_Common_Text_Common",
+          "Key": "REGION_WorldTree08_TextData",
+          "SourceString": "Sala do Selo",
+          "LocalizedString": "Sala do Selo"
+        }
+      },
+      "REGION_WorldTree09": {
+        "TextData": {
+          "Namespace": "DT_WorldMap_Common_Text_Common",
+          "Key": "REGION_WorldTree09_TextData",
+          "SourceString": "Laboratório Abandonado",
+          "LocalizedString": "Laboratório Abandonado"
+        }
+      },
+      "REGION_WorldTree10": {
+        "TextData": {
+          "Namespace": "DT_WorldMap_Common_Text_Common",
+          "Key": "REGION_WorldTree10_TextData",
+          "SourceString": "Corredor dos Esporos",
+          "LocalizedString": "Corredor dos Esporos"
+        }
+      },
+      "REGION_WorldTree11": {
+        "TextData": {
+          "Namespace": "DT_WorldMap_Common_Text_Common",
+          "Key": "REGION_WorldTree11_TextData",
+          "SourceString": "Baixio da Lágrima Sagrada",
+          "LocalizedString": "Baixio da Lágrima Sagrada"
+        }
+      },
+      "REGION_WorldTree12": {
+        "TextData": {
+          "Namespace": "DT_WorldMap_Common_Text_Common",
+          "Key": "REGION_WorldTree12_TextData",
+          "SourceString": "Cidade Abandonada Dourada",
+          "LocalizedString": "Cidade Abandonada Dourada"
+        }
+      },
+      "REGION_Wide_Sakurajima01": {
+        "TextData": {
+          "Namespace": "DT_WorldMap_Common_Text_Common",
+          "Key": "REGION_Wide_Sakurajima01_TextData",
+          "SourceString": "Ilha das Cerejeiras",
+          "LocalizedString": "Ilha das Cerejeiras"
+        }
+      },
+      "REGION_Wide_Darkisland01": {
+        "TextData": {
+          "Namespace": "DT_WorldMap_Common_Text_Common",
+          "Key": "REGION_Wide_Darkisland01_TextData",
+          "SourceString": "Terra Decaída",
+          "LocalizedString": "Terra Decaída"
+        }
+      },
+      "REGION_Wide_Skyisland01": {
+        "TextData": {
+          "Namespace": "DT_WorldMap_Common_Text_Common",
+          "Key": "REGION_Wide_Skyisland01_TextData",
+          "SourceString": "Terra do Esplendor Celeste",
+          "LocalizedString": "Terra do Esplendor Celeste"
+        }
+      },
+      "REGION_Skyisland_Boss": {
+        "TextData": {
+          "Namespace": "DT_WorldMap_Common_Text_Common",
+          "Key": "REGION_Skyisland_Boss_TextData",
+          "SourceString": "Torre da Aliança",
+          "LocalizedString": "Torre da Aliança"
+        }
+      },
+      "REGION_Skyisland01": {
+        "TextData": {
+          "Namespace": "DT_WorldMap_Common_Text_Common",
+          "Key": "REGION_Skyisland01_TextData",
+          "SourceString": "Fissura do Cerúleo Remoto",
+          "LocalizedString": "Fissura do Cerúleo Remoto"
+        }
+      },
+      "REGION_Skyisland02": {
+        "TextData": {
+          "Namespace": "DT_WorldMap_Common_Text_Common",
+          "Key": "REGION_Skyisland02_TextData",
+          "SourceString": "Ravina dos Nenúfares",
+          "LocalizedString": "Ravina dos Nenúfares"
+        }
+      },
+      "REGION_Skyisland03": {
+        "TextData": {
+          "Namespace": "DT_WorldMap_Common_Text_Common",
+          "Key": "REGION_Skyisland03_TextData",
+          "SourceString": "Cimo da Cicatriz Dracônica",
+          "LocalizedString": "Cimo da Cicatriz Dracônica"
+        }
+      },
+      "REGION_Skyisland04": {
+        "TextData": {
+          "Namespace": "DT_WorldMap_Common_Text_Common",
+          "Key": "REGION_Skyisland04_TextData",
+          "SourceString": "Pântano da Lama e das Nuvens",
+          "LocalizedString": "Pântano da Lama e das Nuvens"
+        }
+      },
+      "REGION_Skyisland05": {
+        "TextData": {
+          "Namespace": "DT_WorldMap_Common_Text_Common",
+          "Key": "REGION_Skyisland05_TextData",
+          "SourceString": "Sarça do Azul Profundo",
+          "LocalizedString": "Sarça do Azul Profundo"
+        }
+      },
+      "REGION_Skyisland06": {
+        "TextData": {
+          "Namespace": "DT_WorldMap_Common_Text_Common",
+          "Key": "REGION_Skyisland06_TextData",
+          "SourceString": "Arquipélago de Cristal",
+          "LocalizedString": "Arquipélago de Cristal"
+        }
+      },
+      "REGION_Skyisland07": {
+        "TextData": {
+          "Namespace": "DT_WorldMap_Common_Text_Common",
+          "Key": "REGION_Skyisland07_TextData",
+          "SourceString": "Terra Encantada Celeste",
+          "LocalizedString": "Terra Encantada Celeste"
+        }
+      },
+      "REGION_FixedDungeon_SkyIsland_01": {
+        "TextData": {
+          "Namespace": "DT_WorldMap_Common_Text_Common",
+          "Key": "REGION_FixedDungeon_SkyIsland_01_TextData",
+          "SourceString": "Domínios do Desejo Estelar",
+          "LocalizedString": "Domínios do Desejo Estelar"
+        }
+      },
+      "REGION_FootOfWorldTree": {
+        "TextData": {
+          "Namespace": "DT_WorldMap_Common_Text_Common",
+          "Key": "REGION_FootOfWorldTree_TextData",
+          "SourceString": "Base da Árvore Mundial",
+          "LocalizedString": "Base da Árvore Mundial"
         }
       }
     }

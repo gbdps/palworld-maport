@@ -248,8 +248,8 @@
         "TextData": {
           "Namespace": "DT_NamePrefixText_Common",
           "Key": "BOSS_NAME_BrownRabbit_TextData",
-          "SourceString": "pt-BR_Text",
-          "LocalizedString": "pt-BR_Text"
+          "SourceString": "Disparada Imbatível",
+          "LocalizedString": "Disparada Imbatível"
         }
       },
       "BOSS_NAME_CaptainPenguin": {
@@ -1828,6 +1828,14 @@
           "LocalizedString": "Ladrão de Cavalos"
         }
       },
+      "BOSS_NAME_Hunter_Fat_GatlingGun_Quest_StrongOldMan": {
+        "TextData": {
+          "Namespace": "DT_NamePrefixText_Common",
+          "Key": "BOSS_NAME_Hunter_Fat_GatlingGun_Quest_StrongOldMan_TextData",
+          "SourceString": "Batedor de Carteiras",
+          "LocalizedString": "Batedor de Carteiras"
+        }
+      },
       "PREDATOR_NAME": {
         "TextData": {
           "Namespace": "DT_NamePrefixText_Common",
@@ -2290,6 +2298,670 @@
           "Key": "RAID_NAME_LegendDeer_2_TextData",
           "SourceString": "Rei da Salvação [Supremo]",
           "LocalizedString": "Rei da Salvação [Supremo]"
+        }
+      },
+      "BOSS_NAME_ElecPandaBossRush": {
+        "TextData": {
+          "Namespace": "DT_NamePrefixText_Common",
+          "Key": "BOSS_NAME_ElecPandaBossRush_TextData",
+          "SourceString": "Modificação Mágica",
+          "LocalizedString": "Modificação Mágica"
+        }
+      },
+      "BOSS_NAME_LilyQueenBossRush": {
+        "TextData": {
+          "Namespace": "DT_NamePrefixText_Common",
+          "Key": "BOSS_NAME_LilyQueenBossRush_TextData",
+          "SourceString": "Modificação Mágica",
+          "LocalizedString": "Modificação Mágica"
+        }
+      },
+      "BOSS_NAME_ThunderDragonManBossRush": {
+        "TextData": {
+          "Namespace": "DT_NamePrefixText_Common",
+          "Key": "BOSS_NAME_ThunderDragonManBossRush_TextData",
+          "SourceString": "Modificação Mágica",
+          "LocalizedString": "Modificação Mágica"
+        }
+      },
+      "BOSS_NAME_HorusBossRush": {
+        "TextData": {
+          "Namespace": "DT_NamePrefixText_Common",
+          "Key": "BOSS_NAME_HorusBossRush_TextData",
+          "SourceString": "Modificação Mágica",
+          "LocalizedString": "Modificação Mágica"
+        }
+      },
+      "BOSS_NAME_BlackGriffonBossRush": {
+        "TextData": {
+          "Namespace": "DT_NamePrefixText_Common",
+          "Key": "BOSS_NAME_BlackGriffonBossRush_TextData",
+          "SourceString": "Modificação Mágica",
+          "LocalizedString": "Modificação Mágica"
+        }
+      },
+      "BOSS_NAME_MoonQueenBossRush": {
+        "TextData": {
+          "Namespace": "DT_NamePrefixText_Common",
+          "Key": "BOSS_NAME_MoonQueenBossRush_TextData",
+          "SourceString": "Modificação Mágica",
+          "LocalizedString": "Modificação Mágica"
+        }
+      },
+      "BOSS_NAME_SnowTigerBeastmanBossRush": {
+        "TextData": {
+          "Namespace": "DT_NamePrefixText_Common",
+          "Key": "BOSS_NAME_SnowTigerBeastmanBossRush_TextData",
+          "SourceString": "Modificação Mágica",
+          "LocalizedString": "Modificação Mágica"
+        }
+      },
+      "BOSS_NAME_BlueSkyDragonBossRush": {
+        "TextData": {
+          "Namespace": "DT_NamePrefixText_Common",
+          "Key": "BOSS_NAME_BlueSkyDragonBossRush_TextData",
+          "SourceString": "Modificação Mágica",
+          "LocalizedString": "Modificação Mágica"
+        }
+      },
+      "GYM_NAME_Sorajima": {
+        "TextData": {
+          "Namespace": "DT_NamePrefixText_Common",
+          "Key": "GYM_NAME_Sorajima_TextData",
+          "SourceString": "Líder da Aliança Celeste",
+          "LocalizedString": "Líder da Aliança Celeste"
+        }
+      },
+      "BOSS_NAME_KingWhale": {
+        "TextData": {
+          "Namespace": "DT_NamePrefixText_Common",
+          "Key": "BOSS_NAME_KingWhale_TextData",
+          "SourceString": "Lendária Realeza Marinha",
+          "LocalizedString": "Lendária Realeza Marinha"
+        }
+      },
+      "GYM_NAME_LastBoss": {
+        "TextData": {
+          "Namespace": "DT_NamePrefixText_Common",
+          "Key": "GYM_NAME_LastBoss_TextData",
+          "SourceString": "Calamidade Terminadora de Planetas",
+          "LocalizedString": "Calamidade Terminadora de Planetas"
+        }
+      },
+      "GYM_NAME_LastBoss_Hard": {
+        "TextData": {
+          "Namespace": "DT_NamePrefixText_Common",
+          "Key": "GYM_NAME_LastBoss_Hard_TextData",
+          "SourceString": "Calamidade Aniquiladora de Planetas",
+          "LocalizedString": "Calamidade Aniquiladora de Planetas"
+        }
+      },
+      "BOSS_NAME_WildlifeSanctuaryDrone": {
+        "TextData": {
+          "Namespace": "DT_NamePrefixText_Common",
+          "Key": "BOSS_NAME_WildlifeSanctuaryDrone_TextData",
+          "SourceString": "Relíquia da Civilização Antiga",
+          "LocalizedString": "Relíquia da Civilização Antiga"
+        }
+      },
+      "BOSS_NAME_VolcanoDragon": {
+        "TextData": {
+          "Namespace": "DT_NamePrefixText_Common",
+          "Key": "BOSS_NAME_VolcanoDragon_TextData",
+          "SourceString": "Trilhador da Terra Ardente",
+          "LocalizedString": "Trilhador da Terra Ardente"
+        }
+      },
+      "BOSS_NAME_VolcanoDragon_Ice": {
+        "TextData": {
+          "Namespace": "DT_NamePrefixText_Common",
+          "Key": "BOSS_NAME_VolcanoDragon_Ice_TextData",
+          "SourceString": "Trilhador da Terra Regelante",
+          "LocalizedString": "Trilhador da Terra Regelante"
+        }
+      },
+      "BOSS_NAME_HoodGhost": {
+        "TextData": {
+          "Namespace": "DT_NamePrefixText_Common",
+          "Key": "BOSS_NAME_HoodGhost_TextData",
+          "SourceString": "Mestre da Mágica de Desaparecimento",
+          "LocalizedString": "Mestre da Mágica de Desaparecimento"
+        }
+      },
+      "BOSS_NAME_Sekhmet": {
+        "TextData": {
+          "Namespace": "DT_NamePrefixText_Common",
+          "Key": "BOSS_NAME_Sekhmet_TextData",
+          "SourceString": "Transgressor do Sol Impiedoso",
+          "LocalizedString": "Transgressor do Sol Impiedoso"
+        }
+      },
+      "BOSS_NAME_RockBeast": {
+        "TextData": {
+          "Namespace": "DT_NamePrefixText_Common",
+          "Key": "BOSS_NAME_RockBeast_TextData",
+          "SourceString": "Grande Veio Ambulante",
+          "LocalizedString": "Grande Veio Ambulante"
+        }
+      },
+      "BOSS_NAME_RockBeast_Ice": {
+        "TextData": {
+          "Namespace": "DT_NamePrefixText_Common",
+          "Key": "BOSS_NAME_RockBeast_Ice_TextData",
+          "SourceString": "Grande Geleira Ambulante",
+          "LocalizedString": "Grande Geleira Ambulante"
+        }
+      },
+      "BOSS_NAME_MoonChild": {
+        "TextData": {
+          "Namespace": "DT_NamePrefixText_Common",
+          "Key": "BOSS_NAME_MoonChild_TextData",
+          "SourceString": "Aquela que Traja o Céu Noturno",
+          "LocalizedString": "Aquela que Traja o Céu Noturno"
+        }
+      },
+      "BOSS_NAME_ClownRabbit": {
+        "TextData": {
+          "Namespace": "DT_NamePrefixText_Common",
+          "Key": "BOSS_NAME_ClownRabbit_TextData",
+          "SourceString": "Coelho Cômico da Ilusão",
+          "LocalizedString": "Coelho Cômico da Ilusão"
+        }
+      },
+      "BOSS_NAME_CactusDoll": {
+        "TextData": {
+          "Namespace": "DT_NamePrefixText_Common",
+          "Key": "BOSS_NAME_CactusDoll_TextData",
+          "SourceString": "Acolhida dos Mil Espinhos",
+          "LocalizedString": "Acolhida dos Mil Espinhos"
+        }
+      },
+      "BOSS_NAME_CactusDoll_Dark": {
+        "TextData": {
+          "Namespace": "DT_NamePrefixText_Common",
+          "Key": "BOSS_NAME_CactusDoll_Dark_TextData",
+          "SourceString": "Prisão dos Mil Espinhos",
+          "LocalizedString": "Prisão dos Mil Espinhos"
+        }
+      },
+      "BOSS_NAME_GrassGolem": {
+        "TextData": {
+          "Namespace": "DT_NamePrefixText_Common",
+          "Key": "BOSS_NAME_GrassGolem_TextData",
+          "SourceString": "Dois Corações de Veios Azuis",
+          "LocalizedString": "Dois Corações de Veios Azuis"
+        }
+      },
+      "BOSS_NAME_GrassGolem_Dark": {
+        "TextData": {
+          "Namespace": "DT_NamePrefixText_Common",
+          "Key": "BOSS_NAME_GrassGolem_Dark_TextData",
+          "SourceString": "Dois Corações de Veios Violetas",
+          "LocalizedString": "Dois Corações de Veios Violetas"
+        }
+      },
+      "BOSS_NAME_CubeTurtle": {
+        "TextData": {
+          "Namespace": "DT_NamePrefixText_Common",
+          "Key": "BOSS_NAME_CubeTurtle_TextData",
+          "SourceString": "Grande Rocha do Deserto",
+          "LocalizedString": "Grande Rocha do Deserto"
+        }
+      },
+      "BOSS_NAME_CubeTurtle_Neutral": {
+        "TextData": {
+          "Namespace": "DT_NamePrefixText_Common",
+          "Key": "BOSS_NAME_CubeTurtle_Neutral_TextData",
+          "SourceString": "Rocha Guardiã do Deserto",
+          "LocalizedString": "Rocha Guardiã do Deserto"
+        }
+      },
+      "BOSS_NAME_SamuraiDog": {
+        "TextData": {
+          "Namespace": "DT_NamePrefixText_Common",
+          "Key": "BOSS_NAME_SamuraiDog_TextData",
+          "SourceString": "Líder Delinquente da Floresta",
+          "LocalizedString": "Líder Delinquente da Floresta"
+        }
+      },
+      "BOSS_NAME_MummyPal": {
+        "TextData": {
+          "Namespace": "DT_NamePrefixText_Common",
+          "Key": "BOSS_NAME_MummyPal_TextData",
+          "SourceString": "Lâmina Dourada do Além",
+          "LocalizedString": "Lâmina Dourada do Além"
+        }
+      },
+      "BOSS_NAME_KingSunfish": {
+        "TextData": {
+          "Namespace": "DT_NamePrefixText_Common",
+          "Key": "BOSS_NAME_KingSunfish_TextData",
+          "SourceString": "Imperador Flutuante",
+          "LocalizedString": "Imperador Flutuante"
+        }
+      },
+      "BOSS_NAME_KingSunfish_Thunder": {
+        "TextData": {
+          "Namespace": "DT_NamePrefixText_Common",
+          "Key": "BOSS_NAME_KingSunfish_Thunder_TextData",
+          "SourceString": "General Flutuante",
+          "LocalizedString": "General Flutuante"
+        }
+      },
+      "BOSS_NAME_MonochromeQueen": {
+        "TextData": {
+          "Namespace": "DT_NamePrefixText_Common",
+          "Key": "BOSS_NAME_MonochromeQueen_TextData",
+          "SourceString": "Dançarina Ilusória da Noite Eterna",
+          "LocalizedString": "Dançarina Ilusória da Noite Eterna"
+        }
+      },
+      "BOSS_NAME_ElecSnail": {
+        "TextData": {
+          "Namespace": "DT_NamePrefixText_Common",
+          "Key": "BOSS_NAME_ElecSnail_TextData",
+          "SourceString": "Lerdeza do Relâmpago Azul",
+          "LocalizedString": "Lerdeza do Relâmpago Azul"
+        }
+      },
+      "BOSS_NAME_ElecSnail_Ground": {
+        "TextData": {
+          "Namespace": "DT_NamePrefixText_Common",
+          "Key": "BOSS_NAME_ElecSnail_Ground_TextData",
+          "SourceString": "Lerdeza do Relâmpago Âmbar",
+          "LocalizedString": "Lerdeza do Relâmpago Âmbar"
+        }
+      },
+      "BOSS_NAME_SumoDog": {
+        "TextData": {
+          "Namespace": "DT_NamePrefixText_Common",
+          "Key": "BOSS_NAME_SumoDog_TextData",
+          "SourceString": "Campeão de Peso",
+          "LocalizedString": "Campeão de Peso"
+        }
+      },
+      "BOSS_NAME_ElecPomeranian": {
+        "TextData": {
+          "Namespace": "DT_NamePrefixText_Common",
+          "Key": "BOSS_NAME_ElecPomeranian_TextData",
+          "SourceString": "Eletricidade Estática Mal-Humorada",
+          "LocalizedString": "Eletricidade Estática Mal-Humorada"
+        }
+      },
+      "BOSS_NAME_ElecLizard": {
+        "TextData": {
+          "Namespace": "DT_NamePrefixText_Common",
+          "Key": "BOSS_NAME_ElecLizard_TextData",
+          "SourceString": "Sossego Eletrificado",
+          "LocalizedString": "Sossego Eletrificado"
+        }
+      },
+      "BOSS_NAME_RedFlowerBird": {
+        "TextData": {
+          "Namespace": "DT_NamePrefixText_Common",
+          "Key": "BOSS_NAME_RedFlowerBird_TextData",
+          "SourceString": "Embevecimento Florescente",
+          "LocalizedString": "Embevecimento Florescente"
+        }
+      },
+      "BOSS_NAME_ThiefBird": {
+        "TextData": {
+          "Namespace": "DT_NamePrefixText_Common",
+          "Key": "BOSS_NAME_ThiefBird_TextData",
+          "SourceString": "Escuridão Cleptomaníaca",
+          "LocalizedString": "Escuridão Cleptomaníaca"
+        }
+      },
+      "BOSS_NAME_ThunderFluffyBird": {
+        "TextData": {
+          "Namespace": "DT_NamePrefixText_Common",
+          "Key": "BOSS_NAME_ThunderFluffyBird_TextData",
+          "SourceString": "Fofura Eletrizante",
+          "LocalizedString": "Fofura Eletrizante"
+        }
+      },
+      "BOSS_NAME_FluffyBird": {
+        "TextData": {
+          "Namespace": "DT_NamePrefixText_Common",
+          "Key": "BOSS_NAME_FluffyBird_TextData",
+          "SourceString": "Frio Apenas Aparente",
+          "LocalizedString": "Frio Apenas Aparente"
+        }
+      },
+      "BOSS_NAME_FoxExorcist": {
+        "TextData": {
+          "Namespace": "DT_NamePrefixText_Common",
+          "Key": "BOSS_NAME_FoxExorcist_TextData",
+          "SourceString": "Vidência da Conveniência",
+          "LocalizedString": "Vidência da Conveniência"
+        }
+      },
+      "BOSS_NAME_ClioneTwins": {
+        "TextData": {
+          "Namespace": "DT_NamePrefixText_Common",
+          "Key": "BOSS_NAME_ClioneTwins_TextData",
+          "SourceString": "Elo Milagroso da Afeição",
+          "LocalizedString": "Elo Milagroso da Afeição"
+        }
+      },
+      "BOSS_NAME_DandelionGirl": {
+        "TextData": {
+          "Namespace": "DT_NamePrefixText_Common",
+          "Key": "BOSS_NAME_DandelionGirl_TextData",
+          "SourceString": "Sementes à Espera do Vento",
+          "LocalizedString": "Sementes à Espera do Vento"
+        }
+      },
+      "BOSS_NAME_SleeveRabbit": {
+        "TextData": {
+          "Namespace": "DT_NamePrefixText_Common",
+          "Key": "BOSS_NAME_SleeveRabbit_TextData",
+          "SourceString": "Mangas Longas Asseadas",
+          "LocalizedString": "Mangas Longas Asseadas"
+        }
+      },
+      "BOSS_NAME_SmallYeti": {
+        "TextData": {
+          "Namespace": "DT_NamePrefixText_Common",
+          "Key": "BOSS_NAME_SmallYeti_TextData",
+          "SourceString": "Pigmeu dos Campos Nevados",
+          "LocalizedString": "Pigmeu dos Campos Nevados"
+        }
+      },
+      "BOSS_NAME_CloverFairy": {
+        "TextData": {
+          "Namespace": "DT_NamePrefixText_Common",
+          "Key": "BOSS_NAME_CloverFairy_TextData",
+          "SourceString": "Algodão da Sorte Inexperiente",
+          "LocalizedString": "Algodão da Sorte Inexperiente"
+        }
+      },
+      "BOSS_NAME_GhostBlackCat": {
+        "TextData": {
+          "Namespace": "DT_NamePrefixText_Common",
+          "Key": "BOSS_NAME_GhostBlackCat_TextData",
+          "SourceString": "Mãos Fantasmas da Ternura",
+          "LocalizedString": "Mãos Fantasmas da Ternura"
+        }
+      },
+      "BOSS_NAME_OniGhostGirl": {
+        "TextData": {
+          "Namespace": "DT_NamePrefixText_Common",
+          "Key": "BOSS_NAME_OniGhostGirl_TextData",
+          "SourceString": "Meiguice Horripilante",
+          "LocalizedString": "Meiguice Horripilante"
+        }
+      },
+      "BOSS_NAME_LongCat": {
+        "TextData": {
+          "Namespace": "DT_NamePrefixText_Common",
+          "Key": "BOSS_NAME_LongCat_TextData",
+          "SourceString": "Esbanjador das Listras Alvirrubras",
+          "LocalizedString": "Esbanjador das Listras Alvirrubras"
+        }
+      },
+      "BOSS_NAME_DarkFlameFox": {
+        "TextData": {
+          "Namespace": "DT_NamePrefixText_Common",
+          "Key": "BOSS_NAME_DarkFlameFox_TextData",
+          "SourceString": "Chama que Incendeia as Sombras",
+          "LocalizedString": "Chama que Incendeia as Sombras"
+        }
+      },
+      "BOSS_NAME_LanternButler": {
+        "TextData": {
+          "Namespace": "DT_NamePrefixText_Common",
+          "Key": "BOSS_NAME_LanternButler_TextData",
+          "SourceString": "Iluminador da Verdade",
+          "LocalizedString": "Iluminador da Verdade"
+        }
+      },
+      "BOSS_NAME_VenusFlytrap": {
+        "TextData": {
+          "Namespace": "DT_NamePrefixText_Common",
+          "Key": "BOSS_NAME_VenusFlytrap_TextData",
+          "SourceString": "Nunca Desgosta sem Antes Experimentar",
+          "LocalizedString": "Nunca Desgosta sem Antes Experimentar"
+        }
+      },
+      "BOSS_NAME_SwordCutlassfish": {
+        "TextData": {
+          "Namespace": "DT_NamePrefixText_Common",
+          "Key": "BOSS_NAME_SwordCutlassfish_TextData",
+          "SourceString": "Saque Desesperado da Lâmina de Água",
+          "LocalizedString": "Saque Desesperado da Lâmina de Água"
+        }
+      },
+      "BOSS_NAME_SwordCutlassfish_Fire": {
+        "TextData": {
+          "Namespace": "DT_NamePrefixText_Common",
+          "Key": "BOSS_NAME_SwordCutlassfish_Fire_TextData",
+          "SourceString": "Saque Desesperado da Lâmina de Fogo",
+          "LocalizedString": "Saque Desesperado da Lâmina de Fogo"
+        }
+      },
+      "BOSS_NAME_SnakeGirl": {
+        "TextData": {
+          "Namespace": "DT_NamePrefixText_Common",
+          "Key": "BOSS_NAME_SnakeGirl_TextData",
+          "SourceString": "Odiadora de Salões de Beleza",
+          "LocalizedString": "Odiadora de Salões de Beleza"
+        }
+      },
+      "BOSS_NAME_MushroomLady": {
+        "TextData": {
+          "Namespace": "DT_NamePrefixText_Common",
+          "Key": "BOSS_NAME_MushroomLady_TextData",
+          "SourceString": "Cogumelo Meigo",
+          "LocalizedString": "Cogumelo Meigo"
+        }
+      },
+      "BOSS_NAME_Mothman": {
+        "TextData": {
+          "Namespace": "DT_NamePrefixText_Common",
+          "Key": "BOSS_NAME_Mothman_TextData",
+          "SourceString": "Perpétua Sombra Violeta",
+          "LocalizedString": "Perpétua Sombra Violeta"
+        }
+      },
+      "BOSS_NAME_GhostDragon": {
+        "TextData": {
+          "Namespace": "DT_NamePrefixText_Common",
+          "Key": "BOSS_NAME_GhostDragon_TextData",
+          "SourceString": "Asas da Liberdade",
+          "LocalizedString": "Asas da Liberdade"
+        }
+      },
+      "BOSS_NAME_GhostDragon_Fire": {
+        "TextData": {
+          "Namespace": "DT_NamePrefixText_Common",
+          "Key": "BOSS_NAME_GhostDragon_Fire_TextData",
+          "SourceString": "Asas da Descrença",
+          "LocalizedString": "Asas da Descrença"
+        }
+      },
+      "BOSS_NAME_FlowerPrince": {
+        "TextData": {
+          "Namespace": "DT_NamePrefixText_Common",
+          "Key": "BOSS_NAME_FlowerPrince_TextData",
+          "SourceString": "Bruma Oculta à Sombra das Árvores",
+          "LocalizedString": "Bruma Oculta à Sombra das Árvores"
+        }
+      },
+      "BOSS_NAME_GrassMinotaur": {
+        "TextData": {
+          "Namespace": "DT_NamePrefixText_Common",
+          "Key": "BOSS_NAME_GrassMinotaur_TextData",
+          "SourceString": "Touro Verdejante",
+          "LocalizedString": "Touro Verdejante"
+        }
+      },
+      "BOSS_NAME_GrassMinotaur_Ice": {
+        "TextData": {
+          "Namespace": "DT_NamePrefixText_Common",
+          "Key": "BOSS_NAME_GrassMinotaur_Ice_TextData",
+          "SourceString": "Touro Congelante",
+          "LocalizedString": "Touro Congelante"
+        }
+      },
+      "BOSS_NAME_LotusDragon": {
+        "TextData": {
+          "Namespace": "DT_NamePrefixText_Common",
+          "Key": "BOSS_NAME_LotusDragon_TextData",
+          "SourceString": "Dragão Imaculado das Flores d’Água",
+          "LocalizedString": "Dragão Imaculado das Flores d’Água"
+        }
+      },
+      "BOSS_NAME_PandaGirl": {
+        "TextData": {
+          "Namespace": "DT_NamePrefixText_Common",
+          "Key": "BOSS_NAME_PandaGirl_TextData",
+          "SourceString": "Especialista do Kata Platônico",
+          "LocalizedString": "Especialista do Kata Platônico"
+        }
+      },
+      "BOSS_NAME_KabukiMan": {
+        "TextData": {
+          "Namespace": "DT_NamePrefixText_Common",
+          "Key": "BOSS_NAME_KabukiMan_TextData",
+          "SourceString": "Guerreiro Excêntrico Ansioso por Aplausos",
+          "LocalizedString": "Guerreiro Excêntrico Ansioso por Aplausos"
+        }
+      },
+      "BOSS_NAME_DomeArmorDragon": {
+        "TextData": {
+          "Namespace": "DT_NamePrefixText_Common",
+          "Key": "BOSS_NAME_DomeArmorDragon_TextData",
+          "SourceString": "Dragão Guardião que Tece Rastros de Luz",
+          "LocalizedString": "Dragão Guardião que Tece Rastros de Luz"
+        }
+      },
+      "BOSS_NAME_WhiteDeer_Dark": {
+        "TextData": {
+          "Namespace": "DT_NamePrefixText_Common",
+          "Key": "BOSS_NAME_WhiteDeer_Dark_TextData",
+          "SourceString": "Criatura do Caos",
+          "LocalizedString": "Criatura do Caos"
+        }
+      },
+      "BOSS_NAME_WingGolem_Fire": {
+        "TextData": {
+          "Namespace": "DT_NamePrefixText_Common",
+          "Key": "BOSS_NAME_WingGolem_Fire_TextData",
+          "SourceString": "Armadura Gigantesca Ardente",
+          "LocalizedString": "Armadura Gigantesca Ardente"
+        }
+      },
+      "BOSS_NAME_FlowerDoll_Fire": {
+        "TextData": {
+          "Namespace": "DT_NamePrefixText_Common",
+          "Key": "BOSS_NAME_FlowerDoll_Fire_TextData",
+          "SourceString": "Princesa dos Jardins de Cinzas",
+          "LocalizedString": "Princesa dos Jardins de Cinzas"
+        }
+      },
+      "BOSS_NAME_IceSeal_Ground": {
+        "TextData": {
+          "Namespace": "DT_NamePrefixText_Common",
+          "Key": "BOSS_NAME_IceSeal_Ground_TextData",
+          "SourceString": "Ídolo sobre a Areia",
+          "LocalizedString": "Ídolo sobre a Areia"
+        }
+      },
+      "BOSS_NAME_WhiteMoth_Neutral": {
+        "TextData": {
+          "Namespace": "DT_NamePrefixText_Common",
+          "Key": "BOSS_NAME_WhiteMoth_Neutral_TextData",
+          "SourceString": "Dama Folheada a Ouro",
+          "LocalizedString": "Dama Folheada a Ouro"
+        }
+      },
+      "BOSS_NAME_ThunderBird_Ice": {
+        "TextData": {
+          "Namespace": "DT_NamePrefixText_Common",
+          "Key": "BOSS_NAME_ThunderBird_Ice_TextData",
+          "SourceString": "Asas da Garbosa Geada",
+          "LocalizedString": "Asas da Garbosa Geada"
+        }
+      },
+      "BOSS_NAME_BlackPuppy_Ice": {
+        "TextData": {
+          "Namespace": "DT_NamePrefixText_Common",
+          "Key": "BOSS_NAME_BlackPuppy_Ice_TextData",
+          "SourceString": "Pequeno Herói do Frio Gélido",
+          "LocalizedString": "Pequeno Herói do Frio Gélido"
+        }
+      },
+      "BOSS_NAME_GhostRabbit_Grass": {
+        "TextData": {
+          "Namespace": "DT_NamePrefixText_Common",
+          "Key": "BOSS_NAME_GhostRabbit_Grass_TextData",
+          "SourceString": "Coelho Verdejante das Almas",
+          "LocalizedString": "Coelho Verdejante das Almas"
+        }
+      },
+      "BOSS_NAME_NightBlueHorse_Neutral": {
+        "TextData": {
+          "Namespace": "DT_NamePrefixText_Common",
+          "Key": "BOSS_NAME_NightBlueHorse_Neutral_TextData",
+          "SourceString": "Crina da Prata Alva",
+          "LocalizedString": "Crina da Prata Alva"
+        }
+      },
+      "BOSS_NAME_SweetsSheep_Ground": {
+        "TextData": {
+          "Namespace": "DT_NamePrefixText_Common",
+          "Key": "BOSS_NAME_SweetsSheep_Ground_TextData",
+          "SourceString": "Doce Extragrande",
+          "LocalizedString": "Doce Extragrande"
+        }
+      },
+      "BOSS_NAME_ThunderDog_Ice": {
+        "TextData": {
+          "Namespace": "DT_NamePrefixText_Common",
+          "Key": "BOSS_NAME_ThunderDog_Ice_TextData",
+          "SourceString": "Corredor Regelante",
+          "LocalizedString": "Corredor Regelante"
+        }
+      },
+      "BOSS_NAME_OctopusGirl_Neutral": {
+        "TextData": {
+          "Namespace": "DT_NamePrefixText_Common",
+          "Key": "BOSS_NAME_OctopusGirl_Neutral_TextData",
+          "SourceString": "Peralta Irredimível",
+          "LocalizedString": "Peralta Irredimível"
+        }
+      },
+      "BOSS_NAME_ScorpionMan_Electric": {
+        "TextData": {
+          "Namespace": "DT_NamePrefixText_Common",
+          "Key": "BOSS_NAME_ScorpionMan_Electric_TextData",
+          "SourceString": "Garoto do Trovão",
+          "LocalizedString": "Garoto do Trovão"
+        }
+      },
+      "BOSS_NAME_Kirin_Ice": {
+        "TextData": {
+          "Namespace": "DT_NamePrefixText_Common",
+          "Key": "BOSS_NAME_Kirin_Ice_TextData",
+          "SourceString": "Tormenta Gélida",
+          "LocalizedString": "Tormenta Gélida"
+        }
+      },
+      "BOSS_NAME_Monkey_Fire": {
+        "TextData": {
+          "Namespace": "DT_NamePrefixText_Common",
+          "Key": "BOSS_NAME_Monkey_Fire_TextData",
+          "SourceString": "Aquele que Brinca com Fogo",
+          "LocalizedString": "Aquele que Brinca com Fogo"
+        }
+      },
+      "BOSS_NAME_BlueSkyDragon": {
+        "TextData": {
+          "Namespace": "DT_NamePrefixText_Common",
+          "Key": "BOSS_NAME_BlueSkyDragon_TextData",
+          "SourceString": "Deus das Águas",
+          "LocalizedString": "Deus das Águas"
         }
       }
     }

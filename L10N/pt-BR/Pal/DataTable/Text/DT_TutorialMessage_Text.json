@@ -16,8 +16,8 @@
         "TextData": {
           "Namespace": "DT_TutorialMessage_Text",
           "Key": "TUTORIAL_SP_1_TextData",
-          "SourceString": "Use <keyGuideIcon id=|Interact_1|/> para pegar itens.",
-          "LocalizedString": "Use <keyGuideIcon id=|Interact_1|/> para pegar itens."
+          "SourceString": "Use a tecla <keyGuideIcon id=|Interact_1|/> para pegar itens.",
+          "LocalizedString": "Use a tecla <keyGuideIcon id=|Interact_1|/> para pegar itens."
         }
       },
       "TUTORIAL_ITEM_1": {
@@ -176,8 +176,8 @@
         "TextData": {
           "Namespace": "DT_TutorialMessage_Text",
           "Key": "TUTORIAL_CAPTURE_4_TextData",
-          "SourceString": "Você continua ganhando experiência bônus por capturar\r\nPals que já possui até ter 12 do mesmo tipo.",
-          "LocalizedString": "Você continua ganhando experiência bônus por capturar\r\nPals que já possui até ter 12 do mesmo tipo."
+          "SourceString": "Você continua ganhando experiência bônus por capturar\r\nPals que já possui até ter 5 do mesmo tipo.",
+          "LocalizedString": "Você continua ganhando experiência bônus por capturar\r\nPals que já possui até ter 5 do mesmo tipo."
         }
       },
       "TUTORIAL_CAPTURE_5": {
@@ -274,6 +274,22 @@
           "Key": "TUTORIAL_COMMON_8_TextData",
           "SourceString": "Você obteve anotações de outros aventureiros.\r\nVocê pode conferir o caminho trilhado por eles na tela de opções.",
           "LocalizedString": "Você obteve anotações de outros aventureiros.\r\nVocê pode conferir o caminho trilhado por eles na tela de opções."
+        }
+      },
+      "TUTORIAL_COMMON_9": {
+        "TextData": {
+          "Namespace": "DT_TutorialMessage_Text",
+          "Key": "TUTORIAL_COMMON_9_TextData",
+          "SourceString": "Com algumas armas, é possível segurar <keyGuideIcon id=|Reload|/>\r\npara trocar o projétil usado.",
+          "LocalizedString": "Com algumas armas, é possível segurar <keyGuideIcon id=|Reload|/>\r\npara trocar o projétil usado."
+        }
+      },
+      "TUTORIAL_COMMON_9_GamePad": {
+        "TextData": {
+          "Namespace": "DT_TutorialMessage_Text",
+          "Key": "TUTORIAL_COMMON_9_GamePad_TextData",
+          "SourceString": "Com algumas armas, é possível segurar <keyGuideIcon id=|ChangeWeaponNext_GamePad|/>\r\npara trocar o projétil usado.",
+          "LocalizedString": "Com algumas armas, é possível segurar <keyGuideIcon id=|ChangeWeaponNext_GamePad|/>\r\npara trocar o projétil usado."
         }
       }
     }

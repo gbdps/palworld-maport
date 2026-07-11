@@ -80,16 +80,16 @@
         "TextData": {
           "Namespace": "DT_BuildObjectDescText_Common",
           "Key": "BUILDOBJECT_DESC_DefenseGatlingGun_TextData",
-          "SourceString": "Recurso para proteger sua base contra inimigos.\r\nDe ataque elevado, a Gatling faz chover fogo.\r\nColoque um Pal aqui para se preparar para o combate.",
-          "LocalizedString": "Recurso para proteger sua base contra inimigos.\r\nDe ataque elevado, a Gatling faz chover fogo.\r\nColoque um Pal aqui para se preparar para o combate."
+          "SourceString": "Instalações de defesa onde você pode colocar Pals para deixar tudo pronto para o combate.\r\nAo alocar para cá um Pal com aptidão para trabalho manual,\r\nele defenderá continuamente a base utilizando uma Gatling Gun.",
+          "LocalizedString": "Instalações de defesa onde você pode colocar Pals para deixar tudo pronto para o combate.\r\nAo alocar para cá um Pal com aptidão para trabalho manual,\r\nele defenderá continuamente a base utilizando uma Gatling Gun."
         }
       },
       "BUILDOBJECT_DESC_DefenseMachinegun": {
         "TextData": {
           "Namespace": "DT_BuildObjectDescText_Common",
           "Key": "BUILDOBJECT_DESC_DefenseMachinegun_TextData",
-          "SourceString": "Instalações de defesa onde você pode colocar Pals para deixar tudo pronto para o combate.\r\nÉ necessário ter <itemName id=|RifleBullet|/> para usar.\r\nDeixe munição em um baú e os Pals alocados carregarão suas armas automaticamente.",
-          "LocalizedString": "Instalações de defesa onde você pode colocar Pals para deixar tudo pronto para o combate.\r\nÉ necessário ter <itemName id=|RifleBullet|/> para usar.\r\nDeixe munição em um baú e os Pals alocados carregarão suas armas automaticamente."
+          "SourceString": "Instalações de defesa onde você pode colocar Pals para deixar tudo pronto para o combate.\r\nAo alocar para cá um Pal com aptidão para trabalho manual,\r\nele defenderá continuamente a base utilizando uma metralhadora.",
+          "LocalizedString": "Instalações de defesa onde você pode colocar Pals para deixar tudo pronto para o combate.\r\nAo alocar para cá um Pal com aptidão para trabalho manual,\r\nele defenderá continuamente a base utilizando uma metralhadora."
         }
       },
       "BUILDOBJECT_DESC_DefenseMinigun": {
@@ -104,16 +104,16 @@
         "TextData": {
           "Namespace": "DT_BuildObjectDescText_Common",
           "Key": "BUILDOBJECT_DESC_DefenseMissile_TextData",
-          "SourceString": "Instalações de defesa onde você pode colocar Pals para deixar tudo pronto para o combate.\r\nÉ necessário ter <itemName id=|ExplosiveBullet|/> para usar.\r\nDeixe munição em um baú e os Pals alocados carregarão suas armas automaticamente.",
-          "LocalizedString": "Instalações de defesa onde você pode colocar Pals para deixar tudo pronto para o combate.\r\nÉ necessário ter <itemName id=|ExplosiveBullet|/> para usar.\r\nDeixe munição em um baú e os Pals alocados carregarão suas armas automaticamente."
+          "SourceString": "Instalações de defesa onde você pode colocar Pals para deixar tudo pronto para o combate.\r\nAo alocar para cá um Pal com aptidão para trabalho manual,\r\nele defenderá continuamente a base utilizando um lança-mísseis.",
+          "LocalizedString": "Instalações de defesa onde você pode colocar Pals para deixar tudo pronto para o combate.\r\nAo alocar para cá um Pal com aptidão para trabalho manual,\r\nele defenderá continuamente a base utilizando um lança-mísseis."
         }
       },
       "BUILDOBJECT_DESC_DefenseBowGun": {
         "TextData": {
           "Namespace": "DT_BuildObjectDescText_Common",
           "Key": "BUILDOBJECT_DESC_DefenseBowGun_TextData",
-          "SourceString": "Instalações de defesa onde você pode colocar Pals para deixar tudo pronto para o combate.\r\nÉ necessário ter <itemName id=|Arrow|/> para usar.\r\nDeixe munição em um baú e os Pals alocados carregarão suas armas automaticamente.",
-          "LocalizedString": "Instalações de defesa onde você pode colocar Pals para deixar tudo pronto para o combate.\r\nÉ necessário ter <itemName id=|Arrow|/> para usar.\r\nDeixe munição em um baú e os Pals alocados carregarão suas armas automaticamente."
+          "SourceString": "Instalações de defesa onde você pode colocar Pals para deixar tudo pronto para o combate.\r\nAo alocar para cá um Pal com aptidão para trabalho manual,\r\nele defenderá continuamente a base utilizando uma besta.",
+          "LocalizedString": "Instalações de defesa onde você pode colocar Pals para deixar tudo pronto para o combate.\r\nAo alocar para cá um Pal com aptidão para trabalho manual,\r\nele defenderá continuamente a base utilizando uma besta."
         }
       },
       "BUILDOBJECT_DESC_DefenseWait": {
@@ -1440,8 +1440,8 @@
         "TextData": {
           "Namespace": "DT_BuildObjectDescText_Common",
           "Key": "BUILDOBJECT_DESC_Chair01_Iron_TextData",
-          "SourceString": "Cadeira de couro para decoração.\r\n",
-          "LocalizedString": "Cadeira de couro para decoração.\r\n"
+          "SourceString": "Cadeira de couro para decoração.",
+          "LocalizedString": "Cadeira de couro para decoração."
         }
       },
       "BUILDOBJECT_DESC_Chair02_Iron": {
@@ -1560,16 +1560,16 @@
         "TextData": {
           "Namespace": "DT_BuildObjectDescText_Common",
           "Key": "BUILDOBJECT_DESC_Sofa01_Iron_TextData",
-          "SourceString": "Poltrona de couro para decoração.\r\n",
-          "LocalizedString": "Poltrona de couro para decoração.\r\n"
+          "SourceString": "Poltrona de couro para decoração.",
+          "LocalizedString": "Poltrona de couro para decoração."
         }
       },
       "BUILDOBJECT_DESC_Sofa02_Iron": {
         "TextData": {
           "Namespace": "DT_BuildObjectDescText_Common",
           "Key": "BUILDOBJECT_DESC_Sofa02_Iron_TextData",
-          "SourceString": "Sofá de couro para duas pessoas para decoração.\r\n",
-          "LocalizedString": "Sofá de couro para duas pessoas para decoração.\r\n"
+          "SourceString": "Sofá de couro para duas pessoas para decoração.",
+          "LocalizedString": "Sofá de couro para duas pessoas para decoração."
         }
       },
       "BUILDOBJECT_DESC_Stool01_Iron": {
@@ -1704,8 +1704,8 @@
         "TextData": {
           "Namespace": "DT_BuildObjectDescText_Common",
           "Key": "BUILDOBJECT_DESC_Box01_Stone_TextData",
-          "SourceString": "Cesto antigo para decoração.\r\n",
-          "LocalizedString": "Cesto antigo para decoração.\r\n"
+          "SourceString": "Cesto antigo para decoração.",
+          "LocalizedString": "Cesto antigo para decoração."
         }
       },
       "BUILDOBJECT_DESC_Chair01_Stone": {
@@ -2680,8 +2680,8 @@
         "TextData": {
           "Namespace": "DT_BuildObjectDescText_Common",
           "Key": "BUILDOBJECT_DESC_Factory_Money_TextData",
-          "SourceString": "Fábrica para produzir <itemName id=|Money|/>.\r\nComo gera pressão psicológica, diminui a SAN dos trabalhadores.\r\nRequer Pals capazes de realizar trabalho manual.",
-          "LocalizedString": "Fábrica para produzir <itemName id=|Money|/>.\r\nComo gera pressão psicológica, diminui a SAN dos trabalhadores.\r\nRequer Pals capazes de realizar trabalho manual."
+          "SourceString": "Fábrica para produzir <itemName id=|Money|/>.\r\nComo gera pressão psicológica, diminui a SAN dos trabalhadores. Requer Pals capazes de realizar trabalho manual.\r\nTome cuidado, pois construir isto pode acarretar medidas severas por parte da Milícia Popular.",
+          "LocalizedString": "Fábrica para produzir <itemName id=|Money|/>.\r\nComo gera pressão psicológica, diminui a SAN dos trabalhadores. Requer Pals capazes de realizar trabalho manual.\r\nTome cuidado, pois construir isto pode acarretar medidas severas por parte da Milícia Popular."
         }
       },
       "BUILDOBJECT_DESC_ItemChest_04": {
@@ -3730,6 +3730,678 @@
           "Key": "BUILDOBJECT_DESC_SF_PyramidRoof_TextData",
           "SourceString": "Telhado cônico erguido sobre paredes para oferecer proteção contra vento e chuva.\r\nPermite criar construções neofuturistas e despojadas.",
           "LocalizedString": "Telhado cônico erguido sobre paredes para oferecer proteção contra vento e chuva.\r\nPermite criar construções neofuturistas e despojadas."
+        }
+      },
+      "BUILDOBJECT_DESC_FurnitureTree01_Green": {
+        "TextData": {
+          "Namespace": "DT_BuildObjectDescText_Common",
+          "Key": "BUILDOBJECT_DESC_FurnitureTree01_Green_TextData",
+          "SourceString": "Árvore artificial para decoração.\r\nNão é possível extrair materiais deste objeto.",
+          "LocalizedString": "Árvore artificial para decoração.\r\nNão é possível extrair materiais deste objeto."
+        }
+      },
+      "BUILDOBJECT_DESC_FurnitureTree02_Green": {
+        "TextData": {
+          "Namespace": "DT_BuildObjectDescText_Common",
+          "Key": "BUILDOBJECT_DESC_FurnitureTree02_Green_TextData",
+          "SourceString": "Árvore artificial para decoração.\r\nNão é possível extrair materiais deste objeto.",
+          "LocalizedString": "Árvore artificial para decoração.\r\nNão é possível extrair materiais deste objeto."
+        }
+      },
+      "BUILDOBJECT_DESC_FurnitureTree03_Green": {
+        "TextData": {
+          "Namespace": "DT_BuildObjectDescText_Common",
+          "Key": "BUILDOBJECT_DESC_FurnitureTree03_Green_TextData",
+          "SourceString": "Árvore artificial para decoração.\r\nNão é possível extrair materiais deste objeto.",
+          "LocalizedString": "Árvore artificial para decoração.\r\nNão é possível extrair materiais deste objeto."
+        }
+      },
+      "BUILDOBJECT_DESC_FurnitureTree01_Red": {
+        "TextData": {
+          "Namespace": "DT_BuildObjectDescText_Common",
+          "Key": "BUILDOBJECT_DESC_FurnitureTree01_Red_TextData",
+          "SourceString": "Árvore artificial de folhas vermelhas para decoração.\r\nNão é possível extrair materiais deste objeto.",
+          "LocalizedString": "Árvore artificial de folhas vermelhas para decoração.\r\nNão é possível extrair materiais deste objeto."
+        }
+      },
+      "BUILDOBJECT_DESC_FurnitureTree02_Red": {
+        "TextData": {
+          "Namespace": "DT_BuildObjectDescText_Common",
+          "Key": "BUILDOBJECT_DESC_FurnitureTree02_Red_TextData",
+          "SourceString": "Árvore artificial de folhas vermelhas para decoração.\r\nNão é possível extrair materiais deste objeto.",
+          "LocalizedString": "Árvore artificial de folhas vermelhas para decoração.\r\nNão é possível extrair materiais deste objeto."
+        }
+      },
+      "BUILDOBJECT_DESC_FurnitureTree03_Red": {
+        "TextData": {
+          "Namespace": "DT_BuildObjectDescText_Common",
+          "Key": "BUILDOBJECT_DESC_FurnitureTree03_Red_TextData",
+          "SourceString": "Árvore artificial de folhas vermelhas para decoração.\r\nNão é possível extrair materiais deste objeto.",
+          "LocalizedString": "Árvore artificial de folhas vermelhas para decoração.\r\nNão é possível extrair materiais deste objeto."
+        }
+      },
+      "BUILDOBJECT_DESC_FurnitureTree01_Yellow": {
+        "TextData": {
+          "Namespace": "DT_BuildObjectDescText_Common",
+          "Key": "BUILDOBJECT_DESC_FurnitureTree01_Yellow_TextData",
+          "SourceString": "Árvore artificial de folhas amarelas para decoração.\r\nNão é possível extrair materiais deste objeto.",
+          "LocalizedString": "Árvore artificial de folhas amarelas para decoração.\r\nNão é possível extrair materiais deste objeto."
+        }
+      },
+      "BUILDOBJECT_DESC_FurnitureTree02_Yellow": {
+        "TextData": {
+          "Namespace": "DT_BuildObjectDescText_Common",
+          "Key": "BUILDOBJECT_DESC_FurnitureTree02_Yellow_TextData",
+          "SourceString": "Árvore artificial de folhas amarelas para decoração.\r\nNão é possível extrair materiais deste objeto.",
+          "LocalizedString": "Árvore artificial de folhas amarelas para decoração.\r\nNão é possível extrair materiais deste objeto."
+        }
+      },
+      "BUILDOBJECT_DESC_FurnitureTree03_Yellow": {
+        "TextData": {
+          "Namespace": "DT_BuildObjectDescText_Common",
+          "Key": "BUILDOBJECT_DESC_FurnitureTree03_Yellow_TextData",
+          "SourceString": "Árvore artificial de folhas amarelas para decoração.\r\nNão é possível extrair materiais deste objeto.",
+          "LocalizedString": "Árvore artificial de folhas amarelas para decoração.\r\nNão é possível extrair materiais deste objeto."
+        }
+      },
+      "BUILDOBJECT_DESC_FurnitureTree01_Cherry": {
+        "TextData": {
+          "Namespace": "DT_BuildObjectDescText_Common",
+          "Key": "BUILDOBJECT_DESC_FurnitureTree01_Cherry_TextData",
+          "SourceString": "Cerejeira artificial para decoração.\r\nNão é possível extrair materiais deste objeto.",
+          "LocalizedString": "Cerejeira artificial para decoração.\r\nNão é possível extrair materiais deste objeto."
+        }
+      },
+      "BUILDOBJECT_DESC_FurnitureTree02_Cherry": {
+        "TextData": {
+          "Namespace": "DT_BuildObjectDescText_Common",
+          "Key": "BUILDOBJECT_DESC_FurnitureTree02_Cherry_TextData",
+          "SourceString": "Cerejeira artificial para decoração.\r\nNão é possível extrair materiais deste objeto.",
+          "LocalizedString": "Cerejeira artificial para decoração.\r\nNão é possível extrair materiais deste objeto."
+        }
+      },
+      "BUILDOBJECT_DESC_FurnitureTree03_Cherry": {
+        "TextData": {
+          "Namespace": "DT_BuildObjectDescText_Common",
+          "Key": "BUILDOBJECT_DESC_FurnitureTree03_Cherry_TextData",
+          "SourceString": "Cerejeira artificial para decoração.\r\nNão é possível extrair materiais deste objeto.",
+          "LocalizedString": "Cerejeira artificial para decoração.\r\nNão é possível extrair materiais deste objeto."
+        }
+      },
+      "BUILDOBJECT_DESC_FurnitureTree01_Tropical": {
+        "TextData": {
+          "Namespace": "DT_BuildObjectDescText_Common",
+          "Key": "BUILDOBJECT_DESC_FurnitureTree01_Tropical_TextData",
+          "SourceString": "Árvore tropical artificial para decoração.\r\nNão é possível extrair materiais deste objeto.",
+          "LocalizedString": "Árvore tropical artificial para decoração.\r\nNão é possível extrair materiais deste objeto."
+        }
+      },
+      "BUILDOBJECT_DESC_FurnitureTree02_Tropical": {
+        "TextData": {
+          "Namespace": "DT_BuildObjectDescText_Common",
+          "Key": "BUILDOBJECT_DESC_FurnitureTree02_Tropical_TextData",
+          "SourceString": "Árvore tropical artificial para decoração.\r\nNão é possível extrair materiais deste objeto.",
+          "LocalizedString": "Árvore tropical artificial para decoração.\r\nNão é possível extrair materiais deste objeto."
+        }
+      },
+      "BUILDOBJECT_DESC_FurnitureTree03_Tropical": {
+        "TextData": {
+          "Namespace": "DT_BuildObjectDescText_Common",
+          "Key": "BUILDOBJECT_DESC_FurnitureTree03_Tropical_TextData",
+          "SourceString": "Árvore tropical artificial para decoração.\r\nNão é possível extrair materiais deste objeto.",
+          "LocalizedString": "Árvore tropical artificial para decoração.\r\nNão é possível extrair materiais deste objeto."
+        }
+      },
+      "BUILDOBJECT_DESC_FurnitureTree01_Snow": {
+        "TextData": {
+          "Namespace": "DT_BuildObjectDescText_Common",
+          "Key": "BUILDOBJECT_DESC_FurnitureTree01_Snow_TextData",
+          "SourceString": "Árvore artificial coberta de neve para decoração.\r\nNão é possível extrair materiais deste objeto.",
+          "LocalizedString": "Árvore artificial coberta de neve para decoração.\r\nNão é possível extrair materiais deste objeto."
+        }
+      },
+      "BUILDOBJECT_DESC_FurnitureTree02_Snow": {
+        "TextData": {
+          "Namespace": "DT_BuildObjectDescText_Common",
+          "Key": "BUILDOBJECT_DESC_FurnitureTree02_Snow_TextData",
+          "SourceString": "Árvore artificial coberta de neve para decoração.\r\nNão é possível extrair materiais deste objeto.",
+          "LocalizedString": "Árvore artificial coberta de neve para decoração.\r\nNão é possível extrair materiais deste objeto."
+        }
+      },
+      "BUILDOBJECT_DESC_FurnitureTree03_Snow": {
+        "TextData": {
+          "Namespace": "DT_BuildObjectDescText_Common",
+          "Key": "BUILDOBJECT_DESC_FurnitureTree03_Snow_TextData",
+          "SourceString": "Árvore artificial coberta de neve para decoração.\r\nNão é possível extrair materiais deste objeto.",
+          "LocalizedString": "Árvore artificial coberta de neve para decoração.\r\nNão é possível extrair materiais deste objeto."
+        }
+      },
+      "BUILDOBJECT_DESC_FurnitureTree01_Desert": {
+        "TextData": {
+          "Namespace": "DT_BuildObjectDescText_Common",
+          "Key": "BUILDOBJECT_DESC_FurnitureTree01_Desert_TextData",
+          "SourceString": "Árvore artificial de deserto para decoração.\r\nNão é possível extrair materiais deste objeto.",
+          "LocalizedString": "Árvore artificial de deserto para decoração.\r\nNão é possível extrair materiais deste objeto."
+        }
+      },
+      "BUILDOBJECT_DESC_FurnitureTree02_Desert": {
+        "TextData": {
+          "Namespace": "DT_BuildObjectDescText_Common",
+          "Key": "BUILDOBJECT_DESC_FurnitureTree02_Desert_TextData",
+          "SourceString": "Árvore artificial de deserto para decoração.\r\nNão é possível extrair materiais deste objeto.",
+          "LocalizedString": "Árvore artificial de deserto para decoração.\r\nNão é possível extrair materiais deste objeto."
+        }
+      },
+      "BUILDOBJECT_DESC_FurnitureTree03_Desert": {
+        "TextData": {
+          "Namespace": "DT_BuildObjectDescText_Common",
+          "Key": "BUILDOBJECT_DESC_FurnitureTree03_Desert_TextData",
+          "SourceString": "Árvore artificial de deserto para decoração.\r\nNão é possível extrair materiais deste objeto.",
+          "LocalizedString": "Árvore artificial de deserto para decoração.\r\nNão é possível extrair materiais deste objeto."
+        }
+      },
+      "BUILDOBJECT_DESC_FurnitureTree01_Bamboo": {
+        "TextData": {
+          "Namespace": "DT_BuildObjectDescText_Common",
+          "Key": "BUILDOBJECT_DESC_FurnitureTree01_Bamboo_TextData",
+          "SourceString": "Bambu artificial para decoração.\r\nNão é possível extrair materiais deste objeto.",
+          "LocalizedString": "Bambu artificial para decoração.\r\nNão é possível extrair materiais deste objeto."
+        }
+      },
+      "BUILDOBJECT_DESC_FurnitureTree02_Bamboo": {
+        "TextData": {
+          "Namespace": "DT_BuildObjectDescText_Common",
+          "Key": "BUILDOBJECT_DESC_FurnitureTree02_Bamboo_TextData",
+          "SourceString": "Bambu artificial para decoração.\r\nNão é possível extrair materiais deste objeto.",
+          "LocalizedString": "Bambu artificial para decoração.\r\nNão é possível extrair materiais deste objeto."
+        }
+      },
+      "BUILDOBJECT_DESC_FurnitureTree03_Bamboo": {
+        "TextData": {
+          "Namespace": "DT_BuildObjectDescText_Common",
+          "Key": "BUILDOBJECT_DESC_FurnitureTree03_Bamboo_TextData",
+          "SourceString": "Bambu artificial para decoração.\r\nNão é possível extrair materiais deste objeto.",
+          "LocalizedString": "Bambu artificial para decoração.\r\nNão é possível extrair materiais deste objeto."
+        }
+      },
+      "BUILDOBJECT_DESC_FurnitureBush01_Green": {
+        "TextData": {
+          "Namespace": "DT_BuildObjectDescText_Common",
+          "Key": "BUILDOBJECT_DESC_FurnitureBush01_Green_TextData",
+          "SourceString": "Arbusto artificial para decoração.\r\nNão é possível extrair materiais deste objeto.",
+          "LocalizedString": "Arbusto artificial para decoração.\r\nNão é possível extrair materiais deste objeto."
+        }
+      },
+      "BUILDOBJECT_DESC_FurnitureBush01_Yellow": {
+        "TextData": {
+          "Namespace": "DT_BuildObjectDescText_Common",
+          "Key": "BUILDOBJECT_DESC_FurnitureBush01_Yellow_TextData",
+          "SourceString": "Arbusto artificial de folhas amarelas para decoração.\r\nNão é possível extrair materiais deste objeto.",
+          "LocalizedString": "Arbusto artificial de folhas amarelas para decoração.\r\nNão é possível extrair materiais deste objeto."
+        }
+      },
+      "BUILDOBJECT_DESC_FurnitureBush01_Flower": {
+        "TextData": {
+          "Namespace": "DT_BuildObjectDescText_Common",
+          "Key": "BUILDOBJECT_DESC_FurnitureBush01_Flower_TextData",
+          "SourceString": "Arbusto artificial com flores para decoração.\r\nNão é possível extrair materiais deste objeto.",
+          "LocalizedString": "Arbusto artificial com flores para decoração.\r\nNão é possível extrair materiais deste objeto."
+        }
+      },
+      "BUILDOBJECT_DESC_FurnitureBush02_Flower": {
+        "TextData": {
+          "Namespace": "DT_BuildObjectDescText_Common",
+          "Key": "BUILDOBJECT_DESC_FurnitureBush02_Flower_TextData",
+          "SourceString": "Arbusto artificial com flores para decoração.\r\nNão é possível extrair materiais deste objeto.",
+          "LocalizedString": "Arbusto artificial com flores para decoração.\r\nNão é possível extrair materiais deste objeto."
+        }
+      },
+      "BUILDOBJECT_DESC_FurnitureBush01_Tropical": {
+        "TextData": {
+          "Namespace": "DT_BuildObjectDescText_Common",
+          "Key": "BUILDOBJECT_DESC_FurnitureBush01_Tropical_TextData",
+          "SourceString": "Arbusto tropical artificial para decoração.\r\nNão é possível extrair materiais deste objeto.",
+          "LocalizedString": "Arbusto tropical artificial para decoração.\r\nNão é possível extrair materiais deste objeto."
+        }
+      },
+      "BUILDOBJECT_DESC_FurnitureBush01_Snow": {
+        "TextData": {
+          "Namespace": "DT_BuildObjectDescText_Common",
+          "Key": "BUILDOBJECT_DESC_FurnitureBush01_Snow_TextData",
+          "SourceString": "Arbusto artificial branco para decoração.\r\nNão é possível extrair materiais deste objeto.",
+          "LocalizedString": "Arbusto artificial branco para decoração.\r\nNão é possível extrair materiais deste objeto."
+        }
+      },
+      "BUILDOBJECT_DESC_FurnitureStone01": {
+        "TextData": {
+          "Namespace": "DT_BuildObjectDescText_Common",
+          "Key": "BUILDOBJECT_DESC_FurnitureStone01_TextData",
+          "SourceString": "Rocha artificial para decoração.\r\nNão é possível extrair materiais deste objeto.",
+          "LocalizedString": "Rocha artificial para decoração.\r\nNão é possível extrair materiais deste objeto."
+        }
+      },
+      "BUILDOBJECT_DESC_TableCircular_Wood_None": {
+        "TextData": {
+          "Namespace": "DT_BuildObjectDescText_Common",
+          "Key": "BUILDOBJECT_DESC_TableCircular_Wood_None_TextData",
+          "SourceString": "Mesa redonda arrumada para decoração.",
+          "LocalizedString": "Mesa redonda arrumada para decoração."
+        }
+      },
+      "BUILDOBJECT_DESC_TableSquare_Wood_None": {
+        "TextData": {
+          "Namespace": "DT_BuildObjectDescText_Common",
+          "Key": "BUILDOBJECT_DESC_TableSquare_Wood_None_TextData",
+          "SourceString": "Mesa quadrada arrumada para decoração.",
+          "LocalizedString": "Mesa quadrada arrumada para decoração."
+        }
+      },
+      "BUILDOBJECT_DESC_JetDragonStatue": {
+        "TextData": {
+          "Namespace": "DT_BuildObjectDescText_Common",
+          "Key": "BUILDOBJECT_DESC_JetDragonStatue_TextData",
+          "SourceString": "Estátua de Jetragon para decoração.",
+          "LocalizedString": "Estátua de Jetragon para decoração."
+        }
+      },
+      "BUILDOBJECT_DESC_IceHorseStatue": {
+        "TextData": {
+          "Namespace": "DT_BuildObjectDescText_Common",
+          "Key": "BUILDOBJECT_DESC_IceHorseStatue_TextData",
+          "SourceString": "Estátua de Frostallion para decoração.",
+          "LocalizedString": "Estátua de Frostallion para decoração."
+        }
+      },
+      "BUILDOBJECT_DESC_ArcadeVideoGame": {
+        "TextData": {
+          "Namespace": "DT_BuildObjectDescText_Common",
+          "Key": "BUILDOBJECT_DESC_ArcadeVideoGame_TextData",
+          "SourceString": "Máquina de fliperama para decoração.\r\nNão serve para jogar, pois está quebrada.",
+          "LocalizedString": "Máquina de fliperama para decoração.\r\nNão serve para jogar, pois está quebrada."
+        }
+      },
+      "BUILDOBJECT_DESC_Ancient_TriangleFoundation": {
+        "TextData": {
+          "Namespace": "DT_BuildObjectDescText_Common",
+          "Key": "BUILDOBJECT_DESC_Ancient_TriangleFoundation_TextData",
+          "SourceString": "Fundação triangular para erigir muros ou instalações.\r\nReproduz o estilo arquitetônico da civilização antiga.",
+          "LocalizedString": "Fundação triangular para erigir muros ou instalações.\r\nReproduz o estilo arquitetônico da civilização antiga."
+        }
+      },
+      "BUILDOBJECT_DESC_Ancient_DiagonalWall": {
+        "TextData": {
+          "Namespace": "DT_BuildObjectDescText_Common",
+          "Key": "BUILDOBJECT_DESC_Ancient_DiagonalWall_TextData",
+          "SourceString": "Parede diagonal erguida sobre uma fundação triangular para impedir a entrada de invasores.\r\nReproduz o estilo arquitetônico da civilização antiga.",
+          "LocalizedString": "Parede diagonal erguida sobre uma fundação triangular para impedir a entrada de invasores.\r\nReproduz o estilo arquitetônico da civilização antiga."
+        }
+      },
+      "BUILDOBJECT_DESC_Ancient_TriangleRoof": {
+        "TextData": {
+          "Namespace": "DT_BuildObjectDescText_Common",
+          "Key": "BUILDOBJECT_DESC_Ancient_TriangleRoof_TextData",
+          "SourceString": "Telhado triangular erguido sobre paredes para oferecer proteção contra vento e chuva.\r\nReproduz o estilo arquitetônico da civilização antiga.",
+          "LocalizedString": "Telhado triangular erguido sobre paredes para oferecer proteção contra vento e chuva.\r\nReproduz o estilo arquitetônico da civilização antiga."
+        }
+      },
+      "BUILDOBJECT_DESC_Ancient_TriangleStairsCorner": {
+        "TextData": {
+          "Namespace": "DT_BuildObjectDescText_Common",
+          "Key": "BUILDOBJECT_DESC_Ancient_TriangleStairsCorner_TextData",
+          "SourceString": "Telhado de quina erguido sobre paredes para oferecer proteção contra vento e chuva.\r\nReproduz o estilo arquitetônico da civilização antiga.",
+          "LocalizedString": "Telhado de quina erguido sobre paredes para oferecer proteção contra vento e chuva.\r\nReproduz o estilo arquitetônico da civilização antiga."
+        }
+      },
+      "BUILDOBJECT_DESC_Ancient_TriangleWallReverse": {
+        "TextData": {
+          "Namespace": "DT_BuildObjectDescText_Common",
+          "Key": "BUILDOBJECT_DESC_Ancient_TriangleWallReverse_TextData",
+          "SourceString": "Parede triangular (invertida) erguida sobre a fundação.\r\nReproduz o estilo arquitetônico da civilização antiga.",
+          "LocalizedString": "Parede triangular (invertida) erguida sobre a fundação.\r\nReproduz o estilo arquitetônico da civilização antiga."
+        }
+      },
+      "BUILDOBJECT_DESC_Ancient_WallGate": {
+        "TextData": {
+          "Namespace": "DT_BuildObjectDescText_Common",
+          "Key": "BUILDOBJECT_DESC_Ancient_WallGate_TextData",
+          "SourceString": "Passagem para Pals erguida sobre a fundação para servir de entrada e saída.\r\nReproduz o estilo arquitetônico da civilização antiga.",
+          "LocalizedString": "Passagem para Pals erguida sobre a fundação para servir de entrada e saída.\r\nReproduz o estilo arquitetônico da civilização antiga."
+        }
+      },
+      "BUILDOBJECT_DESC_Ancient_SlopedRoofCorner": {
+        "TextData": {
+          "Namespace": "DT_BuildObjectDescText_Common",
+          "Key": "BUILDOBJECT_DESC_Ancient_SlopedRoofCorner_TextData",
+          "SourceString": "Telhado inclinado triangular erguido sobre paredes diagonais para oferecer proteção contra vento e chuva.\r\nReproduz o estilo arquitetônico da civilização antiga.",
+          "LocalizedString": "Telhado inclinado triangular erguido sobre paredes diagonais para oferecer proteção contra vento e chuva.\r\nReproduz o estilo arquitetônico da civilização antiga."
+        }
+      },
+      "BUILDOBJECT_DESC_Ancient_PyramidRoof": {
+        "TextData": {
+          "Namespace": "DT_BuildObjectDescText_Common",
+          "Key": "BUILDOBJECT_DESC_Ancient_PyramidRoof_TextData",
+          "SourceString": "Telhado cônico erguido sobre paredes para oferecer proteção contra vento e chuva.\r\nReproduz o estilo arquitetônico da civilização antiga.",
+          "LocalizedString": "Telhado cônico erguido sobre paredes para oferecer proteção contra vento e chuva.\r\nReproduz o estilo arquitetônico da civilização antiga."
+        }
+      },
+      "BUILDOBJECT_DESC_Ancient_foundation": {
+        "TextData": {
+          "Namespace": "DT_BuildObjectDescText_Common",
+          "Key": "BUILDOBJECT_DESC_Ancient_foundation_TextData",
+          "SourceString": "Fundação para erigir muros ou instalações.\r\nReproduz o estilo arquitetônico da civilização antiga.",
+          "LocalizedString": "Fundação para erigir muros ou instalações.\r\nReproduz o estilo arquitetônico da civilização antiga."
+        }
+      },
+      "BUILDOBJECT_DESC_Ancient_wall": {
+        "TextData": {
+          "Namespace": "DT_BuildObjectDescText_Common",
+          "Key": "BUILDOBJECT_DESC_Ancient_wall_TextData",
+          "SourceString": "Parede erguida sobre uma fundação triangular para impedir a entrada de invasores.\r\nReproduz o estilo arquitetônico da civilização antiga.",
+          "LocalizedString": "Parede erguida sobre uma fundação triangular para impedir a entrada de invasores.\r\nReproduz o estilo arquitetônico da civilização antiga."
+        }
+      },
+      "BUILDOBJECT_DESC_Ancient_roof": {
+        "TextData": {
+          "Namespace": "DT_BuildObjectDescText_Common",
+          "Key": "BUILDOBJECT_DESC_Ancient_roof_TextData",
+          "SourceString": "Telhado erguido sobre paredes para oferecer proteção contra vento e chuva.\r\nReproduz o estilo arquitetônico da civilização antiga.",
+          "LocalizedString": "Telhado erguido sobre paredes para oferecer proteção contra vento e chuva.\r\nReproduz o estilo arquitetônico da civilização antiga."
+        }
+      },
+      "BUILDOBJECT_DESC_Ancient_stair": {
+        "TextData": {
+          "Namespace": "DT_BuildObjectDescText_Common",
+          "Key": "BUILDOBJECT_DESC_Ancient_stair_TextData",
+          "SourceString": "Escada colocada abaixo da fundação ou do telhado para permitir a subida.\r\nReproduz o estilo arquitetônico da civilização antiga.",
+          "LocalizedString": "Escada colocada abaixo da fundação ou do telhado para permitir a subida.\r\nReproduz o estilo arquitetônico da civilização antiga."
+        }
+      },
+      "BUILDOBJECT_DESC_Ancient_DoorWall": {
+        "TextData": {
+          "Namespace": "DT_BuildObjectDescText_Common",
+          "Key": "BUILDOBJECT_DESC_Ancient_DoorWall_TextData",
+          "SourceString": "Porta erguida sobre a fundação para servir de entrada.\r\nReproduz o estilo arquitetônico da civilização antiga.",
+          "LocalizedString": "Porta erguida sobre a fundação para servir de entrada.\r\nReproduz o estilo arquitetônico da civilização antiga."
+        }
+      },
+      "BUILDOBJECT_DESC_Ancient_TriangleWall": {
+        "TextData": {
+          "Namespace": "DT_BuildObjectDescText_Common",
+          "Key": "BUILDOBJECT_DESC_Ancient_TriangleWall_TextData",
+          "SourceString": "Parede triangular erguida sobre a fundação.\r\nReproduz o estilo arquitetônico da civilização antiga.",
+          "LocalizedString": "Parede triangular erguida sobre a fundação.\r\nReproduz o estilo arquitetônico da civilização antiga."
+        }
+      },
+      "BUILDOBJECT_DESC_Ancient_SlantedRoof": {
+        "TextData": {
+          "Namespace": "DT_BuildObjectDescText_Common",
+          "Key": "BUILDOBJECT_DESC_Ancient_SlantedRoof_TextData",
+          "SourceString": "Telhado inclinado erguido sobre paredes para oferecer proteção contra vento e chuva.\r\nReproduz o estilo arquitetônico da civilização antiga.",
+          "LocalizedString": "Telhado inclinado erguido sobre paredes para oferecer proteção contra vento e chuva.\r\nReproduz o estilo arquitetônico da civilização antiga."
+        }
+      },
+      "BUILDOBJECT_DESC_Ancient_WindowWall": {
+        "TextData": {
+          "Namespace": "DT_BuildObjectDescText_Common",
+          "Key": "BUILDOBJECT_DESC_Ancient_WindowWall_TextData",
+          "SourceString": "Parede com janela erguida sobre uma fundação triangular para impedir a entrada de invasores.\r\nReproduz o estilo arquitetônico da civilização antiga.",
+          "LocalizedString": "Parede com janela erguida sobre uma fundação triangular para impedir a entrada de invasores.\r\nReproduz o estilo arquitetônico da civilização antiga."
+        }
+      },
+      "BUILDOBJECT_DESC_Ancient_Pillars": {
+        "TextData": {
+          "Namespace": "DT_BuildObjectDescText_Common",
+          "Key": "BUILDOBJECT_DESC_Ancient_Pillars_TextData",
+          "SourceString": "Pilar para sustentar a construção.\r\nReproduz o estilo arquitetônico da civilização antiga.",
+          "LocalizedString": "Pilar para sustentar a construção.\r\nReproduz o estilo arquitetônico da civilização antiga."
+        }
+      },
+      "BUILDOBJECT_DESC_AncientWorkBench": {
+        "TextData": {
+          "Namespace": "DT_BuildObjectDescText_Common",
+          "Key": "BUILDOBJECT_DESC_AncientWorkBench_TextData",
+          "SourceString": "Instalações conjuntas de uso exclusivo dos Pals que possibilitam produzir todo tipo de itens em um só lugar.\r\nContudo, não podem ser operadas por jogadores e têm a mesma velocidade de produção de instalações normais.\r\nComo este é um recurso avançado, sua operação requer Pals com aptidão elevada para trabalho manual e para manipulação de remédios.",
+          "LocalizedString": "Instalações conjuntas de uso exclusivo dos Pals que possibilitam produzir todo tipo de itens em um só lugar.\r\nContudo, não podem ser operadas por jogadores e têm a mesma velocidade de produção de instalações normais.\r\nComo este é um recurso avançado, sua operação requer Pals com aptidão elevada para trabalho manual e para manipulação de remédios."
+        }
+      },
+      "BUILDOBJECT_DESC_AncientElectricGenerator": {
+        "TextData": {
+          "Namespace": "DT_BuildObjectDescText_Common",
+          "Key": "BUILDOBJECT_DESC_AncientElectricGenerator_TextData",
+          "SourceString": "Gerador elétrico supereficiente que reproduz uma antiga tecnologia perdida.\r\nEmbora possa gerar uma quantidade enorme de energia elétrica, apresenta o risco de sobreaquecimento durante a operação.\r\nAlém de Pals elétricos com aptidão elevada para geração de energia, também requer Pals com aptidão para rega.",
+          "LocalizedString": "Gerador elétrico supereficiente que reproduz uma antiga tecnologia perdida.\r\nEmbora possa gerar uma quantidade enorme de energia elétrica, apresenta o risco de sobreaquecimento durante a operação.\r\nAlém de Pals elétricos com aptidão elevada para geração de energia, também requer Pals com aptidão para rega."
+        }
+      },
+      "BUILDOBJECT_DESC_AncientBlastFurnace": {
+        "TextData": {
+          "Namespace": "DT_BuildObjectDescText_Common",
+          "Key": "BUILDOBJECT_DESC_AncientBlastFurnace_TextData",
+          "SourceString": "Forno especial que emprega tecnologia da civilização antiga e possibilita refinar todo tipo de lingote.\r\nA refinação é feita derretendo o material com o calor da chama e então solidificando-o rapidamente com gelo.\r\nSua operação requer Pals com aptidão elevada para acender fogo e para refrigeração.",
+          "LocalizedString": "Forno especial que emprega tecnologia da civilização antiga e possibilita refinar todo tipo de lingote.\r\nA refinação é feita derretendo o material com o calor da chama e então solidificando-o rapidamente com gelo.\r\nSua operação requer Pals com aptidão elevada para acender fogo e para refrigeração."
+        }
+      },
+      "BUILDOBJECT_DESC_AncientCookingStove": {
+        "TextData": {
+          "Namespace": "DT_BuildObjectDescText_Common",
+          "Key": "BUILDOBJECT_DESC_AncientCookingStove_TextData",
+          "SourceString": "Cozinha da civilização antiga capaz de criar desde receitas já existentes até pratos ainda desconhecidos.\r\nBasta acender a chama e começar o trabalho manual para poder preparar todo tipo de comida.\r\nSua operação requer Pals com aptidão elevada para acender fogo e para trabalho manual.",
+          "LocalizedString": "Cozinha da civilização antiga capaz de criar desde receitas já existentes até pratos ainda desconhecidos.\r\nBasta acender a chama e começar o trabalho manual para poder preparar todo tipo de comida.\r\nSua operação requer Pals com aptidão elevada para acender fogo e para trabalho manual."
+        }
+      },
+      "BUILDOBJECT_DESC_AncientMultiProduct": {
+        "TextData": {
+          "Namespace": "DT_BuildObjectDescText_Common",
+          "Key": "BUILDOBJECT_DESC_AncientMultiProduct_TextData",
+          "SourceString": "Gerador da civilização antiga capaz de produzir madeira e minérios utilizando o poder da Árvore Mundial.\r\nDevido à sua estrutura complexa, só é possível colocar um Pal por vez para trabalhar.",
+          "LocalizedString": "Gerador da civilização antiga capaz de produzir madeira e minérios utilizando o poder da Árvore Mundial.\r\nDevido à sua estrutura complexa, só é possível colocar um Pal por vez para trabalhar."
+        }
+      },
+      "BUILDOBJECT_DESC_AncientFarmBlock": {
+        "TextData": {
+          "Namespace": "DT_BuildObjectDescText_Common",
+          "Key": "BUILDOBJECT_DESC_AncientFarmBlock_TextData",
+          "SourceString": "Dispositivo de plantio da civilização antiga que utiliza o poder da Árvore Mundial para cultivar todo tipo de planta existente em Palpagos.\r\nComo é muito menor que uma plantação de frutinhas, pode ser colocado inclusive em ambientes internos. No entanto, o processo de cultivo em si permanece inalterado.\r\nSua operação requer Pals com aptidão elevada para plantio, rega e coleta.",
+          "LocalizedString": "Dispositivo de plantio da civilização antiga que utiliza o poder da Árvore Mundial para cultivar todo tipo de planta existente em Palpagos.\r\nComo é muito menor que uma plantação de frutinhas, pode ser colocado inclusive em ambientes internos. No entanto, o processo de cultivo em si permanece inalterado.\r\nSua operação requer Pals com aptidão elevada para plantio, rega e coleta."
+        }
+      },
+      "BUILDOBJECT_DESC_DefenseMachinegun_AutoTurret": {
+        "TextData": {
+          "Namespace": "DT_BuildObjectDescText_Common",
+          "Key": "BUILDOBJECT_DESC_DefenseMachinegun_AutoTurret_TextData",
+          "SourceString": "Torre autônoma da civilização antiga equipada com poder de fogo equivalente ao de um lança-foguetes.\r\nNão requer Pals nem munição, usando apenas eletricidade para atacar invasores automaticamente.\r\nApesar de extremamente poderosa, consome uma imensa quantidade de energia.",
+          "LocalizedString": "Torre autônoma da civilização antiga equipada com poder de fogo equivalente ao de um lança-foguetes.\r\nNão requer Pals nem munição, usando apenas eletricidade para atacar invasores automaticamente.\r\nApesar de extremamente poderosa, consome uma imensa quantidade de energia."
+        }
+      },
+      "BUILDOBJECT_DESC_MultiElectricHatchingPalEggWithBreed": {
+        "TextData": {
+          "Namespace": "DT_BuildObjectDescText_Common",
+          "Key": "BUILDOBJECT_DESC_MultiElectricHatchingPalEggWithBreed_TextData",
+          "SourceString": "Instalações de acasalamento de alto nível da civilização antiga cobertas por vidro eletrônico.\r\nPossibilita realizar de forma rápida e automática desde a produção de ovos até sua incubação, aumentando a chance de herança de habilidades raras.\r\nComo os Pals são monitorados via controle holográfico, não ocupa um espaço muito grande.",
+          "LocalizedString": "Instalações de acasalamento de alto nível da civilização antiga cobertas por vidro eletrônico.\r\nPossibilita realizar de forma rápida e automática desde a produção de ovos até sua incubação, aumentando a chance de herança de habilidades raras.\r\nComo os Pals são monitorados via controle holográfico, não ocupa um espaço muito grande."
+        }
+      },
+      "BUILDOBJECT_DESC_BaseCampWorkHard03": {
+        "TextData": {
+          "Namespace": "DT_BuildObjectDescText_Common",
+          "Key": "BUILDOBJECT_DESC_BaseCampWorkHard03_TextData",
+          "SourceString": "Plataforma de monitoramento feita com tecnologia antiga usando palúdio vermelho.\r\nTransmite comandos para a base inteira via uma interface holográfica, evitando a redução de SAN dos Pals.\r\nEnvolve a base com um comprimento de onda específico que faz com que os Pals mantenham a mente tranquila mesmo em condições de trabalho extenuantes.",
+          "LocalizedString": "Plataforma de monitoramento feita com tecnologia antiga usando palúdio vermelho.\r\nTransmite comandos para a base inteira via uma interface holográfica, evitando a redução de SAN dos Pals.\r\nEnvolve a base com um comprimento de onda específico que faz com que os Pals mantenham a mente tranquila mesmo em condições de trabalho extenuantes."
+        }
+      },
+      "BUILDOBJECT_DESC_Ancient_MedicalPalBed": {
+        "TextData": {
+          "Namespace": "DT_BuildObjectDescText_Common",
+          "Key": "BUILDOBJECT_DESC_Ancient_MedicalPalBed_TextData",
+          "SourceString": "A cama de mais alto nível para Pals, criada colocando um pano macio nas cápsulas de regeneração da antiguidade.\r\nOferece uma taxa de recuperação de SAN maior que qualquer outra cama para Pals, eliminando rapidamente o cansaço.\r\nTem o mesmo tamanho da Cama Grande para Pals, garantindo um repouso confortável até para Pals de maior porte.",
+          "LocalizedString": "A cama de mais alto nível para Pals, criada colocando um pano macio nas cápsulas de regeneração da antiguidade.\r\nOferece uma taxa de recuperação de SAN maior que qualquer outra cama para Pals, eliminando rapidamente o cansaço.\r\nTem o mesmo tamanho da Cama Grande para Pals, garantindo um repouso confortável até para Pals de maior porte."
+        }
+      },
+      "BUILDOBJECT_DESC_AncientAirConditioner": {
+        "TextData": {
+          "Namespace": "DT_BuildObjectDescText_Common",
+          "Key": "BUILDOBJECT_DESC_AncientAirConditioner_TextData",
+          "SourceString": "Condicionador de ar que emprega tecnologia antiga para controlar a temperatura da base inteira.\r\nAlém de ser menor que os demais recursos de refrigeração, basta ligá-lo para manter a temperatura corporal de todos em um nível confortável.\r\nNão requer nenhum Pal para regular a temperatura do ambiente, sendo capaz de anular até condições climáticas extremas usando apenas eletricidade.",
+          "LocalizedString": "Condicionador de ar que emprega tecnologia antiga para controlar a temperatura da base inteira.\r\nAlém de ser menor que os demais recursos de refrigeração, basta ligá-lo para manter a temperatura corporal de todos em um nível confortável.\r\nNão requer nenhum Pal para regular a temperatura do ambiente, sendo capaz de anular até condições climáticas extremas usando apenas eletricidade."
+        }
+      },
+      "BUILDOBJECT_DESC_Ancient_Spa": {
+        "TextData": {
+          "Namespace": "DT_BuildObjectDescText_Common",
+          "Key": "BUILDOBJECT_DESC_Ancient_Spa_TextData",
+          "SourceString": "Água termal de uma tecnologia antiga que funde palúdio para extrair as propriedades do metal e encher a banheira com uma água especial.\r\nOferece uma taxa de recuperação de SAN maior que qualquer outra água termal, restaurando também o vigor.\r\nCom o mesmo tamanho de outras águas termais, possibilita que Pals feridos se curem por completo.",
+          "LocalizedString": "Água termal de uma tecnologia antiga que funde palúdio para extrair as propriedades do metal e encher a banheira com uma água especial.\r\nOferece uma taxa de recuperação de SAN maior que qualquer outra água termal, restaurando também o vigor.\r\nCom o mesmo tamanho de outras águas termais, possibilita que Pals feridos se curem por completo."
+        }
+      },
+      "BUILDOBJECT_DESC_AncientRelicRecycler": {
+        "TextData": {
+          "Namespace": "DT_BuildObjectDescText_Common",
+          "Key": "BUILDOBJECT_DESC_AncientRelicRecycler_TextData",
+          "SourceString": "Mecanismo de conversão de materiais da antiguidade que reaproveita técnicas de uma civilização perdida.\r\nPode desvendar tecnologias deixadas na forma de |relíquias da civilização antiga| para dar a elas uma nova forma aprimorada.\r\nÉ um recurso indispensável para poder aproveitar relíquias sem nenhum desperdício.",
+          "LocalizedString": "Mecanismo de conversão de materiais da antiguidade que reaproveita técnicas de uma civilização perdida.\r\nPode desvendar tecnologias deixadas na forma de |relíquias da civilização antiga| para dar a elas uma nova forma aprimorada.\r\nÉ um recurso indispensável para poder aproveitar relíquias sem nenhum desperdício."
+        }
+      },
+      "BUILDOBJECT_DESC_Clinic": {
+        "TextData": {
+          "Namespace": "DT_BuildObjectDescText_Common",
+          "Key": "BUILDOBJECT_DESC_Clinic_TextData",
+          "SourceString": "Instalações médicas básicas para cuidar da saúde dos Pals trabalhando na base.\r\nColoque um Pal com aptidão para manipulação de remédios aqui para conter a redução de SAN e a ocorrência de doenças e ferimentos.\r\nEmbora possa manter o nível sanitário apenas até um certo limite, é indispensável para administrar a saúde de bases nos estágios iniciais.",
+          "LocalizedString": "Instalações médicas básicas para cuidar da saúde dos Pals trabalhando na base.\r\nColoque um Pal com aptidão para manipulação de remédios aqui para conter a redução de SAN e a ocorrência de doenças e ferimentos.\r\nEmbora possa manter o nível sanitário apenas até um certo limite, é indispensável para administrar a saúde de bases nos estágios iniciais."
+        }
+      },
+      "BUILDOBJECT_DESC_Ancient_Clinic": {
+        "TextData": {
+          "Namespace": "DT_BuildObjectDescText_Common",
+          "Key": "BUILDOBJECT_DESC_Ancient_Clinic_TextData",
+          "SourceString": "Instalações médicas de mais alto nível que reproduzem a tecnologia médica avançada da antiguidade.\r\nPossui capacidades de manutenção muito superiores às de clínicas comuns.\r\nColoque um Pal com grande aptidão para manipulação de remédios aqui para manter o nível sanitário máximo mesmo em bases com trabalho forçado excessivo.",
+          "LocalizedString": "Instalações médicas de mais alto nível que reproduzem a tecnologia médica avançada da antiguidade.\r\nPossui capacidades de manutenção muito superiores às de clínicas comuns.\r\nColoque um Pal com grande aptidão para manipulação de remédios aqui para manter o nível sanitário máximo mesmo em bases com trabalho forçado excessivo."
+        }
+      },
+      "BUILDOBJECT_DESC_SkyIslandOrePit": {
+        "TextData": {
+          "Namespace": "DT_BuildObjectDescText_Common",
+          "Key": "BUILDOBJECT_DESC_SkyIslandOrePit_TextData",
+          "SourceString": "Recurso para produzir <itemName id=|SkyIslandOre|/>.\r\nO trabalho de escavar <itemName id=|SkyIslandOre|/> é árduo e requer muita energia.\r\nConfie-o a um Pal com habilidade para o garimpo.",
+          "LocalizedString": "Recurso para produzir <itemName id=|SkyIslandOre|/>.\r\nO trabalho de escavar <itemName id=|SkyIslandOre|/> é árduo e requer muita energia.\r\nConfie-o a um Pal com habilidade para o garimpo."
+        }
+      },
+      "BUILDOBJECT_DESC_DarkIsland_Flag": {
+        "TextData": {
+          "Namespace": "DT_BuildObjectDescText_Common",
+          "Key": "BUILDOBJECT_DESC_DarkIsland_Flag_TextData",
+          "SourceString": "Estandarte do Povo Decaído para decoração.",
+          "LocalizedString": "Estandarte do Povo Decaído para decoração."
+        }
+      },
+      "BUILDOBJECT_DESC_DarkIsland_Banner": {
+        "TextData": {
+          "Namespace": "DT_BuildObjectDescText_Common",
+          "Key": "BUILDOBJECT_DESC_DarkIsland_Banner_TextData",
+          "SourceString": "Faixa vertical do Povo Decaído para decoração.",
+          "LocalizedString": "Faixa vertical do Povo Decaído para decoração."
+        }
+      },
+      "BUILDOBJECT_DESC_SkyIsland_Flag": {
+        "TextData": {
+          "Namespace": "DT_BuildObjectDescText_Common",
+          "Key": "BUILDOBJECT_DESC_SkyIsland_Flag_TextData",
+          "SourceString": "Estandarte da Aliança Celeste para decoração.",
+          "LocalizedString": "Estandarte da Aliança Celeste para decoração."
+        }
+      },
+      "BUILDOBJECT_DESC_SkyIsland_Banner": {
+        "TextData": {
+          "Namespace": "DT_BuildObjectDescText_Common",
+          "Key": "BUILDOBJECT_DESC_SkyIsland_Banner_TextData",
+          "SourceString": "Faixa vertical da Aliança Celeste para decoração.",
+          "LocalizedString": "Faixa vertical da Aliança Celeste para decoração."
+        }
+      },
+      "BUILDOBJECT_DESC_StationDeforest3": {
+        "TextData": {
+          "Namespace": "DT_BuildObjectDescText_Common",
+          "Key": "BUILDOBJECT_DESC_StationDeforest3_TextData",
+          "SourceString": "Recurso para produzir <itemName id=|Wood_Fine|/>.\r\nO trabalho de cortar árvores é árduo e requer muita energia.\r\nConfie-o a um Pal com habilidade para cortar árvores.",
+          "LocalizedString": "Recurso para produzir <itemName id=|Wood_Fine|/>.\r\nO trabalho de cortar árvores é árduo e requer muita energia.\r\nConfie-o a um Pal com habilidade para cortar árvores."
+        }
+      },
+      "BUILDOBJECT_DESC_BaseCampWorkHard02": {
+        "TextData": {
+          "Namespace": "DT_BuildObjectDescText_Common",
+          "Key": "BUILDOBJECT_DESC_BaseCampWorkHard02_TextData",
+          "SourceString": "Plataforma de monitoramento mais refinada, com materiais e estrutura revisada.\r\nAlém de servir para dar orientações de trabalho como outras plataformas, também torna mais difícil diminuir a SAN dos Pals na base.\r\nAssim você pode melhorar um pouco o ambiente de trabalho e evitar que os Pals se sintam muito insatisfeitos.",
+          "LocalizedString": "Plataforma de monitoramento mais refinada, com materiais e estrutura revisada.\r\nAlém de servir para dar orientações de trabalho como outras plataformas, também torna mais difícil diminuir a SAN dos Pals na base.\r\nAssim você pode melhorar um pouco o ambiente de trabalho e evitar que os Pals se sintam muito insatisfeitos."
+        }
+      },
+      "BUILDOBJECT_DESC_Ancient_Fence": {
+        "TextData": {
+          "Namespace": "DT_BuildObjectDescText_Common",
+          "Key": "BUILDOBJECT_DESC_Ancient_Fence_TextData",
+          "SourceString": "Cerca erguida sobre a fundação ou telhado para proteger contra quedas.\r\nReproduz o estilo arquitetônico da civilização antiga.",
+          "LocalizedString": "Cerca erguida sobre a fundação ou telhado para proteger contra quedas.\r\nReproduz o estilo arquitetônico da civilização antiga."
+        }
+      },
+      "BUILDOBJECT_DESC_Wooden_SlopedRoofCornerReverse": {
+        "TextData": {
+          "Namespace": "DT_BuildObjectDescText_Common",
+          "Key": "BUILDOBJECT_DESC_Wooden_SlopedRoofCornerReverse_TextData",
+          "SourceString": "Telhado inclinado triangular (invertido) erguido sobre paredes diagonais para oferecer proteção contra vento e chuva.\r\nÉ frágil por ser feito de madeira.",
+          "LocalizedString": "Telhado inclinado triangular (invertido) erguido sobre paredes diagonais para oferecer proteção contra vento e chuva.\r\nÉ frágil por ser feito de madeira."
+        }
+      },
+      "BUILDOBJECT_DESC_Stone_SlopedRoofCornerReverse": {
+        "TextData": {
+          "Namespace": "DT_BuildObjectDescText_Common",
+          "Key": "BUILDOBJECT_DESC_Stone_SlopedRoofCornerReverse_TextData",
+          "SourceString": "Telhado inclinado triangular (invertido) erguido sobre paredes diagonais para oferecer proteção contra vento e chuva.\r\nÉ um tanto resistente por ser feito de pedra.",
+          "LocalizedString": "Telhado inclinado triangular (invertido) erguido sobre paredes diagonais para oferecer proteção contra vento e chuva.\r\nÉ um tanto resistente por ser feito de pedra."
+        }
+      },
+      "BUILDOBJECT_DESC_Iron_SlopedRoofCornerReverse": {
+        "TextData": {
+          "Namespace": "DT_BuildObjectDescText_Common",
+          "Key": "BUILDOBJECT_DESC_Iron_SlopedRoofCornerReverse_TextData",
+          "SourceString": "Telhado inclinado triangular (invertido) erguido sobre paredes diagonais para oferecer proteção contra vento e chuva.\r\nÉ bastante resistente por ser feito de metal.",
+          "LocalizedString": "Telhado inclinado triangular (invertido) erguido sobre paredes diagonais para oferecer proteção contra vento e chuva.\r\nÉ bastante resistente por ser feito de metal."
+        }
+      },
+      "BUILDOBJECT_DESC_Glass_SlopedRoofCornerReverse": {
+        "TextData": {
+          "Namespace": "DT_BuildObjectDescText_Common",
+          "Key": "BUILDOBJECT_DESC_Glass_SlopedRoofCornerReverse_TextData",
+          "SourceString": "Telhado inclinado triangular (invertido) erguido sobre paredes diagonais para oferecer proteção contra vento e chuva.\r\nÉ bastante resistente por ser feito de vidro reforçado.",
+          "LocalizedString": "Telhado inclinado triangular (invertido) erguido sobre paredes diagonais para oferecer proteção contra vento e chuva.\r\nÉ bastante resistente por ser feito de vidro reforçado."
+        }
+      },
+      "BUILDOBJECT_DESC_JapaneseStyle_SlopedRoofCornerReverse": {
+        "TextData": {
+          "Namespace": "DT_BuildObjectDescText_Common",
+          "Key": "BUILDOBJECT_DESC_JapaneseStyle_SlopedRoofCornerReverse_TextData",
+          "SourceString": "Telhado inclinado triangular (invertido) erguido sobre paredes diagonais para oferecer proteção contra vento e chuva.\r\nPermite criar construções exuberantes em estilo japonês.",
+          "LocalizedString": "Telhado inclinado triangular (invertido) erguido sobre paredes diagonais para oferecer proteção contra vento e chuva.\r\nPermite criar construções exuberantes em estilo japonês."
+        }
+      },
+      "BUILDOBJECT_DESC_SF_SlopedRoofCornerReverse": {
+        "TextData": {
+          "Namespace": "DT_BuildObjectDescText_Common",
+          "Key": "BUILDOBJECT_DESC_SF_SlopedRoofCornerReverse_TextData",
+          "SourceString": "Telhado inclinado triangular (invertido) erguido sobre paredes diagonais para oferecer proteção contra vento e chuva.\r\nPermite criar construções neofuturistas e despojadas.",
+          "LocalizedString": "Telhado inclinado triangular (invertido) erguido sobre paredes diagonais para oferecer proteção contra vento e chuva.\r\nPermite criar construções neofuturistas e despojadas."
+        }
+      },
+      "BUILDOBJECT_DESC_Ancient_SlopedRoofCornerReverse": {
+        "TextData": {
+          "Namespace": "DT_BuildObjectDescText_Common",
+          "Key": "BUILDOBJECT_DESC_Ancient_SlopedRoofCornerReverse_TextData",
+          "SourceString": "Telhado inclinado triangular (invertido) erguido sobre paredes diagonais para oferecer proteção contra vento e chuva.\r\nReproduz o estilo arquitetônico da civilização antiga.",
+          "LocalizedString": "Telhado inclinado triangular (invertido) erguido sobre paredes diagonais para oferecer proteção contra vento e chuva.\r\nReproduz o estilo arquitetônico da civilização antiga."
+        }
+      },
+      "BUILDOBJECT_DESC_OilPump02": {
+        "TextData": {
+          "Namespace": "DT_BuildObjectDescText_Common",
+          "Key": "BUILDOBJECT_DESC_OilPump02_TextData",
+          "SourceString": "Dispositivo que bombeia <itemName id=|CrudeOil|/> do fundo da terra para extração.\r\nEmbora seja capaz de gerar <itemName id=|CrudeOil|/> mesmo em locais sem campos de petróleo, só pode ser instalado em solo sem construções.\r\nRequer um fornecimento de eletricidade ainda mais abundante que o <mapObjectName id=|OilPump|/>.",
+          "LocalizedString": "Dispositivo que bombeia <itemName id=|CrudeOil|/> do fundo da terra para extração.\r\nEmbora seja capaz de gerar <itemName id=|CrudeOil|/> mesmo em locais sem campos de petróleo, só pode ser instalado em solo sem construções.\r\nRequer um fornecimento de eletricidade ainda mais abundante que o <mapObjectName id=|OilPump|/>."
         }
       }
     }

@@ -208,48 +208,48 @@
         "TextData": {
           "Namespace": "DT_ItemNameText_Common",
           "Key": "ITEM_NAME_Accessory_FireResist_1_TextData",
-          "SourceString": "Roupa de Baixo Refrescante",
-          "LocalizedString": "Roupa de Baixo Refrescante"
+          "SourceString": "Anel de Selo de Fogo",
+          "LocalizedString": "Anel de Selo de Fogo"
         }
       },
       "ITEM_NAME_Accessory_FireResist_2": {
         "TextData": {
           "Namespace": "DT_ItemNameText_Common",
           "Key": "ITEM_NAME_Accessory_FireResist_2_TextData",
-          "SourceString": "Roupa de Baixo Refrescante +1",
-          "LocalizedString": "Roupa de Baixo Refrescante +1"
+          "SourceString": "Anel de Selo de Fogo +1",
+          "LocalizedString": "Anel de Selo de Fogo +1"
         }
       },
       "ITEM_NAME_Accessory_FireResist_3": {
         "TextData": {
           "Namespace": "DT_ItemNameText_Common",
           "Key": "ITEM_NAME_Accessory_FireResist_3_TextData",
-          "SourceString": "Roupa de Baixo Refrescante +2",
-          "LocalizedString": "Roupa de Baixo Refrescante +2"
+          "SourceString": "Anel de Selo de Fogo +2",
+          "LocalizedString": "Anel de Selo de Fogo +2"
         }
       },
       "ITEM_NAME_Accessory_HeatResist_1": {
         "TextData": {
           "Namespace": "DT_ItemNameText_Common",
           "Key": "ITEM_NAME_Accessory_HeatResist_1_TextData",
-          "SourceString": "Pingente Anticalor",
-          "LocalizedString": "Pingente Anticalor"
+          "SourceString": "Roupa de Baixo Refrescante",
+          "LocalizedString": "Roupa de Baixo Refrescante"
         }
       },
       "ITEM_NAME_Accessory_HeatResist_2": {
         "TextData": {
           "Namespace": "DT_ItemNameText_Common",
           "Key": "ITEM_NAME_Accessory_HeatResist_2_TextData",
-          "SourceString": "Colar Refrescante",
-          "LocalizedString": "Colar Refrescante"
+          "SourceString": "Roupa de Baixo Refrescante +1",
+          "LocalizedString": "Roupa de Baixo Refrescante +1"
         }
       },
       "ITEM_NAME_Accessory_HeatResist_3": {
         "TextData": {
           "Namespace": "DT_ItemNameText_Common",
           "Key": "ITEM_NAME_Accessory_HeatResist_3_TextData",
-          "SourceString": "Anel Super-refrescante",
-          "LocalizedString": "Anel Super-refrescante"
+          "SourceString": "Roupa de Baixo Refrescante +2",
+          "LocalizedString": "Roupa de Baixo Refrescante +2"
         }
       },
       "ITEM_NAME_Accessory_HP_1": {
@@ -808,8 +808,8 @@
         "TextData": {
           "Namespace": "DT_ItemNameText_Common",
           "Key": "ITEM_NAME_Computer_TextData",
-          "SourceString": "pt-BR_Text",
-          "LocalizedString": "pt-BR_Text"
+          "SourceString": "Computador",
+          "LocalizedString": "Computador"
         }
       },
       "ITEM_NAME_CopperArmor": {
@@ -1072,8 +1072,8 @@
         "TextData": {
           "Namespace": "DT_ItemNameText_Common",
           "Key": "ITEM_NAME_GasMask_TextData",
-          "SourceString": "pt-BR_Text",
-          "LocalizedString": "pt-BR_Text"
+          "SourceString": "Máscara de Névoa Corrosiva",
+          "LocalizedString": "Máscara de Névoa Corrosiva"
         }
       },
       "ITEM_NAME_Glider_Good": {
@@ -2216,8 +2216,8 @@
         "TextData": {
           "Namespace": "DT_ItemNameText_Common",
           "Key": "ITEM_NAME_RepairKit_TextData",
-          "SourceString": "Kit de Conserto",
-          "LocalizedString": "Kit de Conserto"
+          "SourceString": "Kit de Conserto de Construções",
+          "LocalizedString": "Kit de Conserto de Construções"
         }
       },
       "ITEM_NAME_RifleBullet": {
@@ -6384,8 +6384,8 @@
         "TextData": {
           "Namespace": "DT_ItemNameText_Common",
           "Key": "ITEM_NAME_PalFluid_TextData",
-          "SourceString": "Fluido de Pal",
-          "LocalizedString": "Fluido de Pal"
+          "SourceString": "Muco de Pal Aquático",
+          "LocalizedString": "Muco de Pal Aquático"
         }
       },
       "ITEM_NAME_Meat_ChickenPal": {
@@ -7160,40 +7160,40 @@
         "TextData": {
           "Namespace": "DT_ItemNameText_Common",
           "Key": "ITEM_NAME_Rankup_1_TextData",
-          "SourceString": "Fruto-Astral do Despertar ☆1",
-          "LocalizedString": "Fruto-Astral do Despertar ☆1"
+          "SourceString": "Promaçã ☆1",
+          "LocalizedString": "Promaçã ☆1"
         }
       },
       "ITEM_NAME_Rankup_2": {
         "TextData": {
           "Namespace": "DT_ItemNameText_Common",
           "Key": "ITEM_NAME_Rankup_2_TextData",
-          "SourceString": "Fruto-Astral do Despertar ☆2",
-          "LocalizedString": "Fruto-Astral do Despertar ☆2"
+          "SourceString": "Promaçã ☆2",
+          "LocalizedString": "Promaçã ☆2"
         }
       },
       "ITEM_NAME_Rankup_3": {
         "TextData": {
           "Namespace": "DT_ItemNameText_Common",
           "Key": "ITEM_NAME_Rankup_3_TextData",
-          "SourceString": "Fruto-Astral do Despertar ☆3",
-          "LocalizedString": "Fruto-Astral do Despertar ☆3"
+          "SourceString": "Promaçã ☆3",
+          "LocalizedString": "Promaçã ☆3"
         }
       },
       "ITEM_NAME_Rankup_4": {
         "TextData": {
           "Namespace": "DT_ItemNameText_Common",
           "Key": "ITEM_NAME_Rankup_4_TextData",
-          "SourceString": "Fruto-Astral do Despertar ☆4",
-          "LocalizedString": "Fruto-Astral do Despertar ☆4"
+          "SourceString": "Promaçã ☆4",
+          "LocalizedString": "Promaçã ☆4"
         }
       },
       "ITEM_NAME_Rankup_Arbitrary": {
         "TextData": {
           "Namespace": "DT_ItemNameText_Common",
           "Key": "ITEM_NAME_Rankup_Arbitrary_TextData",
-          "SourceString": "Fruto-Astral do Despertar Maduro",
-          "LocalizedString": "Fruto-Astral do Despertar Maduro"
+          "SourceString": "Promaçã Madura",
+          "LocalizedString": "Promaçã Madura"
         }
       },
       "ITEM_NAME_HeadEquip001_purple": {
@@ -10472,8 +10472,8 @@
         "TextData": {
           "Namespace": "DT_ItemNameText_Common",
           "Key": "ITEM_NAME_PalPassiveSkillChange_Nocturnal_TextData",
-          "SourceString": "Implante: Noturno",
-          "LocalizedString": "Implante: Noturno"
+          "SourceString": "Implante: Insônia",
+          "LocalizedString": "Implante: Insônia"
         }
       },
       "ITEM_NAME_PalPassiveSkillChange_HatchingSpeed_Up": {
@@ -12284,6 +12284,14 @@
           "LocalizedString": "Símbolo Celestial [Mestre]"
         }
       },
+      "ITEM_NAME_HandgunShield": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_HandgunShield_TextData",
+          "SourceString": "Escudo Balístico",
+          "LocalizedString": "Escudo Balístico"
+        }
+      },
       "ITEM_NAME_Blueprint_YakushimaBoss002_Relic": {
         "TextData": {
           "Namespace": "DT_ItemNameText_Common",
@@ -12372,6 +12380,14 @@
           "LocalizedString": "Implante: Escravo do Trabalho"
         }
       },
+      "ITEM_NAME_Sweet_Caramel": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Sweet_Caramel_TextData",
+          "SourceString": "Algodão-Doce de Caramelo",
+          "LocalizedString": "Algodão-Doce de Caramelo"
+        }
+      },
       "ITEM_NAME_AffectionFruit_02": {
         "TextData": {
           "Namespace": "DT_ItemNameText_Common",
@@ -12402,6 +12418,14 @@
           "Key": "ITEM_NAME_SkillUnlock_LegendDeer_TextData",
           "SourceString": "Sela de Hartalis",
           "LocalizedString": "Sela de Hartalis"
+        }
+      },
+      "ITEM_NAME_WaterBuildKit": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_WaterBuildKit_TextData",
+          "SourceString": "Kit de Construção na Água",
+          "LocalizedString": "Kit de Construção na Água"
         }
       },
       "ITEM_NAME_OctaviaRevolver": {
@@ -12580,6 +12604,686 @@
           "LocalizedString": "Esquema de Armadura V2 4"
         }
       },
+      "ITEM_NAME_WorldTreeRelic_01": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_WorldTreeRelic_01_TextData",
+          "SourceString": "Relíquia Deteriorada da Civilização Antiga",
+          "LocalizedString": "Relíquia Deteriorada da Civilização Antiga"
+        }
+      },
+      "ITEM_NAME_WorldTreeRelic_02": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_WorldTreeRelic_02_TextData",
+          "SourceString": "Relíquia Adormecida da Civilização Antiga",
+          "LocalizedString": "Relíquia Adormecida da Civilização Antiga"
+        }
+      },
+      "ITEM_NAME_WorldTreeRelic_03": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_WorldTreeRelic_03_TextData",
+          "SourceString": "Relíquia Deslumbrante da Civilização Antiga",
+          "LocalizedString": "Relíquia Deslumbrante da Civilização Antiga"
+        }
+      },
+      "ITEM_NAME_WorldTreeRelic_04": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_WorldTreeRelic_04_TextData",
+          "SourceString": "Relíquia Brilhante da Civilização Antiga",
+          "LocalizedString": "Relíquia Brilhante da Civilização Antiga"
+        }
+      },
+      "ITEM_NAME_WorldTreeRelic_05": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_WorldTreeRelic_05_TextData",
+          "SourceString": "Relíquia Reluzente da Civilização Antiga",
+          "LocalizedString": "Relíquia Reluzente da Civilização Antiga"
+        }
+      },
+      "ITEM_NAME_WorldTreeHolyWater": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_WorldTreeHolyWater_TextData",
+          "SourceString": "Água Benta da Árvore Mundial",
+          "LocalizedString": "Água Benta da Árvore Mundial"
+        }
+      },
+      "ITEM_NAME_WorldTreeOre": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_WorldTreeOre_TextData",
+          "SourceString": "Paloxita",
+          "LocalizedString": "Paloxita"
+        }
+      },
+      "ITEM_NAME_PalPassiveSkillChange_Consumable_WorldTree_ATK": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_PalPassiveSkillChange_Consumable_WorldTree_ATK_TextData",
+          "SourceString": "Implante de Uso Único: Espada Sagrada de Dois Gumes",
+          "LocalizedString": "Implante de Uso Único: Espada Sagrada de Dois Gumes"
+        }
+      },
+      "ITEM_NAME_PalPassiveSkillChange_Consumable_WorldTree_DEF": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_PalPassiveSkillChange_Consumable_WorldTree_DEF_TextData",
+          "SourceString": "Implante de Uso Único: Muralha de Músculos da Terra Santa",
+          "LocalizedString": "Implante de Uso Único: Muralha de Músculos da Terra Santa"
+        }
+      },
+      "ITEM_NAME_PalPassiveSkillChange_Consumable_WorldTree_CraftSpeed": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_PalPassiveSkillChange_Consumable_WorldTree_CraftSpeed_TextData",
+          "SourceString": "Implante de Uso Único: Mão Demoníaca",
+          "LocalizedString": "Implante de Uso Único: Mão Demoníaca"
+        }
+      },
+      "ITEM_NAME_PalPassiveSkillChange_Consumable_WorldTree_FullStomach": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_PalPassiveSkillChange_Consumable_WorldTree_FullStomach_TextData",
+          "SourceString": "Implante de Uso Único: Viveiro da Árvore Divina",
+          "LocalizedString": "Implante de Uso Único: Viveiro da Árvore Divina"
+        }
+      },
+      "ITEM_NAME_PalPassiveSkillChange_Consumable_WorldTree_Sanity": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_PalPassiveSkillChange_Consumable_WorldTree_Sanity_TextData",
+          "SourceString": "Implante de Uso Único: Sábio Ermitão",
+          "LocalizedString": "Implante de Uso Único: Sábio Ermitão"
+        }
+      },
+      "ITEM_NAME_PalPassiveSkillChange_Consumable_WorldTree_MoveSpeed": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_PalPassiveSkillChange_Consumable_WorldTree_MoveSpeed_TextData",
+          "SourceString": "Implante de Uso Único: Salto Dimensional",
+          "LocalizedString": "Implante de Uso Único: Salto Dimensional"
+        }
+      },
+      "ITEM_NAME_PalPassiveSkillChange_Consumable_WorldTree_ATK_DEF": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_PalPassiveSkillChange_Consumable_WorldTree_ATK_DEF_TextData",
+          "SourceString": "Implante de Uso Único: Deus da Destruição",
+          "LocalizedString": "Implante de Uso Único: Deus da Destruição"
+        }
+      },
+      "ITEM_NAME_PalPassiveSkillChange_Consumable_CraftSpeed_up3": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_PalPassiveSkillChange_Consumable_CraftSpeed_up3_TextData",
+          "SourceString": "Implante de Uso Único: Artesão Transcendental",
+          "LocalizedString": "Implante de Uso Único: Artesão Transcendental"
+        }
+      },
+      "ITEM_NAME_PalPassiveSkillChange_Consumable_Deffence_up3": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_PalPassiveSkillChange_Consumable_Deffence_up3_TextData",
+          "SourceString": "Implante de Uso Único: Corpo de Diamante",
+          "LocalizedString": "Implante de Uso Único: Corpo de Diamante"
+        }
+      },
+      "ITEM_NAME_PalPassiveSkillChange_Consumable_Rare": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_PalPassiveSkillChange_Consumable_Rare_TextData",
+          "SourceString": "Implante de Uso Único: Raridade",
+          "LocalizedString": "Implante de Uso Único: Raridade"
+        }
+      },
+      "ITEM_NAME_PalPassiveSkillChange_Consumable_Legend": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_PalPassiveSkillChange_Consumable_Legend_TextData",
+          "SourceString": "Implante de Uso Único: Lendário",
+          "LocalizedString": "Implante de Uso Único: Lendário"
+        }
+      },
+      "ITEM_NAME_PalPassiveSkillChange_Consumable_Witch": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_PalPassiveSkillChange_Consumable_Witch_TextData",
+          "SourceString": "Implante de Uso Único: Bruxa",
+          "LocalizedString": "Implante de Uso Único: Bruxa"
+        }
+      },
+      "ITEM_NAME_PalPassiveSkillChange_Consumable_EternalFlame": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_PalPassiveSkillChange_Consumable_EternalFlame_TextData",
+          "SourceString": "Implante de Uso Único: Chama Eterna",
+          "LocalizedString": "Implante de Uso Único: Chama Eterna"
+        }
+      },
+      "ITEM_NAME_PalPassiveSkillChange_Consumable_Invader": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_PalPassiveSkillChange_Consumable_Invader_TextData",
+          "SourceString": "Implante de Uso Único: Invasor",
+          "LocalizedString": "Implante de Uso Único: Invasor"
+        }
+      },
+      "ITEM_NAME_PalPassiveSkillChange_Consumable_PAL_ALLAttack_up3": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_PalPassiveSkillChange_Consumable_PAL_ALLAttack_up3_TextData",
+          "SourceString": "Implante de Uso Único: Deus Inclemente",
+          "LocalizedString": "Implante de Uso Único: Deus Inclemente"
+        }
+      },
+      "ITEM_NAME_PalPassiveSkillChange_Consumable_PAL_FullStomach_Down_3": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_PalPassiveSkillChange_Consumable_PAL_FullStomach_Down_3_TextData",
+          "SourceString": "Implante de Uso Único: Jejuador Supremo",
+          "LocalizedString": "Implante de Uso Único: Jejuador Supremo"
+        }
+      },
+      "ITEM_NAME_PalPassiveSkillChange_Consumable_PAL_Sanity_Down_3": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_PalPassiveSkillChange_Consumable_PAL_Sanity_Down_3_TextData",
+          "SourceString": "Implante de Uso Único: Espírito Inabalável",
+          "LocalizedString": "Implante de Uso Único: Espírito Inabalável"
+        }
+      },
+      "ITEM_NAME_PalPassiveSkillChange_Consumable_MoveSpeed_up_3": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_PalPassiveSkillChange_Consumable_MoveSpeed_up_3_TextData",
+          "SourceString": "Implante de Uso Único: Desenfreado",
+          "LocalizedString": "Implante de Uso Único: Desenfreado"
+        }
+      },
+      "ITEM_NAME_PalPassiveSkillChange_Consumable_Stamina_Up_3": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_PalPassiveSkillChange_Consumable_Stamina_Up_3_TextData",
+          "SourceString": "Implante de Uso Único: Movimento Perpétuo",
+          "LocalizedString": "Implante de Uso Único: Movimento Perpétuo"
+        }
+      },
+      "ITEM_NAME_PalPassiveSkillChange_Consumable_Vampire": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_PalPassiveSkillChange_Consumable_Vampire_TextData",
+          "SourceString": "Implante de Uso Único: Vampiro",
+          "LocalizedString": "Implante de Uso Único: Vampiro"
+        }
+      },
+      "ITEM_NAME_PalPassiveSkillChange_Consumable_Nushi": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_PalPassiveSkillChange_Consumable_Nushi_TextData",
+          "SourceString": "Implante de Uso Único: Senhor das Águas",
+          "LocalizedString": "Implante de Uso Único: Senhor das Águas"
+        }
+      },
+      "ITEM_NAME_PalPassiveSkillChange_Consumable_SwimSpeed_up_3": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_PalPassiveSkillChange_Consumable_SwimSpeed_up_3_TextData",
+          "SourceString": "Implante de Uso Único: Rei dos Surfistas",
+          "LocalizedString": "Implante de Uso Único: Rei dos Surfistas"
+        }
+      },
+      "ITEM_NAME_PalPassiveSkillChange_Consumable_Salvation": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_PalPassiveSkillChange_Consumable_Salvation_TextData",
+          "SourceString": "Implante de Uso Único: Salvação",
+          "LocalizedString": "Implante de Uso Único: Salvação"
+        }
+      },
+      "ITEM_NAME_PalPassiveSkillChange_Consumable_MutationPal_Babysitter": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_PalPassiveSkillChange_Consumable_MutationPal_Babysitter_TextData",
+          "SourceString": "Implante de Uso Único: Babá",
+          "LocalizedString": "Implante de Uso Único: Babá"
+        }
+      },
+      "ITEM_NAME_PalPassiveSkillChange_Consumable_MutationPal_Mutant": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_PalPassiveSkillChange_Consumable_MutationPal_Mutant_TextData",
+          "SourceString": "Implante de Uso Único: Constituição Peculiar",
+          "LocalizedString": "Implante de Uso Único: Constituição Peculiar"
+        }
+      },
+      "ITEM_NAME_PalPassiveSkillChange_Consumable_MutationPal_Immortal": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_PalPassiveSkillChange_Consumable_MutationPal_Immortal_TextData",
+          "SourceString": "Implante de Uso Único: Imortalidade",
+          "LocalizedString": "Implante de Uso Único: Imortalidade"
+        }
+      },
+      "ITEM_NAME_PalPassiveSkillChange_Consumable_MutationPal_ExplosionResist": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_PalPassiveSkillChange_Consumable_MutationPal_ExplosionResist_TextData",
+          "SourceString": "Implante de Uso Único: Blindagem Pesada",
+          "LocalizedString": "Implante de Uso Único: Blindagem Pesada"
+        }
+      },
+      "ITEM_NAME_PalPassiveSkillChange_Consumable_RideJumpCount_Increase2": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_PalPassiveSkillChange_Consumable_RideJumpCount_Increase2_TextData",
+          "SourceString": "Implante de Uso Único: Cruza-Céus",
+          "LocalizedString": "Implante de Uso Único: Cruza-Céus"
+        }
+      },
+      "ITEM_NAME_SkyBow": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_SkyBow_TextData",
+          "SourceString": "Arco Mecânico",
+          "LocalizedString": "Arco Mecânico"
+        }
+      },
+      "ITEM_NAME_SkySubmachineGun": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_SkySubmachineGun_TextData",
+          "SourceString": "Submetralhadora de Combate",
+          "LocalizedString": "Submetralhadora de Combate"
+        }
+      },
+      "ITEM_NAME_SkyShotgun": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_SkyShotgun_TextData",
+          "SourceString": "Espingarda-Protótipo",
+          "LocalizedString": "Espingarda-Protótipo"
+        }
+      },
+      "ITEM_NAME_SkyAssaultRifle": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_SkyAssaultRifle_TextData",
+          "SourceString": "Fuzil de Assalto Pesado",
+          "LocalizedString": "Fuzil de Assalto Pesado"
+        }
+      },
+      "ITEM_NAME_SkyGrenadeLauncher": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_SkyGrenadeLauncher_TextData",
+          "SourceString": "Lança-Granadas Tático",
+          "LocalizedString": "Lança-Granadas Tático"
+        }
+      },
+      "ITEM_NAME_SkyBeamSword": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_SkyBeamSword_TextData",
+          "SourceString": "Espada de Laser",
+          "LocalizedString": "Espada de Laser"
+        }
+      },
+      "ITEM_NAME_WidePenetrateShotgun": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_WidePenetrateShotgun_TextData",
+          "SourceString": "Dispersora de Raios",
+          "LocalizedString": "Dispersora de Raios"
+        }
+      },
+      "ITEM_NAME_DroneLauncher": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_DroneLauncher_TextData",
+          "SourceString": "Lança-Drones",
+          "LocalizedString": "Lança-Drones"
+        }
+      },
+      "ITEM_NAME_ElectricArcAssaultRifle": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_ElectricArcAssaultRifle_TextData",
+          "SourceString": "Fuzil de Plasma",
+          "LocalizedString": "Fuzil de Plasma"
+        }
+      },
+      "ITEM_NAME_BeamLauncher": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_BeamLauncher_TextData",
+          "SourceString": "Lança-Raios",
+          "LocalizedString": "Lança-Raios"
+        }
+      },
+      "ITEM_NAME_Blueprint_SkyBow_2": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_SkyBow_2_TextData",
+          "SourceString": "Esquema de Arco Mecânico 1",
+          "LocalizedString": "Esquema de Arco Mecânico 1"
+        }
+      },
+      "ITEM_NAME_Blueprint_SkyBow_3": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_SkyBow_3_TextData",
+          "SourceString": "Esquema de Arco Mecânico 2",
+          "LocalizedString": "Esquema de Arco Mecânico 2"
+        }
+      },
+      "ITEM_NAME_Blueprint_SkyBow_4": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_SkyBow_4_TextData",
+          "SourceString": "Esquema de Arco Mecânico 3",
+          "LocalizedString": "Esquema de Arco Mecânico 3"
+        }
+      },
+      "ITEM_NAME_Blueprint_SkyBow_5": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_SkyBow_5_TextData",
+          "SourceString": "Esquema de Arco Mecânico 4",
+          "LocalizedString": "Esquema de Arco Mecânico 4"
+        }
+      },
+      "ITEM_NAME_Blueprint_SkySubmachineGun_2": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_SkySubmachineGun_2_TextData",
+          "SourceString": "Esquema de Submetralhadora de Combate 1",
+          "LocalizedString": "Esquema de Submetralhadora de Combate 1"
+        }
+      },
+      "ITEM_NAME_Blueprint_SkySubmachineGun_3": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_SkySubmachineGun_3_TextData",
+          "SourceString": "Esquema de Submetralhadora de Combate 2",
+          "LocalizedString": "Esquema de Submetralhadora de Combate 2"
+        }
+      },
+      "ITEM_NAME_Blueprint_SkySubmachineGun_4": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_SkySubmachineGun_4_TextData",
+          "SourceString": "Esquema de Submetralhadora de Combate 3",
+          "LocalizedString": "Esquema de Submetralhadora de Combate 3"
+        }
+      },
+      "ITEM_NAME_Blueprint_SkySubmachineGun_5": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_SkySubmachineGun_5_TextData",
+          "SourceString": "Esquema de Submetralhadora de Combate 4",
+          "LocalizedString": "Esquema de Submetralhadora de Combate 4"
+        }
+      },
+      "ITEM_NAME_Blueprint_SkyShotgun_2": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_SkyShotgun_2_TextData",
+          "SourceString": "Esquema de Espingarda-Protótipo 1",
+          "LocalizedString": "Esquema de Espingarda-Protótipo 1"
+        }
+      },
+      "ITEM_NAME_Blueprint_SkyShotgun_3": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_SkyShotgun_3_TextData",
+          "SourceString": "Esquema de Espingarda-Protótipo 2",
+          "LocalizedString": "Esquema de Espingarda-Protótipo 2"
+        }
+      },
+      "ITEM_NAME_Blueprint_SkyShotgun_4": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_SkyShotgun_4_TextData",
+          "SourceString": "Esquema de Espingarda-Protótipo 3",
+          "LocalizedString": "Esquema de Espingarda-Protótipo 3"
+        }
+      },
+      "ITEM_NAME_Blueprint_SkyShotgun_5": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_SkyShotgun_5_TextData",
+          "SourceString": "Esquema de Espingarda-Protótipo 4",
+          "LocalizedString": "Esquema de Espingarda-Protótipo 4"
+        }
+      },
+      "ITEM_NAME_Blueprint_SkyAssaultRifle_2": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_SkyAssaultRifle_2_TextData",
+          "SourceString": "Esquema de Fuzil de Assalto Pesado 1",
+          "LocalizedString": "Esquema de Fuzil de Assalto Pesado 1"
+        }
+      },
+      "ITEM_NAME_Blueprint_SkyAssaultRifle_3": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_SkyAssaultRifle_3_TextData",
+          "SourceString": "Esquema de Fuzil de Assalto Pesado 2",
+          "LocalizedString": "Esquema de Fuzil de Assalto Pesado 2"
+        }
+      },
+      "ITEM_NAME_Blueprint_SkyAssaultRifle_4": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_SkyAssaultRifle_4_TextData",
+          "SourceString": "Esquema de Fuzil de Assalto Pesado 3",
+          "LocalizedString": "Esquema de Fuzil de Assalto Pesado 3"
+        }
+      },
+      "ITEM_NAME_Blueprint_SkyAssaultRifle_5": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_SkyAssaultRifle_5_TextData",
+          "SourceString": "Esquema de Fuzil de Assalto Pesado 4",
+          "LocalizedString": "Esquema de Fuzil de Assalto Pesado 4"
+        }
+      },
+      "ITEM_NAME_Blueprint_SkyGrenadeLauncher_2": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_SkyGrenadeLauncher_2_TextData",
+          "SourceString": "Esquema de Lança-Granadas Tático 1",
+          "LocalizedString": "Esquema de Lança-Granadas Tático 1"
+        }
+      },
+      "ITEM_NAME_Blueprint_SkyGrenadeLauncher_3": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_SkyGrenadeLauncher_3_TextData",
+          "SourceString": "Esquema de Lança-Granadas Tático 2",
+          "LocalizedString": "Esquema de Lança-Granadas Tático 2"
+        }
+      },
+      "ITEM_NAME_Blueprint_SkyGrenadeLauncher_4": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_SkyGrenadeLauncher_4_TextData",
+          "SourceString": "Esquema de Lança-Granadas Tático 3",
+          "LocalizedString": "Esquema de Lança-Granadas Tático 3"
+        }
+      },
+      "ITEM_NAME_Blueprint_SkyGrenadeLauncher_5": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_SkyGrenadeLauncher_5_TextData",
+          "SourceString": "Esquema de Lança-Granadas Tático 4",
+          "LocalizedString": "Esquema de Lança-Granadas Tático 4"
+        }
+      },
+      "ITEM_NAME_Blueprint_SkyBeamSword_2": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_SkyBeamSword_2_TextData",
+          "SourceString": "Esquema de Espada de Laser 1",
+          "LocalizedString": "Esquema de Espada de Laser 1"
+        }
+      },
+      "ITEM_NAME_Blueprint_SkyBeamSword_3": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_SkyBeamSword_3_TextData",
+          "SourceString": "Esquema de Espada de Laser 2",
+          "LocalizedString": "Esquema de Espada de Laser 2"
+        }
+      },
+      "ITEM_NAME_Blueprint_SkyBeamSword_4": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_SkyBeamSword_4_TextData",
+          "SourceString": "Esquema de Espada de Laser 3",
+          "LocalizedString": "Esquema de Espada de Laser 3"
+        }
+      },
+      "ITEM_NAME_Blueprint_SkyBeamSword_5": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_SkyBeamSword_5_TextData",
+          "SourceString": "Esquema de Espada de Laser 4",
+          "LocalizedString": "Esquema de Espada de Laser 4"
+        }
+      },
+      "ITEM_NAME_Blueprint_WidePenetrateShotgun_2": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_WidePenetrateShotgun_2_TextData",
+          "SourceString": "Esquema de Dispersora de Raios 1",
+          "LocalizedString": "Esquema de Dispersora de Raios 1"
+        }
+      },
+      "ITEM_NAME_Blueprint_WidePenetrateShotgun_3": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_WidePenetrateShotgun_3_TextData",
+          "SourceString": "Esquema de Dispersora de Raios 2",
+          "LocalizedString": "Esquema de Dispersora de Raios 2"
+        }
+      },
+      "ITEM_NAME_Blueprint_WidePenetrateShotgun_4": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_WidePenetrateShotgun_4_TextData",
+          "SourceString": "Esquema de Dispersora de Raios 3",
+          "LocalizedString": "Esquema de Dispersora de Raios 3"
+        }
+      },
+      "ITEM_NAME_Blueprint_WidePenetrateShotgun_5": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_WidePenetrateShotgun_5_TextData",
+          "SourceString": "Esquema de Dispersora de Raios 4",
+          "LocalizedString": "Esquema de Dispersora de Raios 4"
+        }
+      },
+      "ITEM_NAME_Blueprint_DroneLauncher_2": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_DroneLauncher_2_TextData",
+          "SourceString": "Esquema de Lança-Drones 1",
+          "LocalizedString": "Esquema de Lança-Drones 1"
+        }
+      },
+      "ITEM_NAME_Blueprint_DroneLauncher_3": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_DroneLauncher_3_TextData",
+          "SourceString": "Esquema de Lança-Drones 2",
+          "LocalizedString": "Esquema de Lança-Drones 2"
+        }
+      },
+      "ITEM_NAME_Blueprint_DroneLauncher_4": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_DroneLauncher_4_TextData",
+          "SourceString": "Esquema de Lança-Drones 3",
+          "LocalizedString": "Esquema de Lança-Drones 3"
+        }
+      },
+      "ITEM_NAME_Blueprint_DroneLauncher_5": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_DroneLauncher_5_TextData",
+          "SourceString": "Esquema de Lança-Drones 4",
+          "LocalizedString": "Esquema de Lança-Drones 4"
+        }
+      },
+      "ITEM_NAME_Blueprint_ElectricArcAssaultRifle_2": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_ElectricArcAssaultRifle_2_TextData",
+          "SourceString": "Esquema de Fuzil de Plasma 1",
+          "LocalizedString": "Esquema de Fuzil de Plasma 1"
+        }
+      },
+      "ITEM_NAME_Blueprint_ElectricArcAssaultRifle_3": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_ElectricArcAssaultRifle_3_TextData",
+          "SourceString": "Esquema de Fuzil de Plasma 2",
+          "LocalizedString": "Esquema de Fuzil de Plasma 2"
+        }
+      },
+      "ITEM_NAME_Blueprint_ElectricArcAssaultRifle_4": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_ElectricArcAssaultRifle_4_TextData",
+          "SourceString": "Esquema de Fuzil de Plasma 3",
+          "LocalizedString": "Esquema de Fuzil de Plasma 3"
+        }
+      },
+      "ITEM_NAME_Blueprint_ElectricArcAssaultRifle_5": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_ElectricArcAssaultRifle_5_TextData",
+          "SourceString": "Esquema de Fuzil de Plasma 4",
+          "LocalizedString": "Esquema de Fuzil de Plasma 4"
+        }
+      },
+      "ITEM_NAME_Blueprint_BeamLauncher_2": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_BeamLauncher_2_TextData",
+          "SourceString": "Esquema de Lança-Raios 1",
+          "LocalizedString": "Esquema de Lança-Raios 1"
+        }
+      },
+      "ITEM_NAME_Blueprint_BeamLauncher_3": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_BeamLauncher_3_TextData",
+          "SourceString": "Esquema de Lança-Raios 2",
+          "LocalizedString": "Esquema de Lança-Raios 2"
+        }
+      },
+      "ITEM_NAME_Blueprint_BeamLauncher_4": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_BeamLauncher_4_TextData",
+          "SourceString": "Esquema de Lança-Raios 3",
+          "LocalizedString": "Esquema de Lança-Raios 3"
+        }
+      },
+      "ITEM_NAME_Blueprint_BeamLauncher_5": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_BeamLauncher_5_TextData",
+          "SourceString": "Esquema de Lança-Raios 4",
+          "LocalizedString": "Esquema de Lança-Raios 4"
+        }
+      },
       "ITEM_NAME_Blueprint_Sword_2": {
         "TextData": {
           "Namespace": "DT_ItemNameText_Common",
@@ -12682,6 +13386,2582 @@
           "Key": "ITEM_NAME_Blueprint_Spear_ForestBoss_5_TextData",
           "SourceString": "Esquema da Lança da Lily 4",
           "LocalizedString": "Esquema da Lança da Lily 4"
+        }
+      },
+      "ITEM_NAME_UnlockEquipmentSlot_Weapon_01": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_UnlockEquipmentSlot_Weapon_01_TextData",
+          "SourceString": "Suporte Adicional para Arma",
+          "LocalizedString": "Suporte Adicional para Arma"
+        }
+      },
+      "ITEM_NAME_SkyIslandOre": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_SkyIslandOre_TextData",
+          "SourceString": "Soralite",
+          "LocalizedString": "Soralite"
+        }
+      },
+      "ITEM_NAME_Relic_01": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Relic_01_TextData",
+          "SourceString": "Estátua de Lamball",
+          "LocalizedString": "Estátua de Lamball"
+        }
+      },
+      "ITEM_NAME_Relic_02": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Relic_02_TextData",
+          "SourceString": "Estátua de Pengullet",
+          "LocalizedString": "Estátua de Pengullet"
+        }
+      },
+      "ITEM_NAME_Relic_03": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Relic_03_TextData",
+          "SourceString": "Estátua de Munchill",
+          "LocalizedString": "Estátua de Munchill"
+        }
+      },
+      "ITEM_NAME_Relic_04": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Relic_04_TextData",
+          "SourceString": "Estátua de Rooby",
+          "LocalizedString": "Estátua de Rooby"
+        }
+      },
+      "ITEM_NAME_Relic_05": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Relic_05_TextData",
+          "SourceString": "Estátua de Herbil",
+          "LocalizedString": "Estátua de Herbil"
+        }
+      },
+      "ITEM_NAME_Relic_06": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Relic_06_TextData",
+          "SourceString": "Estátua de Tanzee",
+          "LocalizedString": "Estátua de Tanzee"
+        }
+      },
+      "ITEM_NAME_Relic_07": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Relic_07_TextData",
+          "SourceString": "Estátua de Depresso",
+          "LocalizedString": "Estátua de Depresso"
+        }
+      },
+      "ITEM_NAME_Relic_08": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Relic_08_TextData",
+          "SourceString": "Estátua de Cattiva",
+          "LocalizedString": "Estátua de Cattiva"
+        }
+      },
+      "ITEM_NAME_Relic_09": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Relic_09_TextData",
+          "SourceString": "Estátua de Lunaris",
+          "LocalizedString": "Estátua de Lunaris"
+        }
+      },
+      "ITEM_NAME_Relic_10": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Relic_10_TextData",
+          "SourceString": "Estátua de Relaxaurus",
+          "LocalizedString": "Estátua de Relaxaurus"
+        }
+      },
+      "ITEM_NAME_Relic_11": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Relic_11_TextData",
+          "SourceString": "Estátua de Yakumo",
+          "LocalizedString": "Estátua de Yakumo"
+        }
+      },
+      "ITEM_NAME_SkillUnlock_Monkey_Fire": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_SkillUnlock_Monkey_Fire_TextData",
+          "SourceString": "Fuzil de Assalto de Tanzee Ignis",
+          "LocalizedString": "Fuzil de Assalto de Tanzee Ignis"
+        }
+      },
+      "ITEM_NAME_SkillUnlock_NightBlueHorse_Neutral": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_SkillUnlock_NightBlueHorse_Neutral_TextData",
+          "SourceString": "Sela de Starryon Primo",
+          "LocalizedString": "Sela de Starryon Primo"
+        }
+      },
+      "ITEM_NAME_SkillUnlock_BlackPuppy_Ice": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_SkillUnlock_BlackPuppy_Ice_TextData",
+          "SourceString": "Arreios de Smokie Cryst",
+          "LocalizedString": "Arreios de Smokie Cryst"
+        }
+      },
+      "ITEM_NAME_SkillUnlock_GrassGolem": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_SkillUnlock_GrassGolem_TextData",
+          "SourceString": "Sela de Dualith",
+          "LocalizedString": "Sela de Dualith"
+        }
+      },
+      "ITEM_NAME_SkillUnlock_GrassGolem_Dark": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_SkillUnlock_GrassGolem_Dark_TextData",
+          "SourceString": "Sela de Dualith Noct",
+          "LocalizedString": "Sela de Dualith Noct"
+        }
+      },
+      "ITEM_NAME_SkillUnlock_KingSunfish": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_SkillUnlock_KingSunfish_TextData",
+          "SourceString": "Sela de Solmora",
+          "LocalizedString": "Sela de Solmora"
+        }
+      },
+      "ITEM_NAME_SkillUnlock_KingSunfish_Thunder": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_SkillUnlock_KingSunfish_Thunder_TextData",
+          "SourceString": "Sela de Solmora Lux",
+          "LocalizedString": "Sela de Solmora Lux"
+        }
+      },
+      "ITEM_NAME_SkillUnlock_GhostDragon": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_SkillUnlock_GhostDragon_TextData",
+          "SourceString": "Sela de Eidrolon",
+          "LocalizedString": "Sela de Eidrolon"
+        }
+      },
+      "ITEM_NAME_SkillUnlock_GhostDragon_Fire": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_SkillUnlock_GhostDragon_Fire_TextData",
+          "SourceString": "Sela de Eidrolon Ignis",
+          "LocalizedString": "Sela de Eidrolon Ignis"
+        }
+      },
+      "ITEM_NAME_SkillUnlock_ThunderFluffyBird": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_SkillUnlock_ThunderFluffyBird_TextData",
+          "SourceString": "Sela de Dynamoff",
+          "LocalizedString": "Sela de Dynamoff"
+        }
+      },
+      "ITEM_NAME_SkillUnlock_ThunderBird_Ice": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_SkillUnlock_ThunderBird_Ice_TextData",
+          "SourceString": "Sela de Beakon Cryst",
+          "LocalizedString": "Sela de Beakon Cryst"
+        }
+      },
+      "ITEM_NAME_SkillUnlock_WhiteDeer_Dark": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_SkillUnlock_WhiteDeer_Dark_TextData",
+          "SourceString": "Sela de Celesdir Noct",
+          "LocalizedString": "Sela de Celesdir Noct"
+        }
+      },
+      "ITEM_NAME_SkyLightBullet": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_SkyLightBullet_TextData",
+          "SourceString": "en_text",
+          "LocalizedString": "en_text"
+        }
+      },
+      "ITEM_NAME_SkyHeavyBullet": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_SkyHeavyBullet_TextData",
+          "SourceString": "en_text",
+          "LocalizedString": "en_text"
+        }
+      },
+      "ITEM_NAME_WidePenetrateShotgunBullet": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_WidePenetrateShotgunBullet_TextData",
+          "SourceString": "Cartucho de Dispersora de Raios",
+          "LocalizedString": "Cartucho de Dispersora de Raios"
+        }
+      },
+      "ITEM_NAME_ElectricArcAssaultRifleBullet": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_ElectricArcAssaultRifleBullet_TextData",
+          "SourceString": "Munição de Fuzil de Plasma",
+          "LocalizedString": "Munição de Fuzil de Plasma"
+        }
+      },
+      "ITEM_NAME_BeamLauncherBullet": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_BeamLauncherBullet_TextData",
+          "SourceString": "Carga de Lança-Raios",
+          "LocalizedString": "Carga de Lança-Raios"
+        }
+      },
+      "ITEM_NAME_KeySphere_01": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_KeySphere_01_TextData",
+          "SourceString": "Esfera-Chave da Inveja",
+          "LocalizedString": "Esfera-Chave da Inveja"
+        }
+      },
+      "ITEM_NAME_KeySphere_02": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_KeySphere_02_TextData",
+          "SourceString": "Esfera-Chave da Soberba",
+          "LocalizedString": "Esfera-Chave da Soberba"
+        }
+      },
+      "ITEM_NAME_KeySphere_03": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_KeySphere_03_TextData",
+          "SourceString": "Esfera-Chave da Avareza",
+          "LocalizedString": "Esfera-Chave da Avareza"
+        }
+      },
+      "ITEM_NAME_KeySphere_04": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_KeySphere_04_TextData",
+          "SourceString": "Esfera-Chave da Preguiça",
+          "LocalizedString": "Esfera-Chave da Preguiça"
+        }
+      },
+      "ITEM_NAME_KeySphere_05": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_KeySphere_05_TextData",
+          "SourceString": "Esfera-Chave da Gula",
+          "LocalizedString": "Esfera-Chave da Gula"
+        }
+      },
+      "ITEM_NAME_KeySphere_06": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_KeySphere_06_TextData",
+          "SourceString": "Esfera-Chave da Luxúria",
+          "LocalizedString": "Esfera-Chave da Luxúria"
+        }
+      },
+      "ITEM_NAME_KeySphere_07": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_KeySphere_07_TextData",
+          "SourceString": "Esfera-Chave da Ira",
+          "LocalizedString": "Esfera-Chave da Ira"
+        }
+      },
+      "ITEM_NAME_KeySphere_08": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_KeySphere_08_TextData",
+          "SourceString": "Esfera-Chave do Pecado Original",
+          "LocalizedString": "Esfera-Chave do Pecado Original"
+        }
+      },
+      "ITEM_NAME_SkyislandIngot": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_SkyislandIngot_TextData",
+          "SourceString": "Lingote de Soralite",
+          "LocalizedString": "Lingote de Soralite"
+        }
+      },
+      "ITEM_NAME_WorldTreeIngot": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_WorldTreeIngot_TextData",
+          "SourceString": "Lingote de Paloxita",
+          "LocalizedString": "Lingote de Paloxita"
+        }
+      },
+      "ITEM_NAME_AncientHelmet": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_AncientHelmet_TextData",
+          "SourceString": "Elmo Antigo",
+          "LocalizedString": "Elmo Antigo"
+        }
+      },
+      "ITEM_NAME_AncientArmor": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_AncientArmor_TextData",
+          "SourceString": "Armadura Antiga",
+          "LocalizedString": "Armadura Antiga"
+        }
+      },
+      "ITEM_NAME_AncientArmorHeat": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_AncientArmorHeat_TextData",
+          "SourceString": "Armadura Antiga Refrescante",
+          "LocalizedString": "Armadura Antiga Refrescante"
+        }
+      },
+      "ITEM_NAME_AncientArmorCold": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_AncientArmorCold_TextData",
+          "SourceString": "Armadura Antiga Acalentadora",
+          "LocalizedString": "Armadura Antiga Acalentadora"
+        }
+      },
+      "ITEM_NAME_AncientArmorWeight": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_AncientArmorWeight_TextData",
+          "SourceString": "Armadura Antiga Leve",
+          "LocalizedString": "Armadura Antiga Leve"
+        }
+      },
+      "ITEM_NAME_Blueprint_AncientHelmet_2": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_AncientHelmet_2_TextData",
+          "SourceString": "Esquema de Elmo Antigo 1",
+          "LocalizedString": "Esquema de Elmo Antigo 1"
+        }
+      },
+      "ITEM_NAME_Blueprint_AncientHelmet_3": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_AncientHelmet_3_TextData",
+          "SourceString": "Esquema de Elmo Antigo 2",
+          "LocalizedString": "Esquema de Elmo Antigo 2"
+        }
+      },
+      "ITEM_NAME_Blueprint_AncientHelmet_4": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_AncientHelmet_4_TextData",
+          "SourceString": "Esquema de Elmo Antigo 3",
+          "LocalizedString": "Esquema de Elmo Antigo 3"
+        }
+      },
+      "ITEM_NAME_Blueprint_AncientHelmet_5": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_AncientHelmet_5_TextData",
+          "SourceString": "Esquema de Elmo Antigo 4",
+          "LocalizedString": "Esquema de Elmo Antigo 4"
+        }
+      },
+      "ITEM_NAME_Blueprint_AncientArmor_2": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_AncientArmor_2_TextData",
+          "SourceString": "Esquema de Armadura Antiga 1",
+          "LocalizedString": "Esquema de Armadura Antiga 1"
+        }
+      },
+      "ITEM_NAME_Blueprint_AncientArmor_3": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_AncientArmor_3_TextData",
+          "SourceString": "Esquema de Armadura Antiga 2",
+          "LocalizedString": "Esquema de Armadura Antiga 2"
+        }
+      },
+      "ITEM_NAME_Blueprint_AncientArmor_4": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_AncientArmor_4_TextData",
+          "SourceString": "Esquema de Armadura Antiga 3",
+          "LocalizedString": "Esquema de Armadura Antiga 3"
+        }
+      },
+      "ITEM_NAME_Blueprint_AncientArmor_5": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_AncientArmor_5_TextData",
+          "SourceString": "Esquema de Armadura Antiga 4",
+          "LocalizedString": "Esquema de Armadura Antiga 4"
+        }
+      },
+      "ITEM_NAME_Blueprint_AncientArmorHeat_2": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_AncientArmorHeat_2_TextData",
+          "SourceString": "Esquema de Armadura Antiga Refrescante 1",
+          "LocalizedString": "Esquema de Armadura Antiga Refrescante 1"
+        }
+      },
+      "ITEM_NAME_Blueprint_AncientArmorHeat_3": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_AncientArmorHeat_3_TextData",
+          "SourceString": "Esquema de Armadura Antiga Refrescante 2",
+          "LocalizedString": "Esquema de Armadura Antiga Refrescante 2"
+        }
+      },
+      "ITEM_NAME_Blueprint_AncientArmorHeat_4": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_AncientArmorHeat_4_TextData",
+          "SourceString": "Esquema de Armadura Antiga Refrescante 3",
+          "LocalizedString": "Esquema de Armadura Antiga Refrescante 3"
+        }
+      },
+      "ITEM_NAME_Blueprint_AncientArmorHeat_5": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_AncientArmorHeat_5_TextData",
+          "SourceString": "Esquema de Armadura Antiga Refrescante 4",
+          "LocalizedString": "Esquema de Armadura Antiga Refrescante 4"
+        }
+      },
+      "ITEM_NAME_Blueprint_AncientArmorCold_2": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_AncientArmorCold_2_TextData",
+          "SourceString": "Esquema de Armadura Antiga Acalentadora 1",
+          "LocalizedString": "Esquema de Armadura Antiga Acalentadora 1"
+        }
+      },
+      "ITEM_NAME_Blueprint_AncientArmorCold_3": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_AncientArmorCold_3_TextData",
+          "SourceString": "Esquema de Armadura Antiga Acalentadora 2",
+          "LocalizedString": "Esquema de Armadura Antiga Acalentadora 2"
+        }
+      },
+      "ITEM_NAME_Blueprint_AncientArmorCold_4": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_AncientArmorCold_4_TextData",
+          "SourceString": "Esquema de Armadura Antiga Acalentadora 3",
+          "LocalizedString": "Esquema de Armadura Antiga Acalentadora 3"
+        }
+      },
+      "ITEM_NAME_Blueprint_AncientArmorCold_5": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_AncientArmorCold_5_TextData",
+          "SourceString": "Esquema de Armadura Antiga Acalentadora 4",
+          "LocalizedString": "Esquema de Armadura Antiga Acalentadora 4"
+        }
+      },
+      "ITEM_NAME_Blueprint_AncientArmorWeight_2": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_AncientArmorWeight_2_TextData",
+          "SourceString": "Esquema de Armadura Antiga Leve 1",
+          "LocalizedString": "Esquema de Armadura Antiga Leve 1"
+        }
+      },
+      "ITEM_NAME_Blueprint_AncientArmorWeight_3": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_AncientArmorWeight_3_TextData",
+          "SourceString": "Esquema de Armadura Antiga Leve 2",
+          "LocalizedString": "Esquema de Armadura Antiga Leve 2"
+        }
+      },
+      "ITEM_NAME_Blueprint_AncientArmorWeight_4": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_AncientArmorWeight_4_TextData",
+          "SourceString": "Esquema de Armadura Antiga Leve 3",
+          "LocalizedString": "Esquema de Armadura Antiga Leve 3"
+        }
+      },
+      "ITEM_NAME_Blueprint_AncientArmorWeight_5": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_AncientArmorWeight_5_TextData",
+          "SourceString": "Esquema de Armadura Antiga Leve 4",
+          "LocalizedString": "Esquema de Armadura Antiga Leve 4"
+        }
+      },
+      "ITEM_NAME_PalSphere_Ancient_1": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_PalSphere_Ancient_1_TextData",
+          "SourceString": "Esfera Soralítica",
+          "LocalizedString": "Esfera Soralítica"
+        }
+      },
+      "ITEM_NAME_PalSphere_Ancient_2": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_PalSphere_Ancient_2_TextData",
+          "SourceString": "Esfera Antiga",
+          "LocalizedString": "Esfera Antiga"
+        }
+      },
+      "ITEM_NAME_WhaleWhistleFragment_01": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_WhaleWhistleFragment_01_TextData",
+          "SourceString": "Fragmento das Ondas",
+          "LocalizedString": "Fragmento das Ondas"
+        }
+      },
+      "ITEM_NAME_WhaleWhistleFragment_02": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_WhaleWhistleFragment_02_TextData",
+          "SourceString": "Fragmento do Silêncio",
+          "LocalizedString": "Fragmento do Silêncio"
+        }
+      },
+      "ITEM_NAME_WhaleWhistleFragment_03": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_WhaleWhistleFragment_03_TextData",
+          "SourceString": "Fragmento da Espuma",
+          "LocalizedString": "Fragmento da Espuma"
+        }
+      },
+      "ITEM_NAME_WhaleWhistleFragment_04": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_WhaleWhistleFragment_04_TextData",
+          "SourceString": "Fragmento da Maresia",
+          "LocalizedString": "Fragmento da Maresia"
+        }
+      },
+      "ITEM_NAME_WhaleWhistle": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_WhaleWhistle_TextData",
+          "SourceString": "Flauta Ecoante",
+          "LocalizedString": "Flauta Ecoante"
+        }
+      },
+      "ITEM_NAME_Relic_12": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Relic_12_TextData",
+          "SourceString": "Estátua de Mimog",
+          "LocalizedString": "Estátua de Mimog"
+        }
+      },
+      "ITEM_NAME_WingGlider": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_WingGlider_TextData",
+          "SourceString": "Mochila Alada",
+          "LocalizedString": "Mochila Alada"
+        }
+      },
+      "ITEM_NAME_Wood_Fine": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Wood_Fine_TextData",
+          "SourceString": "Madeira Dura",
+          "LocalizedString": "Madeira Dura"
+        }
+      },
+      "ITEM_NAME_Wood_WorldTree": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Wood_WorldTree_TextData",
+          "SourceString": "Madeira Milagrosa",
+          "LocalizedString": "Madeira Milagrosa"
+        }
+      },
+      "ITEM_NAME_Processed_Wood": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Processed_Wood_TextData",
+          "SourceString": "Tábua de Madeira",
+          "LocalizedString": "Tábua de Madeira"
+        }
+      },
+      "ITEM_NAME_HighGrade_Processed_Wood": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_HighGrade_Processed_Wood_TextData",
+          "SourceString": "Tábua de Madeira Requintada",
+          "LocalizedString": "Tábua de Madeira Requintada"
+        }
+      },
+      "ITEM_NAME_Premium_Processed_Wood": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Premium_Processed_Wood_TextData",
+          "SourceString": "Tábua de Madeira Milagrosa",
+          "LocalizedString": "Tábua de Madeira Milagrosa"
+        }
+      },
+      "ITEM_NAME_PalAwakening_Water": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_PalAwakening_Water_TextData",
+          "SourceString": "Cristal do Despertar da Água",
+          "LocalizedString": "Cristal do Despertar da Água"
+        }
+      },
+      "ITEM_NAME_PalAwakening_Electric": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_PalAwakening_Electric_TextData",
+          "SourceString": "Cristal do Despertar Elétrico",
+          "LocalizedString": "Cristal do Despertar Elétrico"
+        }
+      },
+      "ITEM_NAME_PalAwakening_Ground": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_PalAwakening_Ground_TextData",
+          "SourceString": "Cristal do Despertar da Terra",
+          "LocalizedString": "Cristal do Despertar da Terra"
+        }
+      },
+      "ITEM_NAME_PalAwakening_Grass": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_PalAwakening_Grass_TextData",
+          "SourceString": "Cristal do Despertar da Grama",
+          "LocalizedString": "Cristal do Despertar da Grama"
+        }
+      },
+      "ITEM_NAME_PalAwakening_Fire": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_PalAwakening_Fire_TextData",
+          "SourceString": "Cristal do Despertar do Fogo",
+          "LocalizedString": "Cristal do Despertar do Fogo"
+        }
+      },
+      "ITEM_NAME_PalAwakening_Ice": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_PalAwakening_Ice_TextData",
+          "SourceString": "Cristal do Despertar do Gelo",
+          "LocalizedString": "Cristal do Despertar do Gelo"
+        }
+      },
+      "ITEM_NAME_PalAwakening_Dragon": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_PalAwakening_Dragon_TextData",
+          "SourceString": "Cristal do Despertar Dracônico",
+          "LocalizedString": "Cristal do Despertar Dracônico"
+        }
+      },
+      "ITEM_NAME_PalAwakening_Dark": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_PalAwakening_Dark_TextData",
+          "SourceString": "Cristal do Despertar da Escuridão",
+          "LocalizedString": "Cristal do Despertar da Escuridão"
+        }
+      },
+      "ITEM_NAME_PalAwakening_Neutral": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_PalAwakening_Neutral_TextData",
+          "SourceString": "Cristal do Despertar Não Elemental",
+          "LocalizedString": "Cristal do Despertar Não Elemental"
+        }
+      },
+      "ITEM_NAME_PalAwakening_Material_Water": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_PalAwakening_Material_Water_TextData",
+          "SourceString": "Fulgorita da Água",
+          "LocalizedString": "Fulgorita da Água"
+        }
+      },
+      "ITEM_NAME_PalAwakening_Material_Electric": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_PalAwakening_Material_Electric_TextData",
+          "SourceString": "Fulgorita do Raio",
+          "LocalizedString": "Fulgorita do Raio"
+        }
+      },
+      "ITEM_NAME_PalAwakening_Material_Ground": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_PalAwakening_Material_Ground_TextData",
+          "SourceString": "Fulgorita da Terra",
+          "LocalizedString": "Fulgorita da Terra"
+        }
+      },
+      "ITEM_NAME_PalAwakening_Material_Grass": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_PalAwakening_Material_Grass_TextData",
+          "SourceString": "Fulgorita da Grama",
+          "LocalizedString": "Fulgorita da Grama"
+        }
+      },
+      "ITEM_NAME_PalAwakening_Material_Fire": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_PalAwakening_Material_Fire_TextData",
+          "SourceString": "Fulgorita do Fogo",
+          "LocalizedString": "Fulgorita do Fogo"
+        }
+      },
+      "ITEM_NAME_PalAwakening_Material_Ice": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_PalAwakening_Material_Ice_TextData",
+          "SourceString": "Fulgorita do Gelo",
+          "LocalizedString": "Fulgorita do Gelo"
+        }
+      },
+      "ITEM_NAME_PalAwakening_Material_Dragon": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_PalAwakening_Material_Dragon_TextData",
+          "SourceString": "Fulgorita do Dragão",
+          "LocalizedString": "Fulgorita do Dragão"
+        }
+      },
+      "ITEM_NAME_PalAwakening_Material_Dark": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_PalAwakening_Material_Dark_TextData",
+          "SourceString": "Fulgorita da Escuridão",
+          "LocalizedString": "Fulgorita da Escuridão"
+        }
+      },
+      "ITEM_NAME_PalAwakening_Material_Neutral": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_PalAwakening_Material_Neutral_TextData",
+          "SourceString": "Fulgorita Não Elemental",
+          "LocalizedString": "Fulgorita Não Elemental"
+        }
+      },
+      "ITEM_NAME_WingGlider_Fuel": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_WingGlider_Fuel_TextData",
+          "SourceString": "Célula Alada",
+          "LocalizedString": "Célula Alada"
+        }
+      },
+      "ITEM_NAME_UniqueMaterial_FlowerPrince": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_UniqueMaterial_FlowerPrince_TextData",
+          "SourceString": "Membrana Miásmica",
+          "LocalizedString": "Membrana Miásmica"
+        }
+      },
+      "ITEM_NAME_UniqueMaterial_Mothman": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_UniqueMaterial_Mothman_TextData",
+          "SourceString": "Fibra Antiexplosão",
+          "LocalizedString": "Fibra Antiexplosão"
+        }
+      },
+      "ITEM_NAME_Accessory_ExplosionResist": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Accessory_ExplosionResist_TextData",
+          "SourceString": "Roupa de Baixo Antiexplosão",
+          "LocalizedString": "Roupa de Baixo Antiexplosão"
+        }
+      },
+      "ITEM_NAME_BossDefeatReward_FlowerPrince": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_BossDefeatReward_FlowerPrince_TextData",
+          "SourceString": "Pétala de <characterName id=|FlowerPrince|/>",
+          "LocalizedString": "Pétala de <characterName id=|FlowerPrince|/>"
+        }
+      },
+      "ITEM_NAME_BossDefeatReward_Mothman": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_BossDefeatReward_Mothman_TextData",
+          "SourceString": "Asa de <characterName id=|Mothman|/>",
+          "LocalizedString": "Asa de <characterName id=|Mothman|/>"
+        }
+      },
+      "ITEM_NAME_BossDefeatReward_BossRush": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_BossDefeatReward_BossRush_TextData",
+          "SourceString": "Essência Impura de Pal Modificado",
+          "LocalizedString": "Essência Impura de Pal Modificado"
+        }
+      },
+      "ITEM_NAME_SkillCard_WindBurst": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_SkillCard_WindBurst_TextData",
+          "SourceString": "Fruto de Técnica de Grama: Rajada de Vento",
+          "LocalizedString": "Fruto de Técnica de Grama: Rajada de Vento"
+        }
+      },
+      "ITEM_NAME_BronzeSword": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_BronzeSword_TextData",
+          "SourceString": "Espada Primitiva",
+          "LocalizedString": "Espada Primitiva"
+        }
+      },
+      "ITEM_NAME_Bat3": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Bat3_TextData",
+          "SourceString": "Bastão de Metal",
+          "LocalizedString": "Bastão de Metal"
+        }
+      },
+      "ITEM_NAME_Spear_ForestBoss2": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Spear_ForestBoss2_TextData",
+          "SourceString": "Lança da Lily Fortalecida",
+          "LocalizedString": "Lança da Lily Fortalecida"
+        }
+      },
+      "ITEM_NAME_Blueprint_Bat3_2": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_Bat3_2_TextData",
+          "SourceString": "Esquema de Bastão de Metal 1",
+          "LocalizedString": "Esquema de Bastão de Metal 1"
+        }
+      },
+      "ITEM_NAME_Blueprint_Bat3_3": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_Bat3_3_TextData",
+          "SourceString": "Esquema de Bastão de Metal 2",
+          "LocalizedString": "Esquema de Bastão de Metal 2"
+        }
+      },
+      "ITEM_NAME_Blueprint_Bat3_4": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_Bat3_4_TextData",
+          "SourceString": "Esquema de Bastão de Metal 3",
+          "LocalizedString": "Esquema de Bastão de Metal 3"
+        }
+      },
+      "ITEM_NAME_Blueprint_Bat3_5": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_Bat3_5_TextData",
+          "SourceString": "Esquema de Bastão de Metal 4",
+          "LocalizedString": "Esquema de Bastão de Metal 4"
+        }
+      },
+      "ITEM_NAME_Blueprint_Spear_ForestBoss2_5": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_Spear_ForestBoss2_5_TextData",
+          "SourceString": "Esquema da Lança da Lily Fortalecida 4",
+          "LocalizedString": "Esquema da Lança da Lily Fortalecida 4"
+        }
+      },
+      "ITEM_NAME_Blueprint_Accessory_HP_1_2": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_Accessory_HP_1_2_TextData",
+          "SourceString": "Esquema de Pingente da Vida",
+          "LocalizedString": "Esquema de Pingente da Vida"
+        }
+      },
+      "ITEM_NAME_Blueprint_Accessory_AT_1_2": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_Accessory_AT_1_2_TextData",
+          "SourceString": "Esquema de Pingente de Ataque",
+          "LocalizedString": "Esquema de Pingente de Ataque"
+        }
+      },
+      "ITEM_NAME_Blueprint_Accessory_defense_1_2": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_Accessory_defense_1_2_TextData",
+          "SourceString": "Esquema de Pingente de Defesa",
+          "LocalizedString": "Esquema de Pingente de Defesa"
+        }
+      },
+      "ITEM_NAME_Blueprint_Accessory_WorkSpeed_1_2": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_Accessory_WorkSpeed_1_2_TextData",
+          "SourceString": "Esquema de Pingente da Diligência",
+          "LocalizedString": "Esquema de Pingente da Diligência"
+        }
+      },
+      "ITEM_NAME_Blueprint_Accessory_HeatResist_1_2": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_Accessory_HeatResist_1_2_TextData",
+          "SourceString": "Esquema de Roupa de Baixo Refrescante",
+          "LocalizedString": "Esquema de Roupa de Baixo Refrescante"
+        }
+      },
+      "ITEM_NAME_Blueprint_Accessory_CoolResist_1_2": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_Accessory_CoolResist_1_2_TextData",
+          "SourceString": "Esquema de Roupa de Baixo Quente",
+          "LocalizedString": "Esquema de Roupa de Baixo Quente"
+        }
+      },
+      "ITEM_NAME_Blueprint_Accessory_NormalResist_1_2": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_Accessory_NormalResist_1_2_TextData",
+          "SourceString": "Esquema de Anel de Selo Não Elemental",
+          "LocalizedString": "Esquema de Anel de Selo Não Elemental"
+        }
+      },
+      "ITEM_NAME_Blueprint_Accessory_FireResist_1_2": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_Accessory_FireResist_1_2_TextData",
+          "SourceString": "Esquema de Anel de Selo de Fogo",
+          "LocalizedString": "Esquema de Anel de Selo de Fogo"
+        }
+      },
+      "ITEM_NAME_Blueprint_Accessory_AquaResist_1_2": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_Accessory_AquaResist_1_2_TextData",
+          "SourceString": "Esquema de Anel de Selo de Água",
+          "LocalizedString": "Esquema de Anel de Selo de Água"
+        }
+      },
+      "ITEM_NAME_Blueprint_Accessory_ThunderResist_1_2": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_Accessory_ThunderResist_1_2_TextData",
+          "SourceString": "Esquema de Anel de Selo de Raio",
+          "LocalizedString": "Esquema de Anel de Selo de Raio"
+        }
+      },
+      "ITEM_NAME_Blueprint_Accessory_LeafResist_1_2": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_Accessory_LeafResist_1_2_TextData",
+          "SourceString": "Esquema de Anel de Selo de Grama",
+          "LocalizedString": "Esquema de Anel de Selo de Grama"
+        }
+      },
+      "ITEM_NAME_Blueprint_Accessory_IceResist_1_2": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_Accessory_IceResist_1_2_TextData",
+          "SourceString": "Esquema de Anel de Selo de Gelo",
+          "LocalizedString": "Esquema de Anel de Selo de Gelo"
+        }
+      },
+      "ITEM_NAME_Blueprint_Accessory_EarthResist_1_2": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_Accessory_EarthResist_1_2_TextData",
+          "SourceString": "Esquema de Anel de Selo de Terra",
+          "LocalizedString": "Esquema de Anel de Selo de Terra"
+        }
+      },
+      "ITEM_NAME_Blueprint_Accessory_DarkResist_1_2": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_Accessory_DarkResist_1_2_TextData",
+          "SourceString": "Esquema de Anel de Selo de Escuridão",
+          "LocalizedString": "Esquema de Anel de Selo de Escuridão"
+        }
+      },
+      "ITEM_NAME_Blueprint_Accessory_DragonResist_1_2": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_Accessory_DragonResist_1_2_TextData",
+          "SourceString": "Esquema de Anel de Selo de Dragão",
+          "LocalizedString": "Esquema de Anel de Selo de Dragão"
+        }
+      },
+      "ITEM_NAME_Blueprint_Accessory_HeatColdResist_1_2": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_Accessory_HeatColdResist_1_2_TextData",
+          "SourceString": "Esquema de Roupa de Baixo Quente e Refrescante",
+          "LocalizedString": "Esquema de Roupa de Baixo Quente e Refrescante"
+        }
+      },
+      "ITEM_NAME_Blueprint_Accessory_MaxWeightUp_01_2": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_Accessory_MaxWeightUp_01_2_TextData",
+          "SourceString": "Esquema de Anel de Transportador",
+          "LocalizedString": "Esquema de Anel de Transportador"
+        }
+      },
+      "ITEM_NAME_Blueprint_Otomo_ElementBoost_Normal_1_2": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_Otomo_ElementBoost_Normal_1_2_TextData",
+          "SourceString": "Esquema de Apito do Apoio Não Elemental",
+          "LocalizedString": "Esquema de Apito do Apoio Não Elemental"
+        }
+      },
+      "ITEM_NAME_Blueprint_Otomo_ElementBoost_Fire_1_2": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_Otomo_ElementBoost_Fire_1_2_TextData",
+          "SourceString": "Esquema de Apito do Apoio de Fogo",
+          "LocalizedString": "Esquema de Apito do Apoio de Fogo"
+        }
+      },
+      "ITEM_NAME_Blueprint_Otomo_ElementBoost_Water_1_2": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_Otomo_ElementBoost_Water_1_2_TextData",
+          "SourceString": "Esquema de Apito do Apoio de Água",
+          "LocalizedString": "Esquema de Apito do Apoio de Água"
+        }
+      },
+      "ITEM_NAME_Blueprint_Otomo_ElementBoost_Electricity_1_2": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_Otomo_ElementBoost_Electricity_1_2_TextData",
+          "SourceString": "Esquema de Apito do Apoio Elétrico",
+          "LocalizedString": "Esquema de Apito do Apoio Elétrico"
+        }
+      },
+      "ITEM_NAME_Blueprint_Otomo_ElementBoost_Leaf_1_2": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_Otomo_ElementBoost_Leaf_1_2_TextData",
+          "SourceString": "Esquema de Apito do Apoio de Grama",
+          "LocalizedString": "Esquema de Apito do Apoio de Grama"
+        }
+      },
+      "ITEM_NAME_Blueprint_Otomo_ElementBoost_Ice_1_2": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_Otomo_ElementBoost_Ice_1_2_TextData",
+          "SourceString": "Esquema de Apito do Apoio de Gelo",
+          "LocalizedString": "Esquema de Apito do Apoio de Gelo"
+        }
+      },
+      "ITEM_NAME_Blueprint_Otomo_ElementBoost_Earth_1_2": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_Otomo_ElementBoost_Earth_1_2_TextData",
+          "SourceString": "Esquema de Apito do Apoio de Terra",
+          "LocalizedString": "Esquema de Apito do Apoio de Terra"
+        }
+      },
+      "ITEM_NAME_Blueprint_Otomo_ElementBoost_Dark_1_2": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_Otomo_ElementBoost_Dark_1_2_TextData",
+          "SourceString": "Esquema de Apito do Apoio de Escuridão",
+          "LocalizedString": "Esquema de Apito do Apoio de Escuridão"
+        }
+      },
+      "ITEM_NAME_Blueprint_Otomo_ElementBoost_Dragon_1_2": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_Otomo_ElementBoost_Dragon_1_2_TextData",
+          "SourceString": "Esquema de Apito do Apoio Dracônico",
+          "LocalizedString": "Esquema de Apito do Apoio Dracônico"
+        }
+      },
+      "ITEM_NAME_Blueprint_Otomo_Attack_up1_2": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_Otomo_Attack_up1_2_TextData",
+          "SourceString": "Esquema de Apito do Apoio de Ataque",
+          "LocalizedString": "Esquema de Apito do Apoio de Ataque"
+        }
+      },
+      "ITEM_NAME_Blueprint_Otomo_Defense_up1_2": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_Otomo_Defense_up1_2_TextData",
+          "SourceString": "Esquema de Apito do Apoio de Defesa",
+          "LocalizedString": "Esquema de Apito do Apoio de Defesa"
+        }
+      },
+      "ITEM_NAME_Blueprint_Otomo_PalExp_Increase_1_2": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_Otomo_PalExp_Increase_1_2_TextData",
+          "SourceString": "Esquema de Sino de Promoção de Crescimento",
+          "LocalizedString": "Esquema de Sino de Promoção de Crescimento"
+        }
+      },
+      "ITEM_NAME_AIcore": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_AIcore_TextData",
+          "SourceString": "Núcleo de IA",
+          "LocalizedString": "Núcleo de IA"
+        }
+      },
+      "ITEM_NAME_Bio_Coolant": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Bio_Coolant_TextData",
+          "SourceString": "Material de Refrigeração Absoluta",
+          "LocalizedString": "Material de Refrigeração Absoluta"
+        }
+      },
+      "ITEM_NAME_Bio_Battery": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Bio_Battery_TextData",
+          "SourceString": "Biobateria",
+          "LocalizedString": "Biobateria"
+        }
+      },
+      "ITEM_NAME_Thermal_Core": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Thermal_Core_TextData",
+          "SourceString": "Núcleo Hipertérmico",
+          "LocalizedString": "Núcleo Hipertérmico"
+        }
+      },
+      "ITEM_NAME_Corrosive_Solvent": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Corrosive_Solvent_TextData",
+          "SourceString": "Corrosivo",
+          "LocalizedString": "Corrosivo"
+        }
+      },
+      "ITEM_NAME_Accessory_PPAT_1": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Accessory_PPAT_1_TextData",
+          "SourceString": "Emblema de Dogen",
+          "LocalizedString": "Emblema de Dogen"
+        }
+      },
+      "ITEM_NAME_Blueprint_Accessory_PPAT_1": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_Accessory_PPAT_1_TextData",
+          "SourceString": "Esquema de Emblema de Dogen",
+          "LocalizedString": "Esquema de Emblema de Dogen"
+        }
+      },
+      "ITEM_NAME_Accessory_PPDF_1": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Accessory_PPDF_1_TextData",
+          "SourceString": "Emblema de Silvegis",
+          "LocalizedString": "Emblema de Silvegis"
+        }
+      },
+      "ITEM_NAME_Blueprint_Accessory_PPDF_1": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_Accessory_PPDF_1_TextData",
+          "SourceString": "Esquema de Emblema de Silvegis",
+          "LocalizedString": "Esquema de Emblema de Silvegis"
+        }
+      },
+      "ITEM_NAME_Accessory_HCMW_1": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Accessory_HCMW_1_TextData",
+          "SourceString": "Amuleto de Comerciante Itinerante",
+          "LocalizedString": "Amuleto de Comerciante Itinerante"
+        }
+      },
+      "ITEM_NAME_Blueprint_Accessory_HCMW_1": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_Accessory_HCMW_1_TextData",
+          "SourceString": "Esquema de Amuleto de Comerciante Itinerante",
+          "LocalizedString": "Esquema de Amuleto de Comerciante Itinerante"
+        }
+      },
+      "ITEM_NAME_Accessory_HCHP_1": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Accessory_HCHP_1_TextData",
+          "SourceString": "Amuleto da Equipe de Reconhecimento",
+          "LocalizedString": "Amuleto da Equipe de Reconhecimento"
+        }
+      },
+      "ITEM_NAME_Blueprint_Accessory_HCHP_1": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_Accessory_HCHP_1_TextData",
+          "SourceString": "Esquema de Amuleto da Equipe de Reconhecimento",
+          "LocalizedString": "Esquema de Amuleto da Equipe de Reconhecimento"
+        }
+      },
+      "ITEM_NAME_Accessory_DFHP_1": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Accessory_DFHP_1_TextData",
+          "SourceString": "Cinto de Warsect Terra",
+          "LocalizedString": "Cinto de Warsect Terra"
+        }
+      },
+      "ITEM_NAME_Blueprint_Accessory_DFHP_1": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_Accessory_DFHP_1_TextData",
+          "SourceString": "Esquema de Cinto de Warsect Terra",
+          "LocalizedString": "Esquema de Cinto de Warsect Terra"
+        }
+      },
+      "ITEM_NAME_Accessory_WKMC_1": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Accessory_WKMC_1_TextData",
+          "SourceString": "Cinto de Ferramentas dos Habitantes da Ilha",
+          "LocalizedString": "Cinto de Ferramentas dos Habitantes da Ilha"
+        }
+      },
+      "ITEM_NAME_Blueprint_Accessory_WKMC_1": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_Accessory_WKMC_1_TextData",
+          "SourceString": "Esquema de Cinto de Ferramentas dos Habitantes da Ilha",
+          "LocalizedString": "Esquema de Cinto de Ferramentas dos Habitantes da Ilha"
+        }
+      },
+      "ITEM_NAME_Otomo_ATNormal_ElementBoost_1": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Otomo_ATNormal_ElementBoost_1_TextData",
+          "SourceString": "Bastão de Comando da Ascensão",
+          "LocalizedString": "Bastão de Comando da Ascensão"
+        }
+      },
+      "ITEM_NAME_Blueprint_Otomo_ATNormal_ElementBoost_1": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_Otomo_ATNormal_ElementBoost_1_TextData",
+          "SourceString": "Esquema de Bastão de Comando da Ascensão",
+          "LocalizedString": "Esquema de Bastão de Comando da Ascensão"
+        }
+      },
+      "ITEM_NAME_Otomo_ATFire_ElementBoost_1": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Otomo_ATFire_ElementBoost_1_TextData",
+          "SourceString": "Bastão de Comando do Regente do Fogo",
+          "LocalizedString": "Bastão de Comando do Regente do Fogo"
+        }
+      },
+      "ITEM_NAME_Blueprint_Otomo_ATFire_ElementBoost_1": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_Otomo_ATFire_ElementBoost_1_TextData",
+          "SourceString": "Esquema de Bastão de Comando do Regente do Fogo",
+          "LocalizedString": "Esquema de Bastão de Comando do Regente do Fogo"
+        }
+      },
+      "ITEM_NAME_Otomo_ATWater_ElementBoost_1": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Otomo_ATWater_ElementBoost_1_TextData",
+          "SourceString": "Bastão de Comando da Realeza Marinha",
+          "LocalizedString": "Bastão de Comando da Realeza Marinha"
+        }
+      },
+      "ITEM_NAME_Blueprint_Otomo_ATWater_ElementBoost_1": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_Otomo_ATWater_ElementBoost_1_TextData",
+          "SourceString": "Esquema de Bastão de Comando da Realeza Marinha",
+          "LocalizedString": "Esquema de Bastão de Comando da Realeza Marinha"
+        }
+      },
+      "ITEM_NAME_Otomo_ATElectricity_ElementBoost_1": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Otomo_ATElectricity_ElementBoost_1_TextData",
+          "SourceString": "Bastão de Comando do Regente dos Raios",
+          "LocalizedString": "Bastão de Comando do Regente dos Raios"
+        }
+      },
+      "ITEM_NAME_Blueprint_Otomo_ATElectricity_ElementBoost_1": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_Otomo_ATElectricity_ElementBoost_1_TextData",
+          "SourceString": "Esquema de Bastão de Comando do Regente dos Raios",
+          "LocalizedString": "Esquema de Bastão de Comando do Regente dos Raios"
+        }
+      },
+      "ITEM_NAME_Otomo_ATLeaf_ElementBoost_1": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Otomo_ATLeaf_ElementBoost_1_TextData",
+          "SourceString": "Bastão de Comando do Monarca dos Espíritos",
+          "LocalizedString": "Bastão de Comando do Monarca dos Espíritos"
+        }
+      },
+      "ITEM_NAME_Blueprint_Otomo_ATLeaf_ElementBoost_1": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_Otomo_ATLeaf_ElementBoost_1_TextData",
+          "SourceString": "Esquema de Bastão de Comando do Monarca dos Espíritos",
+          "LocalizedString": "Esquema de Bastão de Comando do Monarca dos Espíritos"
+        }
+      },
+      "ITEM_NAME_Otomo_ATIce_ElementBoost_1": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Otomo_ATIce_ElementBoost_1_TextData",
+          "SourceString": "Bastão de Comando do Regente do Gelo",
+          "LocalizedString": "Bastão de Comando do Regente do Gelo"
+        }
+      },
+      "ITEM_NAME_Blueprint_Otomo_ATIce_ElementBoost_1": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_Otomo_ATIce_ElementBoost_1_TextData",
+          "SourceString": "Esquema de Bastão de Comando do Regente do Gelo",
+          "LocalizedString": "Esquema de Bastão de Comando do Regente do Gelo"
+        }
+      },
+      "ITEM_NAME_Otomo_ATEarth_ElementBoost_1": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Otomo_ATEarth_ElementBoost_1_TextData",
+          "SourceString": "Bastão de Comando do Regente da Terra",
+          "LocalizedString": "Bastão de Comando do Regente da Terra"
+        }
+      },
+      "ITEM_NAME_Blueprint_Otomo_ATEarth_ElementBoost_1": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_Otomo_ATEarth_ElementBoost_1_TextData",
+          "SourceString": "Esquema de Bastão de Comando do Regente da Terra",
+          "LocalizedString": "Esquema de Bastão de Comando do Regente da Terra"
+        }
+      },
+      "ITEM_NAME_Otomo_ATDark_ElementBoost_1": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Otomo_ATDark_ElementBoost_1_TextData",
+          "SourceString": "Bastão de Comando do Monarca do Breu",
+          "LocalizedString": "Bastão de Comando do Monarca do Breu"
+        }
+      },
+      "ITEM_NAME_Blueprint_Otomo_ATDark_ElementBoost_1": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_Otomo_ATDark_ElementBoost_1_TextData",
+          "SourceString": "Esquema de Bastão de Comando do Monarca do Breu",
+          "LocalizedString": "Esquema de Bastão de Comando do Monarca do Breu"
+        }
+      },
+      "ITEM_NAME_Otomo_ATDragon_ElementBoost_1": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Otomo_ATDragon_ElementBoost_1_TextData",
+          "SourceString": "Bastão de Comando do Dragão Divino",
+          "LocalizedString": "Bastão de Comando do Dragão Divino"
+        }
+      },
+      "ITEM_NAME_Blueprint_Otomo_ATDragon_ElementBoost_1": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_Otomo_ATDragon_ElementBoost_1_TextData",
+          "SourceString": "Esquema de Bastão de Comando do Dragão Divino",
+          "LocalizedString": "Esquema de Bastão de Comando do Dragão Divino"
+        }
+      },
+      "ITEM_NAME_Accessory_NonkChecker_1": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Accessory_NonkChecker_1_TextData",
+          "SourceString": "Óculos de Domador",
+          "LocalizedString": "Óculos de Domador"
+        }
+      },
+      "ITEM_NAME_Blueprint_Accessory_NonkChecker_1": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_Accessory_NonkChecker_1_TextData",
+          "SourceString": "Esquema de Óculos de Domador",
+          "LocalizedString": "Esquema de Óculos de Domador"
+        }
+      },
+      "ITEM_NAME_Otomo_DFNormal_ElementBoost_1": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Otomo_DFNormal_ElementBoost_1_TextData",
+          "SourceString": "Proteção de Hartalis",
+          "LocalizedString": "Proteção de Hartalis"
+        }
+      },
+      "ITEM_NAME_Blueprint_Otomo_DFNormal_ElementBoost_1": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_Otomo_DFNormal_ElementBoost_1_TextData",
+          "SourceString": "Esquema de Proteção de Hartalis",
+          "LocalizedString": "Esquema de Proteção de Hartalis"
+        }
+      },
+      "ITEM_NAME_Otomo_DFFire_ElementBoost_1": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Otomo_DFFire_ElementBoost_1_TextData",
+          "SourceString": "Proteção de Blazamut",
+          "LocalizedString": "Proteção de Blazamut"
+        }
+      },
+      "ITEM_NAME_Blueprint_Otomo_DFFire_ElementBoost_1": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_Otomo_DFFire_ElementBoost_1_TextData",
+          "SourceString": "Esquema de Proteção de Blazamut",
+          "LocalizedString": "Esquema de Proteção de Blazamut"
+        }
+      },
+      "ITEM_NAME_Otomo_DFWater_ElementBoost_1": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Otomo_DFWater_ElementBoost_1_TextData",
+          "SourceString": "Proteção de Neptilius",
+          "LocalizedString": "Proteção de Neptilius"
+        }
+      },
+      "ITEM_NAME_Blueprint_Otomo_DFWater_ElementBoost_1": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_Otomo_DFWater_ElementBoost_1_TextData",
+          "SourceString": "Esquema de Proteção de Neptilius",
+          "LocalizedString": "Esquema de Proteção de Neptilius"
+        }
+      },
+      "ITEM_NAME_Otomo_DFElectricity_ElementBoost_1": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Otomo_DFElectricity_ElementBoost_1_TextData",
+          "SourceString": "Proteção de Orserk",
+          "LocalizedString": "Proteção de Orserk"
+        }
+      },
+      "ITEM_NAME_Blueprint_Otomo_DFElectricity_ElementBoost_1": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_Otomo_DFElectricity_ElementBoost_1_TextData",
+          "SourceString": "Esquema de Proteção de Orserk",
+          "LocalizedString": "Esquema de Proteção de Orserk"
+        }
+      },
+      "ITEM_NAME_Otomo_DFLeaf_ElementBoost_1": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Otomo_DFLeaf_ElementBoost_1_TextData",
+          "SourceString": "Proteção de Lyleen",
+          "LocalizedString": "Proteção de Lyleen"
+        }
+      },
+      "ITEM_NAME_Blueprint_Otomo_DFLeaf_ElementBoost_1": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_Otomo_DFLeaf_ElementBoost_1_TextData",
+          "SourceString": "Esquema de Proteção de Lyleen",
+          "LocalizedString": "Esquema de Proteção de Lyleen"
+        }
+      },
+      "ITEM_NAME_Otomo_DFIce_ElementBoost_1": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Otomo_DFIce_ElementBoost_1_TextData",
+          "SourceString": "Proteção de Frostallion",
+          "LocalizedString": "Proteção de Frostallion"
+        }
+      },
+      "ITEM_NAME_Blueprint_Otomo_DFIce_ElementBoost_1": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_Otomo_DFIce_ElementBoost_1_TextData",
+          "SourceString": "Esquema de Proteção de Frostallion",
+          "LocalizedString": "Esquema de Proteção de Frostallion"
+        }
+      },
+      "ITEM_NAME_Otomo_DFEarth_ElementBoost_1": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Otomo_DFEarth_ElementBoost_1_TextData",
+          "SourceString": "Proteção de Anubis",
+          "LocalizedString": "Proteção de Anubis"
+        }
+      },
+      "ITEM_NAME_Blueprint_Otomo_DFEarth_ElementBoost_1": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_Otomo_DFEarth_ElementBoost_1_TextData",
+          "SourceString": "Esquema de Proteção de Anubis",
+          "LocalizedString": "Esquema de Proteção de Anubis"
+        }
+      },
+      "ITEM_NAME_Otomo_DFDark_ElementBoost_1": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Otomo_DFDark_ElementBoost_1_TextData",
+          "SourceString": "Proteção de Lyleen Noct",
+          "LocalizedString": "Proteção de Lyleen Noct"
+        }
+      },
+      "ITEM_NAME_Blueprint_Otomo_DFDark_ElementBoost_1": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_Otomo_DFDark_ElementBoost_1_TextData",
+          "SourceString": "Esquema de Proteção de Lyleen Noct",
+          "LocalizedString": "Esquema de Proteção de Lyleen Noct"
+        }
+      },
+      "ITEM_NAME_Accessory_JumpAir_1": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Accessory_JumpAir_1_TextData",
+          "SourceString": "Air Walker v1.0",
+          "LocalizedString": "Air Walker v1.0"
+        }
+      },
+      "ITEM_NAME_Blueprint_Accessory_JumpAir_1": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_Accessory_JumpAir_1_TextData",
+          "SourceString": "Esquema de Air Walker v1.0",
+          "LocalizedString": "Esquema de Air Walker v1.0"
+        }
+      },
+      "ITEM_NAME_Accessory_JumpAir_2": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Accessory_JumpAir_2_TextData",
+          "SourceString": "Air Walker v2.0",
+          "LocalizedString": "Air Walker v2.0"
+        }
+      },
+      "ITEM_NAME_Blueprint_Accessory_JumpAir_2": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_Accessory_JumpAir_2_TextData",
+          "SourceString": "Esquema de Air Walker v2.0",
+          "LocalizedString": "Esquema de Air Walker v2.0"
+        }
+      },
+      "ITEM_NAME_Accessory_SuperJumpAir_1": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Accessory_SuperJumpAir_1_TextData",
+          "SourceString": "Air Walker v3.0",
+          "LocalizedString": "Air Walker v3.0"
+        }
+      },
+      "ITEM_NAME_Blueprint_Accessory_SuperJumpAir_1": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_Accessory_SuperJumpAir_1_TextData",
+          "SourceString": "Esquema de Air Walker v3.0",
+          "LocalizedString": "Esquema de Air Walker v3.0"
+        }
+      },
+      "ITEM_NAME_Accessory_SuperJumpAir_2": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Accessory_SuperJumpAir_2_TextData",
+          "SourceString": "Air Walker EX",
+          "LocalizedString": "Air Walker EX"
+        }
+      },
+      "ITEM_NAME_Blueprint_Accessory_SuperJumpAir_2": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_Accessory_SuperJumpAir_2_TextData",
+          "SourceString": "Esquema de Air Walker EX",
+          "LocalizedString": "Esquema de Air Walker EX"
+        }
+      },
+      "ITEM_NAME_Accessory_HeatFire_1": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Accessory_HeatFire_1_TextData",
+          "SourceString": "Amuleto de Reptyro",
+          "LocalizedString": "Amuleto de Reptyro"
+        }
+      },
+      "ITEM_NAME_Blueprint_Accessory_HeatFire_1": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_Accessory_HeatFire_1_TextData",
+          "SourceString": "Esquema de Amuleto de Reptyro",
+          "LocalizedString": "Esquema de Amuleto de Reptyro"
+        }
+      },
+      "ITEM_NAME_Accessory_ColdIce_1": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Accessory_ColdIce_1_TextData",
+          "SourceString": "Amuleto de Wumpo",
+          "LocalizedString": "Amuleto de Wumpo"
+        }
+      },
+      "ITEM_NAME_Blueprint_Accessory_ColdIce_1": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_Accessory_ColdIce_1_TextData",
+          "SourceString": "Esquema de Amuleto de Wumpo",
+          "LocalizedString": "Esquema de Amuleto de Wumpo"
+        }
+      },
+      "ITEM_NAME_Accessory_Otomo_Fire_1": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Accessory_Otomo_Fire_1_TextData",
+          "SourceString": "Anel de Blazehowl",
+          "LocalizedString": "Anel de Blazehowl"
+        }
+      },
+      "ITEM_NAME_Blueprint_Accessory_Otomo_Fire_1": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_Accessory_Otomo_Fire_1_TextData",
+          "SourceString": "Esquema de Anel de Blazehowl",
+          "LocalizedString": "Esquema de Anel de Blazehowl"
+        }
+      },
+      "ITEM_NAME_Accessory_Otomo_Water_1": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Accessory_Otomo_Water_1_TextData",
+          "SourceString": "Anel de Faleris Aqua",
+          "LocalizedString": "Anel de Faleris Aqua"
+        }
+      },
+      "ITEM_NAME_Blueprint_Accessory_Otomo_Water_1": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_Accessory_Otomo_Water_1_TextData",
+          "SourceString": "Esquema de Anel de Faleris Aqua",
+          "LocalizedString": "Esquema de Anel de Faleris Aqua"
+        }
+      },
+      "ITEM_NAME_Accessory_Otomo_Electricity_1": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Accessory_Otomo_Electricity_1_TextData",
+          "SourceString": "Anel de Fenglope Lux",
+          "LocalizedString": "Anel de Fenglope Lux"
+        }
+      },
+      "ITEM_NAME_Blueprint_Accessory_Otomo_Electricity_1": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_Accessory_Otomo_Electricity_1_TextData",
+          "SourceString": "Esquema de Anel de Fenglope Lux",
+          "LocalizedString": "Esquema de Anel de Fenglope Lux"
+        }
+      },
+      "ITEM_NAME_Accessory_Otomo_Earth_1": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Accessory_Otomo_Earth_1_TextData",
+          "SourceString": "Anel de Menasting Terra",
+          "LocalizedString": "Anel de Menasting Terra"
+        }
+      },
+      "ITEM_NAME_Blueprint_Accessory_Otomo_Earth_1": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_Accessory_Otomo_Earth_1_TextData",
+          "SourceString": "Esquema de Anel de Menasting Terra",
+          "LocalizedString": "Esquema de Anel de Menasting Terra"
+        }
+      },
+      "ITEM_NAME_Accessory_Otomo_Leaf_1": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Accessory_Otomo_Leaf_1_TextData",
+          "SourceString": "Anel de Vaelet",
+          "LocalizedString": "Anel de Vaelet"
+        }
+      },
+      "ITEM_NAME_Blueprint_Accessory_Otomo_Leaf_1": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_Accessory_Otomo_Leaf_1_TextData",
+          "SourceString": "Esquema de Anel de Vaelet",
+          "LocalizedString": "Esquema de Anel de Vaelet"
+        }
+      },
+      "ITEM_NAME_Accessory_Otomo_Dark_1": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Accessory_Otomo_Dark_1_TextData",
+          "SourceString": "Anel de Katress",
+          "LocalizedString": "Anel de Katress"
+        }
+      },
+      "ITEM_NAME_Blueprint_Accessory_Otomo_Dark_1": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_Accessory_Otomo_Dark_1_TextData",
+          "SourceString": "Esquema de Anel de Katress",
+          "LocalizedString": "Esquema de Anel de Katress"
+        }
+      },
+      "ITEM_NAME_Accessory_Otomo_Dargon_1": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Accessory_Otomo_Dargon_1_TextData",
+          "SourceString": "Anel de Elphidran",
+          "LocalizedString": "Anel de Elphidran"
+        }
+      },
+      "ITEM_NAME_Blueprint_Accessory_Otomo_Dargon_1": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_Accessory_Otomo_Dargon_1_TextData",
+          "SourceString": "Esquema de Anel de Elphidran",
+          "LocalizedString": "Esquema de Anel de Elphidran"
+        }
+      },
+      "ITEM_NAME_Accessory_Otomo_Ice_1": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Accessory_Otomo_Ice_1_TextData",
+          "SourceString": "Anel de Cryolinx",
+          "LocalizedString": "Anel de Cryolinx"
+        }
+      },
+      "ITEM_NAME_Blueprint_Accessory_Otomo_Ice_1": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_Accessory_Otomo_Ice_1_TextData",
+          "SourceString": "Esquema de Anel de Cryolinx",
+          "LocalizedString": "Esquema de Anel de Cryolinx"
+        }
+      },
+      "ITEM_NAME_Accessory_Otomo_Fire_2": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Accessory_Otomo_Fire_2_TextData",
+          "SourceString": "Anel de Faleris",
+          "LocalizedString": "Anel de Faleris"
+        }
+      },
+      "ITEM_NAME_Blueprint_Accessory_Otomo_Fire_2": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_Accessory_Otomo_Fire_2_TextData",
+          "SourceString": "Esquema de Anel de Faleris",
+          "LocalizedString": "Esquema de Anel de Faleris"
+        }
+      },
+      "ITEM_NAME_Otomo_PalConfidence_Increase_1": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Otomo_PalConfidence_Increase_1_TextData",
+          "SourceString": "Anel da Confiança",
+          "LocalizedString": "Anel da Confiança"
+        }
+      },
+      "ITEM_NAME_Blueprint_Otomo_PalConfidence_Increase_1_fix": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_Otomo_PalConfidence_Increase_1_fix_TextData",
+          "SourceString": "Esquema de Anel da Confiança",
+          "LocalizedString": "Esquema de Anel da Confiança"
+        }
+      },
+      "ITEM_NAME_LaserMiningTool": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_LaserMiningTool_TextData",
+          "SourceString": "Cortador a Plasma Múltiplo",
+          "LocalizedString": "Cortador a Plasma Múltiplo"
+        }
+      },
+      "ITEM_NAME_SkillCard_BubbleShower": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_SkillCard_BubbleShower_TextData",
+          "SourceString": "Fruto de Técnica de Escuridão: Chuva de Veneno",
+          "LocalizedString": "Fruto de Técnica de Escuridão: Chuva de Veneno"
+        }
+      },
+      "ITEM_NAME_SkillCard_SeaGush": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_SkillCard_SeaGush_TextData",
+          "SourceString": "Fruto de Técnica de Água: Erupção de Colunas de Água",
+          "LocalizedString": "Fruto de Técnica de Água: Erupção de Colunas de Água"
+        }
+      },
+      "ITEM_NAME_PalEgg_MutationPal": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_PalEgg_MutationPal_TextData",
+          "SourceString": "en_text",
+          "LocalizedString": "en_text"
+        }
+      },
+      "ITEM_NAME_UnlockEquipmentSlot_Weapon_02": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_UnlockEquipmentSlot_Weapon_02_TextData",
+          "SourceString": "Suporte Adicional para Arma 2",
+          "LocalizedString": "Suporte Adicional para Arma 2"
+        }
+      },
+      "ITEM_NAME_HeadEquip048": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_HeadEquip048_TextData",
+          "SourceString": "Chapéu de Fantasia de Auri",
+          "LocalizedString": "Chapéu de Fantasia de Auri"
+        }
+      },
+      "ITEM_NAME_HeadEquip049": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_HeadEquip049_TextData",
+          "SourceString": "Chapéu de Fantasia de Zenara",
+          "LocalizedString": "Chapéu de Fantasia de Zenara"
+        }
+      },
+      "ITEM_NAME_HeadEquip050": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_HeadEquip050_TextData",
+          "SourceString": "Tiara de Herbil",
+          "LocalizedString": "Tiara de Herbil"
+        }
+      },
+      "ITEM_NAME_HeadEquip053": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_HeadEquip053_TextData",
+          "SourceString": "Chapéu de Jelliette",
+          "LocalizedString": "Chapéu de Jelliette"
+        }
+      },
+      "ITEM_NAME_Blueprint_WhaleWhistle": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_WhaleWhistle_TextData",
+          "SourceString": "Esquema Borrado",
+          "LocalizedString": "Esquema Borrado"
+        }
+      },
+      "ITEM_NAME_HeadEquip054": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_HeadEquip054_TextData",
+          "SourceString": "Chapéu de Turtacle",
+          "LocalizedString": "Chapéu de Turtacle"
+        }
+      },
+      "ITEM_NAME_Accessory_Avoid_1": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Accessory_Avoid_1_TextData",
+          "SourceString": "Anel da Ilusão",
+          "LocalizedString": "Anel da Ilusão"
+        }
+      },
+      "ITEM_NAME_Blueprint_Accessory_Avoid_1": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_Accessory_Avoid_1_TextData",
+          "SourceString": "Esquema de Anel da Ilusão",
+          "LocalizedString": "Esquema de Anel da Ilusão"
+        }
+      },
+      "ITEM_NAME_Meat_SwordCutlassFish": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Meat_SwordCutlassFish_TextData",
+          "SourceString": "Filé de Skutlass",
+          "LocalizedString": "Filé de Skutlass"
+        }
+      },
+      "ITEM_NAME_GrilledSwordCutlassFish": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_GrilledSwordCutlassFish_TextData",
+          "SourceString": "Skutlass Grelhado com Sal",
+          "LocalizedString": "Skutlass Grelhado com Sal"
+        }
+      },
+      "ITEM_NAME_OctopusGirl_Takoyaki2": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_OctopusGirl_Takoyaki2_TextData",
+          "SourceString": "Macarrão de Frutos do Mar",
+          "LocalizedString": "Macarrão de Frutos do Mar"
+        }
+      },
+      "ITEM_NAME_HeadEquip051": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_HeadEquip051_TextData",
+          "SourceString": "Tiara de Kingpaca",
+          "LocalizedString": "Tiara de Kingpaca"
+        }
+      },
+      "ITEM_NAME_HeadEquip052": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_HeadEquip052_TextData",
+          "SourceString": "Chapéu de Gloopie",
+          "LocalizedString": "Chapéu de Gloopie"
+        }
+      },
+      "ITEM_NAME_SkyBowArrow": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_SkyBowArrow_TextData",
+          "SourceString": "Flecha de Arco Mecânico",
+          "LocalizedString": "Flecha de Arco Mecânico"
+        }
+      },
+      "ITEM_NAME_SkySubmachineGunBullet": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_SkySubmachineGunBullet_TextData",
+          "SourceString": "Munição de Submetralhadora de Combate",
+          "LocalizedString": "Munição de Submetralhadora de Combate"
+        }
+      },
+      "ITEM_NAME_SkyShotgunBullet": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_SkyShotgunBullet_TextData",
+          "SourceString": "Cartucho de Espingarda-Protótipo",
+          "LocalizedString": "Cartucho de Espingarda-Protótipo"
+        }
+      },
+      "ITEM_NAME_SkyAssaultRifleBullet": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_SkyAssaultRifleBullet_TextData",
+          "SourceString": "Munição de Fuzil de Assalto Pesado",
+          "LocalizedString": "Munição de Fuzil de Assalto Pesado"
+        }
+      },
+      "ITEM_NAME_SkyGrenadeLauncherBullet": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_SkyGrenadeLauncherBullet_TextData",
+          "SourceString": "Carga de Lança-Granadas Tático",
+          "LocalizedString": "Carga de Lança-Granadas Tático"
+        }
+      },
+      "ITEM_NAME_Wood_Ancient": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Wood_Ancient_TextData",
+          "SourceString": "Casca de Árvore Antiga",
+          "LocalizedString": "Casca de Árvore Antiga"
+        }
+      },
+      "ITEM_NAME_Lava_Ancient": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Lava_Ancient_TextData",
+          "SourceString": "Rocha de Lava Antiga",
+          "LocalizedString": "Rocha de Lava Antiga"
+        }
+      },
+      "ITEM_NAME_BeastBone_Ancient": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_BeastBone_Ancient_TextData",
+          "SourceString": "Osso de Criatura Antiga",
+          "LocalizedString": "Osso de Criatura Antiga"
+        }
+      },
+      "ITEM_NAME_PalEgg_MutationPal_01": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_PalEgg_MutationPal_01_TextData",
+          "SourceString": "Ovo Mutante",
+          "LocalizedString": "Ovo Mutante"
+        }
+      },
+      "ITEM_NAME_PalEgg_MutationPal_02": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_PalEgg_MutationPal_02_TextData",
+          "SourceString": "Ovo Mutante",
+          "LocalizedString": "Ovo Mutante"
+        }
+      },
+      "ITEM_NAME_PalEgg_MutationPal_03": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_PalEgg_MutationPal_03_TextData",
+          "SourceString": "Ovo Imenso Mutante",
+          "LocalizedString": "Ovo Imenso Mutante"
+        }
+      },
+      "ITEM_NAME_PalEgg_MutationPal_04": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_PalEgg_MutationPal_04_TextData",
+          "SourceString": "Ovo Imenso Mutante",
+          "LocalizedString": "Ovo Imenso Mutante"
+        }
+      },
+      "ITEM_NAME_PalEgg_MutationPal_05": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_PalEgg_MutationPal_05_TextData",
+          "SourceString": "Ovo Colossal Mutante",
+          "LocalizedString": "Ovo Colossal Mutante"
+        }
+      },
+      "ITEM_NAME_PalEgg_WorldTree_01": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_PalEgg_WorldTree_01_TextData",
+          "SourceString": "Ovo Sinistro",
+          "LocalizedString": "Ovo Sinistro"
+        }
+      },
+      "ITEM_NAME_PalEgg_WorldTree_02": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_PalEgg_WorldTree_02_TextData",
+          "SourceString": "Ovo Sinistro",
+          "LocalizedString": "Ovo Sinistro"
+        }
+      },
+      "ITEM_NAME_PalEgg_WorldTree_03": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_PalEgg_WorldTree_03_TextData",
+          "SourceString": "Ovo Imenso Sinistro",
+          "LocalizedString": "Ovo Imenso Sinistro"
+        }
+      },
+      "ITEM_NAME_PalEgg_WorldTree_04": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_PalEgg_WorldTree_04_TextData",
+          "SourceString": "Ovo Imenso Sinistro",
+          "LocalizedString": "Ovo Imenso Sinistro"
+        }
+      },
+      "ITEM_NAME_PalEgg_WorldTree_05": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_PalEgg_WorldTree_05_TextData",
+          "SourceString": "Ovo Colossal Sinistro",
+          "LocalizedString": "Ovo Colossal Sinistro"
+        }
+      },
+      "ITEM_NAME_Cake02": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Cake02_TextData",
+          "SourceString": "Bolo de Cogumelos",
+          "LocalizedString": "Bolo de Cogumelos"
+        }
+      },
+      "ITEM_NAME_Cake03": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Cake03_TextData",
+          "SourceString": "Bolo de Verduras",
+          "LocalizedString": "Bolo de Verduras"
+        }
+      },
+      "ITEM_NAME_Cake04": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Cake04_TextData",
+          "SourceString": "Bolo de Verduras Extravagante",
+          "LocalizedString": "Bolo de Verduras Extravagante"
+        }
+      },
+      "ITEM_NAME_Cake05": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Cake05_TextData",
+          "SourceString": "Bolo Especial",
+          "LocalizedString": "Bolo Especial"
+        }
+      },
+      "ITEM_NAME_HeadEquip055": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_HeadEquip055_TextData",
+          "SourceString": "Chapéu de Croajiro",
+          "LocalizedString": "Chapéu de Croajiro"
+        }
+      },
+      "ITEM_NAME_HeadEquip056": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_HeadEquip056_TextData",
+          "SourceString": "Chapéu de Chikipi",
+          "LocalizedString": "Chapéu de Chikipi"
+        }
+      },
+      "ITEM_NAME_HeadEquip057": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_HeadEquip057_TextData",
+          "SourceString": "Chapéu de Dandilord",
+          "LocalizedString": "Chapéu de Dandilord"
+        }
+      },
+      "ITEM_NAME_HeadEquip058": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_HeadEquip058_TextData",
+          "SourceString": "Chapéu de Shroomer",
+          "LocalizedString": "Chapéu de Shroomer"
+        }
+      },
+      "ITEM_NAME_HeadEquip059": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_HeadEquip059_TextData",
+          "SourceString": "Adorno de Ghangler",
+          "LocalizedString": "Adorno de Ghangler"
+        }
+      },
+      "ITEM_NAME_HeadEquip060": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_HeadEquip060_TextData",
+          "SourceString": "Chapéu de Icelyn",
+          "LocalizedString": "Chapéu de Icelyn"
+        }
+      },
+      "ITEM_NAME_HeadEquip061": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_HeadEquip061_TextData",
+          "SourceString": "Chapéu de Splatterina",
+          "LocalizedString": "Chapéu de Splatterina"
+        }
+      },
+      "ITEM_NAME_HeadEquip062": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_HeadEquip062_TextData",
+          "SourceString": "Chapéu de Tarantriss",
+          "LocalizedString": "Chapéu de Tarantriss"
+        }
+      },
+      "ITEM_NAME_SkillUnlock_CubeTurtle": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_SkillUnlock_CubeTurtle_TextData",
+          "SourceString": "Sela de Tetroise",
+          "LocalizedString": "Sela de Tetroise"
+        }
+      },
+      "ITEM_NAME_SkillUnlock_CubeTurtle_Neutral": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_SkillUnlock_CubeTurtle_Neutral_TextData",
+          "SourceString": "Sela de Tetroise Primo",
+          "LocalizedString": "Sela de Tetroise Primo"
+        }
+      },
+      "ITEM_NAME_SkillUnlock_VolcanoDragon": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_SkillUnlock_VolcanoDragon_TextData",
+          "SourceString": "Sela de Moldron",
+          "LocalizedString": "Sela de Moldron"
+        }
+      },
+      "ITEM_NAME_SkillUnlock_VolcanoDragon_Ice": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_SkillUnlock_VolcanoDragon_Ice_TextData",
+          "SourceString": "Sela de Moldron Cryst",
+          "LocalizedString": "Sela de Moldron Cryst"
+        }
+      },
+      "ITEM_NAME_SkillUnlock_Kirin_Ice": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_SkillUnlock_Kirin_Ice_TextData",
+          "SourceString": "Sela de Univolt Cryst",
+          "LocalizedString": "Sela de Univolt Cryst"
+        }
+      },
+      "ITEM_NAME_SkillUnlock_Thunderdog_Ice": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_SkillUnlock_Thunderdog_Ice_TextData",
+          "SourceString": "Sela de Rayhound Cryst",
+          "LocalizedString": "Sela de Rayhound Cryst"
+        }
+      },
+      "ITEM_NAME_SkillUnlock_DomeArmorDragon": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_SkillUnlock_DomeArmorDragon_TextData",
+          "SourceString": "Sela de Aegidron",
+          "LocalizedString": "Sela de Aegidron"
+        }
+      },
+      "ITEM_NAME_SkillUnlock_SumoDog": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_SkillUnlock_SumoDog_TextData",
+          "SourceString": "Sela de Bulldosu",
+          "LocalizedString": "Sela de Bulldosu"
+        }
+      },
+      "ITEM_NAME_SkillUnlock_IceSeal_Ground": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_SkillUnlock_IceSeal_Ground_TextData",
+          "SourceString": "Sela de Polapup Terra",
+          "LocalizedString": "Sela de Polapup Terra"
+        }
+      },
+      "ITEM_NAME_SkillUnlock_ThiefBird": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_SkillUnlock_ThiefBird_TextData",
+          "SourceString": "Sela de Roujay",
+          "LocalizedString": "Sela de Roujay"
+        }
+      },
+      "ITEM_NAME_SkillUnlock_BlueSkyDragon": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_SkillUnlock_BlueSkyDragon_TextData",
+          "SourceString": "Sela de Shaolong",
+          "LocalizedString": "Sela de Shaolong"
+        }
+      },
+      "ITEM_NAME_SkillUnlock_LotusDragon": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_SkillUnlock_LotusDragon_TextData",
+          "SourceString": "Sela de Ophydia",
+          "LocalizedString": "Sela de Ophydia"
+        }
+      },
+      "ITEM_NAME_BossDefeatReward_FireKirin": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_BossDefeatReward_FireKirin_TextData",
+          "SourceString": "Prova de Eliminação de Pyrin",
+          "LocalizedString": "Prova de Eliminação de Pyrin"
+        }
+      },
+      "ITEM_NAME_BossDefeatReward_CubeTurtle": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_BossDefeatReward_CubeTurtle_TextData",
+          "SourceString": "Prova de Eliminação de Tetroise",
+          "LocalizedString": "Prova de Eliminação de Tetroise"
+        }
+      },
+      "ITEM_NAME_BossDefeatReward_VolcanicMonster": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_BossDefeatReward_VolcanicMonster_TextData",
+          "SourceString": "Prova de Eliminação de Reptyro",
+          "LocalizedString": "Prova de Eliminação de Reptyro"
+        }
+      },
+      "ITEM_NAME_BossDefeatReward_KabukiMan": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_BossDefeatReward_KabukiMan_TextData",
+          "SourceString": "Prova de Eliminação de Renjishi",
+          "LocalizedString": "Prova de Eliminação de Renjishi"
+        }
+      },
+      "ITEM_NAME_BossDefeatReward_VolcanoDragon_Ice": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_BossDefeatReward_VolcanoDragon_Ice_TextData",
+          "SourceString": "Prova de Eliminação de Moldron Cryst",
+          "LocalizedString": "Prova de Eliminação de Moldron Cryst"
+        }
+      },
+      "ITEM_NAME_BossDefeatReward_GrassGolem": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_BossDefeatReward_GrassGolem_TextData",
+          "SourceString": "Prova de Eliminação de Dualith",
+          "LocalizedString": "Prova de Eliminação de Dualith"
+        }
+      },
+      "ITEM_NAME_BossDefeatReward_MushroomLady": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_BossDefeatReward_MushroomLady_TextData",
+          "SourceString": "Prova de Eliminação de Mycora",
+          "LocalizedString": "Prova de Eliminação de Mycora"
+        }
+      },
+      "ITEM_NAME_BossDefeatReward_WhiteDeer_Dark": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_BossDefeatReward_WhiteDeer_Dark_TextData",
+          "SourceString": "Prova de Eliminação de Celesdir Noct",
+          "LocalizedString": "Prova de Eliminação de Celesdir Noct"
+        }
+      },
+      "ITEM_NAME_BossDefeatReward_RockBeast_Ice": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_BossDefeatReward_RockBeast_Ice_TextData",
+          "SourceString": "Prova de Eliminação de Kuprok Cryst",
+          "LocalizedString": "Prova de Eliminação de Kuprok Cryst"
+        }
+      },
+      "ITEM_NAME_BossDefeatReward_LotusDragon": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_BossDefeatReward_LotusDragon_TextData",
+          "SourceString": "Prova de Eliminação de Ophydia",
+          "LocalizedString": "Prova de Eliminação de Ophydia"
+        }
+      },
+      "ITEM_NAME_BossDefeatReward_FoxExorcist": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_BossDefeatReward_FoxExorcist_TextData",
+          "SourceString": "Prova de Eliminação de Flaracle",
+          "LocalizedString": "Prova de Eliminação de Flaracle"
+        }
+      },
+      "ITEM_NAME_BossDefeatReward_ThunderFluffyBird": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_BossDefeatReward_ThunderFluffyBird_TextData",
+          "SourceString": "Prova de Eliminação de Dynamoff",
+          "LocalizedString": "Prova de Eliminação de Dynamoff"
+        }
+      },
+      "ITEM_NAME_BossDefeatReward_ElecLizard": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_BossDefeatReward_ElecLizard_TextData",
+          "SourceString": "Prova de Eliminação de Slowatt",
+          "LocalizedString": "Prova de Eliminação de Slowatt"
+        }
+      },
+      "ITEM_NAME_BossDefeatReward_ElecSnail": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_BossDefeatReward_ElecSnail_TextData",
+          "SourceString": "Prova de Eliminação de Snock",
+          "LocalizedString": "Prova de Eliminação de Snock"
+        }
+      },
+      "ITEM_NAME_BossDefeatReward_GhostDragon": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_BossDefeatReward_GhostDragon_TextData",
+          "SourceString": "Prova de Eliminação de Eidrolon",
+          "LocalizedString": "Prova de Eliminação de Eidrolon"
+        }
+      },
+      "ITEM_NAME_BossDefeatReward_LilyQueen": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_BossDefeatReward_LilyQueen_TextData",
+          "SourceString": "Prova de Eliminação de Lyleen",
+          "LocalizedString": "Prova de Eliminação de Lyleen"
+        }
+      },
+      "ITEM_NAME_BossDefeatReward_ElecPanda": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_BossDefeatReward_ElecPanda_TextData",
+          "SourceString": "Prova de Eliminação de Grizzbolt",
+          "LocalizedString": "Prova de Eliminação de Grizzbolt"
+        }
+      },
+      "ITEM_NAME_BossDefeatReward_GrassGolem_Dark": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_BossDefeatReward_GrassGolem_Dark_TextData",
+          "SourceString": "Prova de Eliminação de Dualith Noct",
+          "LocalizedString": "Prova de Eliminação de Dualith Noct"
+        }
+      },
+      "ITEM_NAME_BossDefeatReward_Manticore": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_BossDefeatReward_Manticore_TextData",
+          "SourceString": "Prova de Eliminação de Blazehowl",
+          "LocalizedString": "Prova de Eliminação de Blazehowl"
+        }
+      },
+      "ITEM_NAME_BossDefeatReward_FlameBuffalo": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_BossDefeatReward_FlameBuffalo_TextData",
+          "SourceString": "Prova de Eliminação de Arsox",
+          "LocalizedString": "Prova de Eliminação de Arsox"
+        }
+      },
+      "ITEM_NAME_BossDefeatReward_IceFox": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_BossDefeatReward_IceFox_TextData",
+          "SourceString": "Prova de Eliminação de Foxcicle",
+          "LocalizedString": "Prova de Eliminação de Foxcicle"
+        }
+      },
+      "ITEM_NAME_BossDefeatReward_FoxMage": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_BossDefeatReward_FoxMage_TextData",
+          "SourceString": "Prova de Eliminação de Wixen",
+          "LocalizedString": "Prova de Eliminação de Wixen"
+        }
+      },
+      "ITEM_NAME_BossDefeatReward_CubeTurtle_Neutral": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_BossDefeatReward_CubeTurtle_Neutral_TextData",
+          "SourceString": "Prova de Eliminação de Tetroise Primo",
+          "LocalizedString": "Prova de Eliminação de Tetroise Primo"
+        }
+      },
+      "ITEM_NAME_BossDefeatReward_MoonChild": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_BossDefeatReward_MoonChild_TextData",
+          "SourceString": "Prova de Eliminação de Wistella",
+          "LocalizedString": "Prova de Eliminação de Wistella"
+        }
+      },
+      "ITEM_NAME_BossDefeatReward_ScorpionMan_Electric": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_BossDefeatReward_ScorpionMan_Electric_TextData",
+          "SourceString": "Prova de Eliminação de Prixter Lux",
+          "LocalizedString": "Prova de Eliminação de Prixter Lux"
+        }
+      },
+      "ITEM_NAME_BossDefeatReward_RockBeast": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_BossDefeatReward_RockBeast_TextData",
+          "SourceString": "Prova de Eliminação de Kuprok",
+          "LocalizedString": "Prova de Eliminação de Kuprok"
+        }
+      },
+      "ITEM_NAME_BossDefeatReward_VolcanoDragon": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_BossDefeatReward_VolcanoDragon_TextData",
+          "SourceString": "Prova de Eliminação de Moldron",
+          "LocalizedString": "Prova de Eliminação de Moldron"
+        }
+      },
+      "ITEM_NAME_BossDefeatReward_CactusDoll": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_BossDefeatReward_CactusDoll_TextData",
+          "SourceString": "Prova de Eliminação de Needoll",
+          "LocalizedString": "Prova de Eliminação de Needoll"
+        }
+      },
+      "ITEM_NAME_PalPassiveSkillChange_PlayerSP_DecreaseRate_Passive": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_PalPassiveSkillChange_PlayerSP_DecreaseRate_Passive_TextData",
+          "SourceString": "Implante: Prevenção de Exaustão",
+          "LocalizedString": "Implante: Prevenção de Exaustão"
+        }
+      },
+      "ITEM_NAME_PalPassiveSkillChange_AutoHPRegeneRate_Passive": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_PalPassiveSkillChange_AutoHPRegeneRate_Passive_TextData",
+          "SourceString": "Implante: Terapeuta",
+          "LocalizedString": "Implante: Terapeuta"
+        }
+      },
+      "ITEM_NAME_PalPassiveSkillChange_ReloadSpeedUp_Passive": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_PalPassiveSkillChange_ReloadSpeedUp_Passive_TextData",
+          "SourceString": "Implante: Mestre da Recarga",
+          "LocalizedString": "Implante: Mestre da Recarga"
+        }
+      },
+      "ITEM_NAME_Shield_07": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Shield_07_TextData",
+          "SourceString": "Escudo Antigo",
+          "LocalizedString": "Escudo Antigo"
+        }
+      },
+      "ITEM_NAME_Otomo_DFDragon_ElementBoost_1": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Otomo_DFDragon_ElementBoost_1_TextData",
+          "SourceString": "Proteção de Jetragon",
+          "LocalizedString": "Proteção de Jetragon"
+        }
+      },
+      "ITEM_NAME_Blueprint_Otomo_DFDragon_ElementBoost_1": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_Blueprint_Otomo_DFDragon_ElementBoost_1_TextData",
+          "SourceString": "Esquema de Proteção de Jetragon",
+          "LocalizedString": "Esquema de Proteção de Jetragon"
+        }
+      },
+      "ITEM_NAME_BossDefeatReward_DomeArmorDragon": {
+        "TextData": {
+          "Namespace": "DT_ItemNameText_Common",
+          "Key": "ITEM_NAME_BossDefeatReward_DomeArmorDragon_TextData",
+          "SourceString": "Prova de Eliminação de Aegidron",
+          "LocalizedString": "Prova de Eliminação de Aegidron"
         }
       }
     }

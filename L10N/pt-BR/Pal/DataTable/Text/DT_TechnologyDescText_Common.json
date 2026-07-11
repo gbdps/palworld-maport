@@ -88,16 +88,16 @@
         "TextData": {
           "Namespace": "DT_TechnologyDescText_Common",
           "Key": "DESC_RECIPE_AXE2_TextData",
-          "SourceString": "Machado para cortar lenha.\r\nÉ feito de metal de qualidade, com um fio ainda melhor.\r\nPara criar isto é preciso ter [<mapObjectName id=|Factory_Hard_01|/>].",
-          "LocalizedString": "Machado para cortar lenha.\r\nÉ feito de metal de qualidade, com um fio ainda melhor.\r\nPara criar isto é preciso ter [<mapObjectName id=|Factory_Hard_01|/>]."
+          "SourceString": "Machado de metal capaz de cortar até lenha dura.\r\nTambém serve para cortar as árvores resistentes que crescem nos confins da terra.\r\nVocê pode fazê-lo na <mapObjectName id=|Factory_Hard_01|/>.",
+          "LocalizedString": "Machado de metal capaz de cortar até lenha dura.\r\nTambém serve para cortar as árvores resistentes que crescem nos confins da terra.\r\nVocê pode fazê-lo na <mapObjectName id=|Factory_Hard_01|/>."
         }
       },
       "DESC_RECIPE_AXE3": {
         "TextData": {
           "Namespace": "DT_TechnologyDescText_Common",
           "Key": "DESC_RECIPE_AXE3_TextData",
-          "SourceString": "Machado para cortar lenha.\r\nAgora tem mais durabilidade e um fio ainda melhor.\r\nPara criar isto é preciso ter [<mapObjectName id=|Factory_Hard_02|/>].",
-          "LocalizedString": "Machado para cortar lenha.\r\nAgora tem mais durabilidade e um fio ainda melhor.\r\nPara criar isto é preciso ter [<mapObjectName id=|Factory_Hard_02|/>]."
+          "SourceString": "Machado capaz de cortar <itemName id=|Wood_Fine|/>\r\nde árvores que crescem em regiões inóspitas como vulcões e desertos.\r\nVocê pode fazê-lo na <mapObjectName id=|Factory_Hard_02|/>.",
+          "LocalizedString": "Machado capaz de cortar <itemName id=|Wood_Fine|/>\r\nde árvores que crescem em regiões inóspitas como vulcões e desertos.\r\nVocê pode fazê-lo na <mapObjectName id=|Factory_Hard_02|/>."
         }
       },
       "DESC_RECIPE_AXE4": {
@@ -120,16 +120,16 @@
         "TextData": {
           "Namespace": "DT_TechnologyDescText_Common",
           "Key": "DESC_RECIPE_PICKEAXE2_TextData",
-          "SourceString": "Picareta para o garimpo.\r\nPor ser de metal, conta com durabilidade e eficácia melhoradas.\r\nPara criar isto é preciso ter [<mapObjectName id=|Factory_Hard_01|/>].",
-          "LocalizedString": "Picareta para o garimpo.\r\nPor ser de metal, conta com durabilidade e eficácia melhoradas.\r\nPara criar isto é preciso ter [<mapObjectName id=|Factory_Hard_01|/>]."
+          "SourceString": "Picareta para o garimpo.\r\nPor ser de metal, conta com durabilidade e eficácia melhoradas.\r\nVocê pode fazê-la na <mapObjectName id=|Factory_Hard_01|/>.",
+          "LocalizedString": "Picareta para o garimpo.\r\nPor ser de metal, conta com durabilidade e eficácia melhoradas.\r\nVocê pode fazê-la na <mapObjectName id=|Factory_Hard_01|/>."
         }
       },
       "DESC_RECIPE_PICKEAXE3": {
         "TextData": {
           "Namespace": "DT_TechnologyDescText_Common",
           "Key": "DESC_RECIPE_PICKEAXE3_TextData",
-          "SourceString": "Picareta para o garimpo.\r\nConta com durabilidade e eficácia ainda melhores.\r\nPara criar isto é preciso ter [<mapObjectName id=|Factory_Hard_02|/>].",
-          "LocalizedString": "Picareta para o garimpo.\r\nConta com durabilidade e eficácia ainda melhores.\r\nPara criar isto é preciso ter [<mapObjectName id=|Factory_Hard_02|/>]."
+          "SourceString": "Picareta para o garimpo.\r\nConta com durabilidade e eficácia ainda mais superiores.\r\nVocê pode fazê-la na <mapObjectName id=|Factory_Hard_02|/>.",
+          "LocalizedString": "Picareta para o garimpo.\r\nConta com durabilidade e eficácia ainda mais superiores.\r\nVocê pode fazê-la na <mapObjectName id=|Factory_Hard_02|/>."
         }
       },
       "DESC_RECIPE_PICKEAXE4": {
@@ -176,8 +176,8 @@
         "TextData": {
           "Namespace": "DT_TechnologyDescText_Common",
           "Key": "DESC_RECIPE_ELECBATON_TextData",
-          "SourceString": "Arma de curto alcance que eletriza o alvo ao atingi-lo.\r\nPals eletrizados são mais fáceis de capturar.\r\nPara criar isto é preciso ter [<mapObjectName id=|Factory_Hard_01|/>].",
-          "LocalizedString": "Arma de curto alcance que eletriza o alvo ao atingi-lo.\r\nPals eletrizados são mais fáceis de capturar.\r\nPara criar isto é preciso ter [<mapObjectName id=|Factory_Hard_01|/>]."
+          "SourceString": "Arma de curto alcance que eletriza o alvo ao atingi-lo.\r\nPals eletrizados são mais fáceis de capturar.\r\nVocê pode fazê-la na <mapObjectName id=|Factory_Hard_01|/>.",
+          "LocalizedString": "Arma de curto alcance que eletriza o alvo ao atingi-lo.\r\nPals eletrizados são mais fáceis de capturar.\r\nVocê pode fazê-la na <mapObjectName id=|Factory_Hard_01|/>."
         }
       },
       "DESC_RECIPE_BOW3": {
@@ -192,8 +192,8 @@
         "TextData": {
           "Namespace": "DT_TechnologyDescText_Common",
           "Key": "DESC_RECIPE_BOW_TextData",
-          "SourceString": "Arma primitiva de longo alcance.\r\nComo está toda remendada, tem baixa potência.\r\nPara criar isto é preciso ter [<mapObjectName id=|WorkBench|/>].",
-          "LocalizedString": "Arma primitiva de longo alcance.\r\nComo está toda remendada, tem baixa potência.\r\nPara criar isto é preciso ter [<mapObjectName id=|WorkBench|/>]."
+          "SourceString": "Arma primitiva de longo alcance.\r\nComo está toda remendada, tem baixa potência.\r\nVocê pode fazê-la na <mapObjectName id=|WorkBench|/>.",
+          "LocalizedString": "Arma primitiva de longo alcance.\r\nComo está toda remendada, tem baixa potência.\r\nVocê pode fazê-la na <mapObjectName id=|WorkBench|/>."
         }
       },
       "DESC_RECIPE_BOW_FIRE": {
@@ -232,24 +232,24 @@
         "TextData": {
           "Namespace": "DT_TechnologyDescText_Common",
           "Key": "DESC_RECIPE_ARROW_TextData",
-          "SourceString": "<itemName id=|Arrow|/> que pode ser disparada com um arco.\r\nPara criar isto é preciso ter [<mapObjectName id=|WorkBench|/>].",
-          "LocalizedString": "<itemName id=|Arrow|/> que pode ser disparada com um arco.\r\nPara criar isto é preciso ter [<mapObjectName id=|WorkBench|/>]."
+          "SourceString": "<itemName id=|Arrow|/> que pode ser disparada com arcos.\r\nVocê pode fazê-la na <mapObjectName id=|WorkBench|/>.",
+          "LocalizedString": "<itemName id=|Arrow|/> que pode ser disparada com arcos.\r\nVocê pode fazê-la na <mapObjectName id=|WorkBench|/>."
         }
       },
       "DESC_RECIPE_ARROW_FIRE": {
         "TextData": {
           "Namespace": "DT_TechnologyDescText_Common",
           "Key": "DESC_RECIPE_ARROW_FIRE_TextData",
-          "SourceString": "<itemName id=|Arrow|/> que pode ser disparada com [<itemName id=|Bow_Fire|/>] ou [<itemName id=|BowGun_Fire|/>].\r\nCausa dano de <uiCommon id=|COMMON_ELEMENT_NAME_Fire|/>.\r\nPara criar isto é preciso ter [<mapObjectName id=|WorkBench|/>].",
-          "LocalizedString": "<itemName id=|Arrow|/> que pode ser disparada com [<itemName id=|Bow_Fire|/>] ou [<itemName id=|BowGun_Fire|/>].\r\nCausa dano de <uiCommon id=|COMMON_ELEMENT_NAME_Fire|/>.\r\nPara criar isto é preciso ter [<mapObjectName id=|WorkBench|/>]."
+          "SourceString": "<itemName id=|Arrow_Fire|/> que pode ser disparada com arcos.\r\nCausa dano do elemento <img id=|ElemIcon_Fire|/><uiCommon id=|COMMON_ELEMENT_NAME_Fire| style=|Elem_Fire|/> no alvo atingido.\r\nVocê pode fazê-la na <mapObjectName id=|WorkBench|/>.",
+          "LocalizedString": "<itemName id=|Arrow_Fire|/> que pode ser disparada com arcos.\r\nCausa dano do elemento <img id=|ElemIcon_Fire|/><uiCommon id=|COMMON_ELEMENT_NAME_Fire| style=|Elem_Fire|/> no alvo atingido.\r\nVocê pode fazê-la na <mapObjectName id=|WorkBench|/>."
         }
       },
       "DESC_RECIPE_ARROW_POISON": {
         "TextData": {
           "Namespace": "DT_TechnologyDescText_Common",
           "Key": "DESC_RECIPE_ARROW_POISON_TextData",
-          "SourceString": "<itemName id=|Arrow|/> que pode ser disparada com [<itemName id=|Bow_Poison|/>] ou [<itemName id=|BowGun_Poison|/>].\r\nEnvenena o alvo ao atingi-lo.\r\nPara criar isto é preciso ter [<mapObjectName id=|WorkBench|/>].",
-          "LocalizedString": "<itemName id=|Arrow|/> que pode ser disparada com [<itemName id=|Bow_Poison|/>] ou [<itemName id=|BowGun_Poison|/>].\r\nEnvenena o alvo ao atingi-lo.\r\nPara criar isto é preciso ter [<mapObjectName id=|WorkBench|/>]."
+          "SourceString": "<itemName id=|Arrow_Poison|/> que pode ser disparada com arcos.\r\nCausa <uiCommon id=|ADDITIONAL_EFFECT_Poison| style=|Effect_Poison|/> no alvo atingido.\r\nVocê pode fazê-la na <mapObjectName id=|WorkBench|/>.",
+          "LocalizedString": "<itemName id=|Arrow_Poison|/> que pode ser disparada com arcos.\r\nCausa <uiCommon id=|ADDITIONAL_EFFECT_Poison| style=|Effect_Poison|/> no alvo atingido.\r\nVocê pode fazê-la na <mapObjectName id=|WorkBench|/>."
         }
       },
       "DESC_RECIPE_WEAPONFACTRY": {
@@ -280,8 +280,8 @@
         "TextData": {
           "Namespace": "DT_TechnologyDescText_Common",
           "Key": "DESC_RECIPE_RIFLEBULLET_TextData",
-          "SourceString": "Projétil usado com fuzis e armas similares.\r\nPara criar isto é preciso ter [<mapObjectName id=|WeaponFactory_Dirty_01|/>].",
-          "LocalizedString": "Projétil usado com fuzis e armas similares.\r\nPara criar isto é preciso ter [<mapObjectName id=|WeaponFactory_Dirty_01|/>]."
+          "SourceString": "Projétil usado com fuzil e armas similares.\r\nVocê pode fazê-lo na <mapObjectName id=|WeaponFactory_Dirty_01|/>.",
+          "LocalizedString": "Projétil usado com fuzil e armas similares.\r\nVocê pode fazê-lo na <mapObjectName id=|WeaponFactory_Dirty_01|/>."
         }
       },
       "DESC_RECIPE_SHOTGUN": {
@@ -296,128 +296,128 @@
         "TextData": {
           "Namespace": "DT_TechnologyDescText_Common",
           "Key": "DESC_RECIPE_SHOTGUNBULLET_TextData",
-          "SourceString": "Projétil usado com espingardas e armas similares.\r\nPara criar isto é preciso ter [<mapObjectName id=|WeaponFactory_Dirty_01|/>].",
-          "LocalizedString": "Projétil usado com espingardas e armas similares.\r\nPara criar isto é preciso ter [<mapObjectName id=|WeaponFactory_Dirty_01|/>]."
+          "SourceString": "Projétil usado com espingarda e armas similares.\r\nVocê pode fazê-lo na <mapObjectName id=|WeaponFactory_Dirty_01|/>.",
+          "LocalizedString": "Projétil usado com espingarda e armas similares.\r\nVocê pode fazê-lo na <mapObjectName id=|WeaponFactory_Dirty_01|/>."
         }
       },
       "DESC_RECIPE_ARMOR1": {
         "TextData": {
           "Namespace": "DT_TechnologyDescText_Common",
           "Key": "DESC_RECIPE_ARMOR1_TextData",
-          "SourceString": "Roupa feita de [<itemName id=|Cloth|/>].\r\nPermite resistir ao frio noturno.\r\nPara criar isto é preciso ter [<mapObjectName id=|WorkBench|/>].",
-          "LocalizedString": "Roupa feita de [<itemName id=|Cloth|/>].\r\nPermite resistir ao frio noturno.\r\nPara criar isto é preciso ter [<mapObjectName id=|WorkBench|/>]."
+          "SourceString": "Roupa feita de <itemName id=|Cloth|/>.\r\nPermite resistir ao frio noturno.\r\nVocê pode fazê-la na <mapObjectName id=|WorkBench|/>.",
+          "LocalizedString": "Roupa feita de <itemName id=|Cloth|/>.\r\nPermite resistir ao frio noturno.\r\nVocê pode fazê-la na <mapObjectName id=|WorkBench|/>."
         }
       },
       "DESC_RECIPE_ARMOR1_Heat": {
         "TextData": {
           "Namespace": "DT_TechnologyDescText_Common",
           "Key": "DESC_RECIPE_ARMOR1_Heat_TextData",
-          "SourceString": "[<itemName id=|ClothArmor|/>] produzida em regiões quentes.\r\nProporciona elevada resistência ao calor.\r\nPara criar isto é preciso ter [<mapObjectName id=|WorkBench|/>].",
-          "LocalizedString": "[<itemName id=|ClothArmor|/>] produzida em regiões quentes.\r\nProporciona elevada resistência ao calor.\r\nPara criar isto é preciso ter [<mapObjectName id=|WorkBench|/>]."
+          "SourceString": "<itemName id=|ClothArmor|/> produzida em regiões quentes.\r\nProporciona elevada resistência ao calor.\r\nVocê pode fazê-la na <mapObjectName id=|WorkBench|/>.",
+          "LocalizedString": "<itemName id=|ClothArmor|/> produzida em regiões quentes.\r\nProporciona elevada resistência ao calor.\r\nVocê pode fazê-la na <mapObjectName id=|WorkBench|/>."
         }
       },
       "DESC_RECIPE_ARMOR1_Cold": {
         "TextData": {
           "Namespace": "DT_TechnologyDescText_Common",
           "Key": "DESC_RECIPE_ARMOR1_Cold_TextData",
-          "SourceString": "[<itemName id=|ClothArmor|/>] produzida em regiões frias.\r\nPermite suportar até o frio congelante.\r\nPara criar isto é preciso ter [<mapObjectName id=|WorkBench|/>].",
-          "LocalizedString": "[<itemName id=|ClothArmor|/>] produzida em regiões frias.\r\nPermite suportar até o frio congelante.\r\nPara criar isto é preciso ter [<mapObjectName id=|WorkBench|/>]."
+          "SourceString": "<itemName id=|ClothArmor|/> produzida em regiões frias.\r\nPermite suportar até o frio congelante.\r\nVocê pode fazê-la na <mapObjectName id=|WorkBench|/>.",
+          "LocalizedString": "<itemName id=|ClothArmor|/> produzida em regiões frias.\r\nPermite suportar até o frio congelante.\r\nVocê pode fazê-la na <mapObjectName id=|WorkBench|/>."
         }
       },
       "DESC_RECIPE_ARMOR2": {
         "TextData": {
           "Namespace": "DT_TechnologyDescText_Common",
           "Key": "DESC_RECIPE_ARMOR2_TextData",
-          "SourceString": "Armadura feita de [<itemName id=|Leather|/>].\r\nPossui durabilidade e defesa melhoradas.\r\nPara criar isto é preciso ter [<mapObjectName id=|Factory_Hard_01|/>].",
-          "LocalizedString": "Armadura feita de [<itemName id=|Leather|/>].\r\nPossui durabilidade e defesa melhoradas.\r\nPara criar isto é preciso ter [<mapObjectName id=|Factory_Hard_01|/>]."
+          "SourceString": "Armadura feita de <itemName id=|Leather|/>.\r\nPossui durabilidade e defesa melhoradas.\r\nVocê pode fazê-la na <mapObjectName id=|Factory_Hard_01|/>.",
+          "LocalizedString": "Armadura feita de <itemName id=|Leather|/>.\r\nPossui durabilidade e defesa melhoradas.\r\nVocê pode fazê-la na <mapObjectName id=|Factory_Hard_01|/>."
         }
       },
       "DESC_RECIPE_ARMOR2_Heat": {
         "TextData": {
           "Namespace": "DT_TechnologyDescText_Common",
           "Key": "DESC_RECIPE_ARMOR2_Heat_TextData",
-          "SourceString": "[<itemName id=|FurArmor|/>] produzida em regiões quentes.\r\nProporciona elevada resistência ao calor.\r\nPara criar isto é preciso ter [<mapObjectName id=|Factory_Hard_01|/>].",
-          "LocalizedString": "[<itemName id=|FurArmor|/>] produzida em regiões quentes.\r\nProporciona elevada resistência ao calor.\r\nPara criar isto é preciso ter [<mapObjectName id=|Factory_Hard_01|/>]."
+          "SourceString": "<itemName id=|FurArmor|/> produzida em regiões quentes.\r\nProporciona elevada resistência ao calor.\r\nVocê pode fazê-la na <mapObjectName id=|Factory_Hard_01|/>.",
+          "LocalizedString": "<itemName id=|FurArmor|/> produzida em regiões quentes.\r\nProporciona elevada resistência ao calor.\r\nVocê pode fazê-la na <mapObjectName id=|Factory_Hard_01|/>."
         }
       },
       "DESC_RECIPE_ARMOR2_Cold": {
         "TextData": {
           "Namespace": "DT_TechnologyDescText_Common",
           "Key": "DESC_RECIPE_ARMOR2_Cold_TextData",
-          "SourceString": "[<itemName id=|FurArmor|/>] produzida em regiões frias.\r\nPermite suportar até o frio congelante.\r\nPara criar isto é preciso ter [<mapObjectName id=|Factory_Hard_01|/>].",
-          "LocalizedString": "[<itemName id=|FurArmor|/>] produzida em regiões frias.\r\nPermite suportar até o frio congelante.\r\nPara criar isto é preciso ter [<mapObjectName id=|Factory_Hard_01|/>]."
+          "SourceString": "<itemName id=|FurArmor|/> produzida em regiões frias.\r\nPermite suportar até o frio congelante.\r\nVocê pode fazê-la na <mapObjectName id=|Factory_Hard_01|/>.",
+          "LocalizedString": "<itemName id=|FurArmor|/> produzida em regiões frias.\r\nPermite suportar até o frio congelante.\r\nVocê pode fazê-la na <mapObjectName id=|Factory_Hard_01|/>."
         }
       },
       "DESC_RECIPE_ARMOR3": {
         "TextData": {
           "Namespace": "DT_TechnologyDescText_Common",
           "Key": "DESC_RECIPE_ARMOR3_TextData",
-          "SourceString": "Armadura feita de metal.\r\nPossui poder de defesa e peso razoáveis.\r\nPara criar isto é preciso ter [<mapObjectName id=|Factory_Hard_01|/>].",
-          "LocalizedString": "Armadura feita de metal.\r\nPossui poder de defesa e peso razoáveis.\r\nPara criar isto é preciso ter [<mapObjectName id=|Factory_Hard_01|/>]."
+          "SourceString": "Armadura feita de metal.\r\nPossui poder de defesa e peso razoáveis.\r\nVocê pode fazê-la na <mapObjectName id=|Factory_Hard_01|/>.",
+          "LocalizedString": "Armadura feita de metal.\r\nPossui poder de defesa e peso razoáveis.\r\nVocê pode fazê-la na <mapObjectName id=|Factory_Hard_01|/>."
         }
       },
       "DESC_RECIPE_ARMOR3_Heat": {
         "TextData": {
           "Namespace": "DT_TechnologyDescText_Common",
           "Key": "DESC_RECIPE_ARMOR3_Heat_TextData",
-          "SourceString": "[<itemName id=|CopperArmor|/>] melhorada.\r\nProporciona elevada resistência ao calor.\r\nPara criar isto é preciso ter [<mapObjectName id=|Factory_Hard_01|/>].",
-          "LocalizedString": "[<itemName id=|CopperArmor|/>] melhorada.\r\nProporciona elevada resistência ao calor.\r\nPara criar isto é preciso ter [<mapObjectName id=|Factory_Hard_01|/>]."
+          "SourceString": "<itemName id=|CopperArmor|/> melhorada.\r\nProporciona elevada resistência ao calor.\r\nVocê pode fazê-la na <mapObjectName id=|Factory_Hard_01|/>.",
+          "LocalizedString": "<itemName id=|CopperArmor|/> melhorada.\r\nProporciona elevada resistência ao calor.\r\nVocê pode fazê-la na <mapObjectName id=|Factory_Hard_01|/>."
         }
       },
       "DESC_RECIPE_ARMOR3_Cold": {
         "TextData": {
           "Namespace": "DT_TechnologyDescText_Common",
           "Key": "DESC_RECIPE_ARMOR3_Cold_TextData",
-          "SourceString": "[<itemName id=|CopperArmor|/>] melhorada.\r\nPermite suportar até o frio congelante.\r\nPara criar isto é preciso ter [<mapObjectName id=|Factory_Hard_01|/>].",
-          "LocalizedString": "[<itemName id=|CopperArmor|/>] melhorada.\r\nPermite suportar até o frio congelante.\r\nPara criar isto é preciso ter [<mapObjectName id=|Factory_Hard_01|/>]."
+          "SourceString": "<itemName id=|CopperArmor|/> melhorada.\r\nPermite suportar até o frio congelante.\r\nVocê pode fazê-la na <mapObjectName id=|Factory_Hard_01|/>.",
+          "LocalizedString": "<itemName id=|CopperArmor|/> melhorada.\r\nPermite suportar até o frio congelante.\r\nVocê pode fazê-la na <mapObjectName id=|Factory_Hard_01|/>."
         }
       },
       "DESC_RECIPE_ARMOR4": {
         "TextData": {
           "Namespace": "DT_TechnologyDescText_Common",
           "Key": "DESC_RECIPE_ARMOR4_TextData",
-          "SourceString": "Armadura feita de metal de qualidade.\r\nConta com um poder de defesa elevado, mas é bastante pesada.\r\nPara criar isto é preciso ter [<mapObjectName id=|Factory_Hard_02|/>].",
-          "LocalizedString": "Armadura feita de metal de qualidade.\r\nConta com um poder de defesa elevado, mas é bastante pesada.\r\nPara criar isto é preciso ter [<mapObjectName id=|Factory_Hard_02|/>]."
+          "SourceString": "Armadura feita de metal de qualidade.\r\nConta com um poder de defesa elevado, mas é bastante pesada.\r\nVocê pode fazê-la na <mapObjectName id=|Factory_Hard_02|/>.",
+          "LocalizedString": "Armadura feita de metal de qualidade.\r\nConta com um poder de defesa elevado, mas é bastante pesada.\r\nVocê pode fazê-la na <mapObjectName id=|Factory_Hard_02|/>."
         }
       },
       "DESC_RECIPE_ARMOR4_Cold": {
         "TextData": {
           "Namespace": "DT_TechnologyDescText_Common",
           "Key": "DESC_RECIPE_ARMOR4_Cold_TextData",
-          "SourceString": "[<itemName id=|IronArmor|/>] melhorada.\r\nPermite suportar até o frio congelante.\r\nPara criar isto é preciso ter [<mapObjectName id=|Factory_Hard_02|/>].",
-          "LocalizedString": "[<itemName id=|IronArmor|/>] melhorada.\r\nPermite suportar até o frio congelante.\r\nPara criar isto é preciso ter [<mapObjectName id=|Factory_Hard_02|/>]."
+          "SourceString": "<itemName id=|IronArmor|/> melhorada.\r\nPermite suportar até o frio congelante.\r\nVocê pode fazê-la na <mapObjectName id=|Factory_Hard_02|/>.",
+          "LocalizedString": "<itemName id=|IronArmor|/> melhorada.\r\nPermite suportar até o frio congelante.\r\nVocê pode fazê-la na <mapObjectName id=|Factory_Hard_02|/>."
         }
       },
       "DESC_RECIPE_ARMOR4_Heat": {
         "TextData": {
           "Namespace": "DT_TechnologyDescText_Common",
           "Key": "DESC_RECIPE_ARMOR4_Heat_TextData",
-          "SourceString": "[<itemName id=|IronArmor|/>] melhorada.\r\nProporciona elevada resistência ao calor.\r\nPara criar isto é preciso ter [<mapObjectName id=|Factory_Hard_02|/>].",
-          "LocalizedString": "[<itemName id=|IronArmor|/>] melhorada.\r\nProporciona elevada resistência ao calor.\r\nPara criar isto é preciso ter [<mapObjectName id=|Factory_Hard_02|/>]."
+          "SourceString": "<itemName id=|IronArmor|/> melhorada.\r\nProporciona elevada resistência ao calor.\r\nVocê pode fazê-la na <mapObjectName id=|Factory_Hard_02|/>.",
+          "LocalizedString": "<itemName id=|IronArmor|/> melhorada.\r\nProporciona elevada resistência ao calor.\r\nVocê pode fazê-la na <mapObjectName id=|Factory_Hard_02|/>."
         }
       },
       "DESC_RECIPE_ARMOR5": {
         "TextData": {
           "Namespace": "DT_TechnologyDescText_Common",
           "Key": "DESC_RECIPE_ARMOR5_TextData",
-          "SourceString": "Armadura feita de <itemName id=|StealIngot|/>.\r\nPossui uma defesa tremenda, mas é bastante pesada.\r\nPara criar isto é preciso ter [<mapObjectName id=|Factory_Hard_03|/>].",
-          "LocalizedString": "Armadura feita de <itemName id=|StealIngot|/>.\r\nPossui uma defesa tremenda, mas é bastante pesada.\r\nPara criar isto é preciso ter [<mapObjectName id=|Factory_Hard_03|/>]."
+          "SourceString": "Armadura feita de <itemName id=|StealIngot|/>.\r\nPossui uma defesa tremenda, mas é bastante pesada.\r\nVocê pode fazê-la na <mapObjectName id=|Factory_Hard_03|/>.",
+          "LocalizedString": "Armadura feita de <itemName id=|StealIngot|/>.\r\nPossui uma defesa tremenda, mas é bastante pesada.\r\nVocê pode fazê-la na <mapObjectName id=|Factory_Hard_03|/>."
         }
       },
       "DESC_RECIPE_ARMOR5_Heat": {
         "TextData": {
           "Namespace": "DT_TechnologyDescText_Common",
           "Key": "DESC_RECIPE_ARMOR5_Heat_TextData",
-          "SourceString": "[<itemName id=|StealArmor|/>] melhorada.\r\nProporciona elevada resistência ao calor.\r\nPara criar isto é preciso ter [<mapObjectName id=|Factory_Hard_03|/>].",
-          "LocalizedString": "[<itemName id=|StealArmor|/>] melhorada.\r\nProporciona elevada resistência ao calor.\r\nPara criar isto é preciso ter [<mapObjectName id=|Factory_Hard_03|/>]."
+          "SourceString": "<itemName id=|StealArmor|/> melhorada.\r\nProporciona elevada resistência ao calor.\r\nVocê pode fazê-la na <mapObjectName id=|Factory_Hard_03|/>.",
+          "LocalizedString": "<itemName id=|StealArmor|/> melhorada.\r\nProporciona elevada resistência ao calor.\r\nVocê pode fazê-la na <mapObjectName id=|Factory_Hard_03|/>."
         }
       },
       "DESC_RECIPE_ARMOR5_Cold": {
         "TextData": {
           "Namespace": "DT_TechnologyDescText_Common",
           "Key": "DESC_RECIPE_ARMOR5_Cold_TextData",
-          "SourceString": "[<itemName id=|StealArmor|/>] melhorada.\r\nPermite suportar até o frio congelante.\r\nPara criar isto é preciso ter [<mapObjectName id=|Factory_Hard_03|/>].",
-          "LocalizedString": "[<itemName id=|StealArmor|/>] melhorada.\r\nPermite suportar até o frio congelante.\r\nPara criar isto é preciso ter [<mapObjectName id=|Factory_Hard_03|/>]."
+          "SourceString": "<itemName id=|StealArmor|/> melhorada.\r\nPermite suportar até o frio congelante.\r\nVocê pode fazê-la na <mapObjectName id=|Factory_Hard_03|/>.",
+          "LocalizedString": "<itemName id=|StealArmor|/> melhorada.\r\nPermite suportar até o frio congelante.\r\nVocê pode fazê-la na <mapObjectName id=|Factory_Hard_03|/>."
         }
       },
       "DESC_RECIPE_HELMET1": {
@@ -432,32 +432,32 @@
         "TextData": {
           "Namespace": "DT_TechnologyDescText_Common",
           "Key": "DESC_RECIPE_HELMET2_TextData",
-          "SourceString": "Belo adorno de pluma para o cabelo.\r\nDá a leve sensação de se estar protegido contra ataques letais à cabeça.\r\nPara criar isto é preciso ter [<mapObjectName id=|Workbench|/>].",
-          "LocalizedString": "Belo adorno de pluma para o cabelo.\r\nDá a leve sensação de se estar protegido contra ataques letais à cabeça.\r\nPara criar isto é preciso ter [<mapObjectName id=|Workbench|/>]."
+          "SourceString": "Belo adorno de pluma para o cabelo.\r\nDá a leve sensação de se estar protegido contra ataques letais à cabeça.\r\nVocê pode fazê-lo na <mapObjectName id=|Workbench|/>.",
+          "LocalizedString": "Belo adorno de pluma para o cabelo.\r\nDá a leve sensação de se estar protegido contra ataques letais à cabeça.\r\nVocê pode fazê-lo na <mapObjectName id=|Workbench|/>."
         }
       },
       "DESC_RECIPE_HELMET3": {
         "TextData": {
           "Namespace": "DT_TechnologyDescText_Common",
           "Key": "DESC_RECIPE_HELMET3_TextData",
-          "SourceString": "Elmo feito de metal.\r\nUma peça de armadura que inspira confiança e tranquilidade, sempre protegendo seu juízo.\r\nPara criar isto é preciso ter [<mapObjectName id=|Factory_Hard_01|/>].",
-          "LocalizedString": "Elmo feito de metal.\r\nUma peça de armadura que inspira confiança e tranquilidade, sempre protegendo seu juízo.\r\nPara criar isto é preciso ter [<mapObjectName id=|Factory_Hard_01|/>]."
+          "SourceString": "Elmo feito de metal.\r\nUma peça de armadura que inspira confiança e tranquilidade, sempre protegendo seu juízo.\r\nVocê pode fazê-lo na <mapObjectName id=|Factory_Hard_01|/>.",
+          "LocalizedString": "Elmo feito de metal.\r\nUma peça de armadura que inspira confiança e tranquilidade, sempre protegendo seu juízo.\r\nVocê pode fazê-lo na <mapObjectName id=|Factory_Hard_01|/>."
         }
       },
       "DESC_RECIPE_HELMET4": {
         "TextData": {
           "Namespace": "DT_TechnologyDescText_Common",
           "Key": "DESC_RECIPE_HELMET4_TextData",
-          "SourceString": "Elmo feito de metal de qualidade.\r\nO brilho do metal lustroso faz aumentar o valor até do usuário.\r\nPara criar isto é preciso ter [<mapObjectName id=|Factory_Hard_02|/>].",
-          "LocalizedString": "Elmo feito de metal de qualidade.\r\nO brilho do metal lustroso faz aumentar o valor até do usuário.\r\nPara criar isto é preciso ter [<mapObjectName id=|Factory_Hard_02|/>]."
+          "SourceString": "Elmo feito de metal de qualidade.\r\nO brilho do metal lustroso faz aumentar o valor até do usuário.\r\nVocê pode fazê-lo em <mapObjectName id=|Factory_Hard_02|/>.",
+          "LocalizedString": "Elmo feito de metal de qualidade.\r\nO brilho do metal lustroso faz aumentar o valor até do usuário.\r\nVocê pode fazê-lo em <mapObjectName id=|Factory_Hard_02|/>."
         }
       },
       "DESC_RECIPE_HELMET5": {
         "TextData": {
           "Namespace": "DT_TechnologyDescText_Common",
           "Key": "DESC_RECIPE_HELMET5_TextData",
-          "SourceString": "Elmo feito de <itemName id=|StealIngot|/>.\r\nDe qualidade suprema e altamente invejável, é ele quem escolhe seu usuário e serve como prova de um verdadeiro guerreiro.\r\nPara criar isto é preciso ter [<mapObjectName id=|Factory_Hard_03|/>].",
-          "LocalizedString": "Elmo feito de <itemName id=|StealIngot|/>.\r\nDe qualidade suprema e altamente invejável, é ele quem escolhe seu usuário e serve como prova de um verdadeiro guerreiro.\r\nPara criar isto é preciso ter [<mapObjectName id=|Factory_Hard_03|/>]."
+          "SourceString": "Elmo feito de <itemName id=|StealIngot|/>.\r\nDe qualidade suprema altamente invejável, é ele quem escolhe seu usuário e serve como prova de um verdadeiro guerreiro.\r\nVocê pode fazê-lo na <mapObjectName id=|Factory_Hard_03|/>.",
+          "LocalizedString": "Elmo feito de <itemName id=|StealIngot|/>.\r\nDe qualidade suprema altamente invejável, é ele quem escolhe seu usuário e serve como prova de um verdadeiro guerreiro.\r\nVocê pode fazê-lo na <mapObjectName id=|Factory_Hard_03|/>."
         }
       },
       "DESC_RECIPE_CAMPFIRE": {
@@ -504,8 +504,8 @@
         "TextData": {
           "Namespace": "DT_TechnologyDescText_Common",
           "Key": "DESC_RECIPE_PALBED_TextData",
-          "SourceString": "Os Pals da base podem dormir na cama à noite para terem sua SAN restaurada.\r\nSAN não se restaura sem uma cama, pois é desconfortável dormir assim!",
-          "LocalizedString": "Os Pals da base podem dormir na cama à noite para terem sua SAN restaurada.\r\nSAN não se restaura sem uma cama, pois é desconfortável dormir assim!"
+          "SourceString": "Os Pals da base podem dormir na cama para Pals à noite para terem sua SAN restaurada.\r\nSAN não se restaura sem uma cama para Pals, pois é desconfortável dormir assim!",
+          "LocalizedString": "Os Pals da base podem dormir na cama para Pals à noite para terem sua SAN restaurada.\r\nSAN não se restaura sem uma cama para Pals, pois é desconfortável dormir assim!"
         }
       },
       "DESC_RECIPE_LOGHOUSE": {
@@ -560,40 +560,40 @@
         "TextData": {
           "Namespace": "DT_TechnologyDescText_Common",
           "Key": "DESC_RECIPE_SPHERE2_TextData",
-          "SourceString": "Utensílio que pode ser arremessado para capturar Pals.\r\nUm modelo de funcionalidade melhorada que permite capturar mais Pals.\r\nPara criar isto é preciso ter [<mapObjectName id=|SphereFactory_Black_01|/>].",
-          "LocalizedString": "Utensílio que pode ser arremessado para capturar Pals.\r\nUm modelo de funcionalidade melhorada que permite capturar mais Pals.\r\nPara criar isto é preciso ter [<mapObjectName id=|SphereFactory_Black_01|/>]."
+          "SourceString": "Utensílio que pode ser arremessado para capturar Pals.\r\nUm modelo de funcionalidade melhorada que permite capturar mais Pals.\r\nVocê pode fazê-lo na <mapObjectName id=|SphereFactory_Black_01|/>.",
+          "LocalizedString": "Utensílio que pode ser arremessado para capturar Pals.\r\nUm modelo de funcionalidade melhorada que permite capturar mais Pals.\r\nVocê pode fazê-lo na <mapObjectName id=|SphereFactory_Black_01|/>."
         }
       },
       "DESC_RECIPE_SPHERE3": {
         "TextData": {
           "Namespace": "DT_TechnologyDescText_Common",
           "Key": "DESC_RECIPE_SPHERE3_TextData",
-          "SourceString": "Utensílio que pode ser arremessado para capturar Pals.\r\nPermite capturar Pals de força um tanto elevada.\r\nPara criar isto é preciso ter [<mapObjectName id=|SphereFactory_Black_01|/>].",
-          "LocalizedString": "Utensílio que pode ser arremessado para capturar Pals.\r\nPermite capturar Pals de força um tanto elevada.\r\nPara criar isto é preciso ter [<mapObjectName id=|SphereFactory_Black_01|/>]."
+          "SourceString": "Utensílio que pode ser arremessado para capturar Pals.\r\nPermite capturar Pals de força um tanto elevada.\r\nVocê pode fazê-lo na <mapObjectName id=|SphereFactory_Black_01|/>.",
+          "LocalizedString": "Utensílio que pode ser arremessado para capturar Pals.\r\nPermite capturar Pals de força um tanto elevada.\r\nVocê pode fazê-lo na <mapObjectName id=|SphereFactory_Black_01|/>."
         }
       },
       "DESC_RECIPE_SPHERE4": {
         "TextData": {
           "Namespace": "DT_TechnologyDescText_Common",
           "Key": "DESC_RECIPE_SPHERE4_TextData",
-          "SourceString": "Utensílio que pode ser arremessado para capturar Pals.\r\nPermite capturar inclusive Pals de força bastante elevada.\r\nPara criar isto é preciso ter [<mapObjectName id=|SphereFactory_Black_02|/>].",
-          "LocalizedString": "Utensílio que pode ser arremessado para capturar Pals.\r\nPermite capturar inclusive Pals de força bastante elevada.\r\nPara criar isto é preciso ter [<mapObjectName id=|SphereFactory_Black_02|/>]."
+          "SourceString": "Utensílio que pode ser arremessado para capturar Pals.\r\nPermite capturar inclusive Pals de força bastante elevada.\r\nVocê pode fazê-lo na <mapObjectName id=|SphereFactory_Black_02|/>.",
+          "LocalizedString": "Utensílio que pode ser arremessado para capturar Pals.\r\nPermite capturar inclusive Pals de força bastante elevada.\r\nVocê pode fazê-lo na <mapObjectName id=|SphereFactory_Black_02|/>."
         }
       },
       "DESC_RECIPE_SPHERE5": {
         "TextData": {
           "Namespace": "DT_TechnologyDescText_Common",
           "Key": "DESC_RECIPE_SPHERE5_TextData",
-          "SourceString": "Utensílio que pode ser arremessado para capturar Pals.\r\nDe funcionalidade notável, são poucos os Pals que conseguem escapar.\r\nPara criar isto é preciso ter [<mapObjectName id=|SphereFactory_Black_03|/>].",
-          "LocalizedString": "Utensílio que pode ser arremessado para capturar Pals.\r\nDe funcionalidade notável, são poucos os Pals que conseguem escapar.\r\nPara criar isto é preciso ter [<mapObjectName id=|SphereFactory_Black_03|/>]."
+          "SourceString": "Utensílio que pode ser arremessado para capturar Pals.\r\nDe funcionalidade notável, são poucos os Pals que conseguem escapar.\r\nVocê pode fazê-lo na <mapObjectName id=|SphereFactory_Black_03|/>.",
+          "LocalizedString": "Utensílio que pode ser arremessado para capturar Pals.\r\nDe funcionalidade notável, são poucos os Pals que conseguem escapar.\r\nVocê pode fazê-lo na <mapObjectName id=|SphereFactory_Black_03|/>."
         }
       },
       "DESC_RECIPE_SPHERE6": {
         "TextData": {
           "Namespace": "DT_TechnologyDescText_Common",
           "Key": "DESC_RECIPE_SPHERE6_TextData",
-          "SourceString": "Utensílio que pode ser arremessado para capturar Pals.\r\nNão há praticamente nenhum Pal capaz de escapar desta esfera.\r\nPara criar isto é preciso ter [<mapObjectName id=|SphereFactory_Black_03|/>].",
-          "LocalizedString": "Utensílio que pode ser arremessado para capturar Pals.\r\nNão há praticamente nenhum Pal capaz de escapar desta esfera.\r\nPara criar isto é preciso ter [<mapObjectName id=|SphereFactory_Black_03|/>]."
+          "SourceString": "Utensílio que pode ser arremessado para capturar Pals.\r\nCom funcionalidade avançada, não deixa escapar praticamente nenhum Pal.\r\nVocê pode fazê-lo na <mapObjectName id=|SphereFactory_Black_03|/>.",
+          "LocalizedString": "Utensílio que pode ser arremessado para capturar Pals.\r\nCom funcionalidade avançada, não deixa escapar praticamente nenhum Pal.\r\nVocê pode fazê-lo na <mapObjectName id=|SphereFactory_Black_03|/>."
         }
       },
       "DESC_RECIPE_DefenseWait": {
@@ -624,8 +624,8 @@
         "TextData": {
           "Namespace": "DT_TechnologyDescText_Common",
           "Key": "DESC_RECIPE_SHOTGUN2_TextData",
-          "SourceString": "Espingarda mais poderosa, com maior capacidade de munição.\r\nSeu dano por segundo à curta distância é imbatível.\r\nPara criar isto é preciso ter [<mapObjectName id=|WeaponFactory_Dirty_02|/>].",
-          "LocalizedString": "Espingarda mais poderosa, com maior capacidade de munição.\r\nSeu dano por segundo à curta distância é imbatível.\r\nPara criar isto é preciso ter [<mapObjectName id=|WeaponFactory_Dirty_02|/>]."
+          "SourceString": "Espingarda mais poderosa, com maior capacidade de munição.\r\nSeu dano por segundo à curta distância é imbatível.\r\nVocê pode fazê-la na <mapObjectName id=|WeaponFactory_Dirty_02|/>.",
+          "LocalizedString": "Espingarda mais poderosa, com maior capacidade de munição.\r\nSeu dano por segundo à curta distância é imbatível.\r\nVocê pode fazê-la na <mapObjectName id=|WeaponFactory_Dirty_02|/>."
         }
       },
       "DESC_RECIPE_SNIPER_RIFLE": {
@@ -640,64 +640,64 @@
         "TextData": {
           "Namespace": "DT_TechnologyDescText_Common",
           "Key": "DESC_RECIPE_ROCKET_LAUNCHER_TextData",
-          "SourceString": "<itemName id=|Launcher_Default|/> que permite ataques explosivos poderosos à longa distância.\r\nPara criar isto é preciso ter [<mapObjectName id=|WeaponFactory_Dirty_03|/>].",
-          "LocalizedString": "<itemName id=|Launcher_Default|/> que permite ataques explosivos poderosos à longa distância.\r\nPara criar isto é preciso ter [<mapObjectName id=|WeaponFactory_Dirty_03|/>]."
+          "SourceString": "<itemName id=|Launcher_Default|/> que permite ataques explosivos poderosos à longa distância.\r\nVocê pode fazê-lo na <mapObjectName id=|WeaponFactory_Dirty_03|/>.",
+          "LocalizedString": "<itemName id=|Launcher_Default|/> que permite ataques explosivos poderosos à longa distância.\r\nVocê pode fazê-lo na <mapObjectName id=|WeaponFactory_Dirty_03|/>."
         }
       },
       "DESC_RECIPE_LAUNCHERBULLET": {
         "TextData": {
           "Namespace": "DT_TechnologyDescText_Common",
           "Key": "DESC_RECIPE_LAUNCHERBULLET_TextData",
-          "SourceString": "Projétil usado com [<itemName id=|Launcher_Default|/>].\r\nPara criar isto é preciso ter [<mapObjectName id=|WeaponFactory_Dirty_03|/>].",
-          "LocalizedString": "Projétil usado com [<itemName id=|Launcher_Default|/>].\r\nPara criar isto é preciso ter [<mapObjectName id=|WeaponFactory_Dirty_03|/>]."
+          "SourceString": "Projétil usado com <itemName id=|Launcher_Default|/> e armas similares.\r\nVocê pode fazê-lo na <mapObjectName id=|WeaponFactory_Dirty_03|/>.",
+          "LocalizedString": "Projétil usado com <itemName id=|Launcher_Default|/> e armas similares.\r\nVocê pode fazê-lo na <mapObjectName id=|WeaponFactory_Dirty_03|/>."
         }
       },
       "DESC_RECIPE_SPHERE_LAUNCHER": {
         "TextData": {
           "Namespace": "DT_TechnologyDescText_Common",
           "Key": "DESC_RECIPE_SPHERE_LAUNCHER_TextData",
-          "SourceString": "Novo modelo de lançador que dispara várias esferas ao mesmo tempo.\r\nPermite capturar bandos de Pals.\r\nPara criar isto é preciso ter [<mapObjectName id=|WeaponFactory_Dirty_02|/>].",
-          "LocalizedString": "Novo modelo de lançador que dispara várias esferas ao mesmo tempo.\r\nPermite capturar bandos de Pals.\r\nPara criar isto é preciso ter [<mapObjectName id=|WeaponFactory_Dirty_02|/>]."
+          "SourceString": "Novo modelo de lançador que dispara várias esferas ao mesmo tempo.\r\nPermite capturar bandos de Pal.\r\nVocê pode fazê-lo na <mapObjectName id=|WeaponFactory_Dirty_02|/>.",
+          "LocalizedString": "Novo modelo de lançador que dispara várias esferas ao mesmo tempo.\r\nPermite capturar bandos de Pal.\r\nVocê pode fazê-lo na <mapObjectName id=|WeaponFactory_Dirty_02|/>."
         }
       },
       "DESC_RECIPE_SPHERE_LAUNCHER_ONCE": {
         "TextData": {
           "Namespace": "DT_TechnologyDescText_Common",
           "Key": "DESC_RECIPE_SPHERE_LAUNCHER_ONCE_TextData",
-          "SourceString": "Lançador usado para disparar esferas.\r\nPermite capturar inclusive Pals mais distantes.\r\nPara criar isto é preciso ter [<mapObjectName id=|WeaponFactory_Dirty_01|/>].",
-          "LocalizedString": "Lançador usado para disparar esferas.\r\nPermite capturar inclusive Pals mais distantes.\r\nPara criar isto é preciso ter [<mapObjectName id=|WeaponFactory_Dirty_01|/>]."
+          "SourceString": "Lançador usado para disparar esferas.\r\nPermite capturar inclusive Pals mais distantes.\r\nVocê pode fazê-lo na <mapObjectName id=|WeaponFactory_Dirty_01|/>.",
+          "LocalizedString": "Lançador usado para disparar esferas.\r\nPermite capturar inclusive Pals mais distantes.\r\nVocê pode fazê-lo na <mapObjectName id=|WeaponFactory_Dirty_01|/>."
         }
       },
       "DESC_RECIPE_HOMING_SPHERE_LAUNCHER": {
         "TextData": {
           "Namespace": "DT_TechnologyDescText_Common",
           "Key": "DESC_RECIPE_HOMING_SPHERE_LAUNCHER_TextData",
-          "SourceString": "Lançador usado para disparar esferas.\r\nAs esferas disparadas perseguem Pals.\r\nPara criar isto é preciso ter [<mapObjectName id=|WeaponFactory_Dirty_03|/>].",
-          "LocalizedString": "Lançador usado para disparar esferas.\r\nAs esferas disparadas perseguem Pals.\r\nPara criar isto é preciso ter [<mapObjectName id=|WeaponFactory_Dirty_03|/>]."
+          "SourceString": "Lançador usado para disparar esferas.\r\nAs esferas disparadas perseguem Pals.\r\nVocê pode fazê-lo na <mapObjectName id=|WeaponFactory_Dirty_03|/>.",
+          "LocalizedString": "Lançador usado para disparar esferas.\r\nAs esferas disparadas perseguem Pals.\r\nVocê pode fazê-lo na <mapObjectName id=|WeaponFactory_Dirty_03|/>."
         }
       },
       "DESC_RECIPE_BOWGUN": {
         "TextData": {
           "Namespace": "DT_TechnologyDescText_Common",
           "Key": "DESC_RECIPE_BOWGUN_TextData",
-          "SourceString": "Permite disparar [<itemName id=|Arrow|/>] sem esforço nenhum.\r\nRequer algum tempo para ser armada, mas garante um golpe potente.\r\nPara criar isto é preciso ter [<mapObjectName id=|Factory_Hard_01|/>].",
-          "LocalizedString": "Permite disparar [<itemName id=|Arrow|/>] sem esforço nenhum.\r\nRequer algum tempo para ser armada, mas garante um golpe potente.\r\nPara criar isto é preciso ter [<mapObjectName id=|Factory_Hard_01|/>]."
+          "SourceString": "Permite disparar <itemName id=|Arrow|/> sem esforço nenhum.\r\nRequer algum tempo para ser armada, mas garante um golpe potente.\r\nVocê pode fazê-la na <mapObjectName id=|Factory_Hard_01|/>.",
+          "LocalizedString": "Permite disparar <itemName id=|Arrow|/> sem esforço nenhum.\r\nRequer algum tempo para ser armada, mas garante um golpe potente.\r\nVocê pode fazê-la na <mapObjectName id=|Factory_Hard_01|/>."
         }
       },
       "DESC_RECIPE_SWORD": {
         "TextData": {
           "Namespace": "DT_TechnologyDescText_Common",
           "Key": "DESC_RECIPE_SWORD_TextData",
-          "SourceString": "[<itemName id=|Sword|/>] para combate à curta distância.\r\nSeu gume é excepcional! Quanto mais você se aproximar do inimigo, maior o perigo.\r\nPara criar isto é preciso ter [<mapObjectName id=|WeaponFactory_Dirty_01|/>].",
-          "LocalizedString": "[<itemName id=|Sword|/>] para combate à curta distância.\r\nSeu gume é excepcional! Quanto mais você se aproximar do inimigo, maior o perigo.\r\nPara criar isto é preciso ter [<mapObjectName id=|WeaponFactory_Dirty_01|/>]."
+          "SourceString": "<itemName id=|Sword|/> para combate à curta distância.\r\nSeu gume é excepcional! Quanto mais você se aproximar do inimigo, maior o perigo.\r\nVocê pode fazê-la na <mapObjectName id=|WeaponFactory_Dirty_01|/>.",
+          "LocalizedString": "<itemName id=|Sword|/> para combate à curta distância.\r\nSeu gume é excepcional! Quanto mais você se aproximar do inimigo, maior o perigo.\r\nVocê pode fazê-la na <mapObjectName id=|WeaponFactory_Dirty_01|/>."
         }
       },
       "DESC_RECIPE_ASSAULTRIFLE": {
         "TextData": {
           "Namespace": "DT_TechnologyDescText_Common",
           "Key": "DESC_RECIPE_ASSAULTRIFLE_TextData",
-          "SourceString": "<itemName id=|AssaultRifle_Default1|/> que domina os inimigos com uma cadência de tiro esmagadora.\r\nIdeal para batalhas contra adversários poderosos.\r\nPara criar isto é preciso ter [<mapObjectName id=|WeaponFactory_Dirty_02|/>].",
-          "LocalizedString": "<itemName id=|AssaultRifle_Default1|/> que domina os inimigos com uma cadência de tiro esmagadora.\r\nIdeal para batalhas contra adversários poderosos.\r\nPara criar isto é preciso ter [<mapObjectName id=|WeaponFactory_Dirty_02|/>]."
+          "SourceString": "<itemName id=|AssaultRifle_Default1|/> que domina os inimigos com uma cadência de tiro esmagadora.\r\nIdeal para batalhas contra adversários poderosos.\r\nVocê pode fazê-lo na <mapObjectName id=|WeaponFactory_Dirty_02|/>.",
+          "LocalizedString": "<itemName id=|AssaultRifle_Default1|/> que domina os inimigos com uma cadência de tiro esmagadora.\r\nIdeal para batalhas contra adversários poderosos.\r\nVocê pode fazê-lo na <mapObjectName id=|WeaponFactory_Dirty_02|/>."
         }
       },
       "DESC_RECIPE_STEAL_INGOT": {
@@ -1360,16 +1360,16 @@
         "TextData": {
           "Namespace": "DT_TechnologyDescText_Common",
           "Key": "DESC_RECIPE_HANDGUNBULLET_TextData",
-          "SourceString": "Projétil usado com [<itemName id=|HandGun_Default|/>] e armas similares.\r\nPara criar isto é preciso ter [<mapObjectName id=|WeaponFactory_Dirty_01|/>].",
-          "LocalizedString": "Projétil usado com [<itemName id=|HandGun_Default|/>] e armas similares.\r\nPara criar isto é preciso ter [<mapObjectName id=|WeaponFactory_Dirty_01|/>]."
+          "SourceString": "Projétil usado com <itemName id=|HandGun_Default|/> e armas similares.\r\nVocê pode fazê-lo na <mapObjectName id=|WeaponFactory_Dirty_01|/>.",
+          "LocalizedString": "Projétil usado com <itemName id=|HandGun_Default|/> e armas similares.\r\nVocê pode fazê-lo na <mapObjectName id=|WeaponFactory_Dirty_01|/>."
         }
       },
       "DESC_RECIPE_RoughBullet": {
         "TextData": {
           "Namespace": "DT_TechnologyDescText_Common",
           "Key": "DESC_RECIPE_RoughBullet_TextData",
-          "SourceString": "Projétil usado com [<itemName id=|Musket|/>], [<itemName id=|MakeshiftHandgun|/>] e armas similares.\r\nPara criar isto é preciso ter [<mapObjectName id=|WeaponFactory_Dirty_01|/>].",
-          "LocalizedString": "Projétil usado com [<itemName id=|Musket|/>], [<itemName id=|MakeshiftHandgun|/>] e armas similares.\r\nPara criar isto é preciso ter [<mapObjectName id=|WeaponFactory_Dirty_01|/>]."
+          "SourceString": "Projétil usado com <itemName id=|Musket|/>, <itemName id=|MakeshiftHandgun|/> e armas similares.\r\nVocê pode fazê-lo na <mapObjectName id=|WeaponFactory_Dirty_01|/>.",
+          "LocalizedString": "Projétil usado com <itemName id=|Musket|/>, <itemName id=|MakeshiftHandgun|/> e armas similares.\r\nVocê pode fazê-lo na <mapObjectName id=|WeaponFactory_Dirty_01|/>."
         }
       },
       "DESC_RECIPE_MachingunBullet": {
@@ -1384,8 +1384,8 @@
         "TextData": {
           "Namespace": "DT_TechnologyDescText_Common",
           "Key": "DESC_RECIPE_AssaultRifleBullet_TextData",
-          "SourceString": "Projétil usado com [<itemName id=|AssaultRifle_Default1|/>] e armas similares.\r\nPara criar isto é preciso ter [<mapObjectName id=|WeaponFactory_Dirty_02|/>].",
-          "LocalizedString": "Projétil usado com [<itemName id=|AssaultRifle_Default1|/>] e armas similares.\r\nPara criar isto é preciso ter [<mapObjectName id=|WeaponFactory_Dirty_02|/>]."
+          "SourceString": "Projétil usado com <itemName id=|AssaultRifle_Default1|/> e armas similares.\r\nVocê pode fazê-lo na <mapObjectName id=|WeaponFactory_Dirty_02|/>.",
+          "LocalizedString": "Projétil usado com <itemName id=|AssaultRifle_Default1|/> e armas similares.\r\nVocê pode fazê-lo na <mapObjectName id=|WeaponFactory_Dirty_02|/>."
         }
       },
       "DESC_RECIPE_MagnumBullet": {
@@ -1504,8 +1504,8 @@
         "TextData": {
           "Namespace": "DT_TechnologyDescText_Common",
           "Key": "DESC_RECIPE_HandTorch_TextData",
-          "SourceString": "Ilumina as noites escuras e protege o corpo contra o frio.\r\nTambém pode ser usada em combate à curta distância.\r\nPara criar isto é preciso ter [<mapObjectName id=|WorkBench|/>].",
-          "LocalizedString": "Ilumina as noites escuras e protege o corpo contra o frio.\r\nTambém pode ser usada em combate à curta distância.\r\nPara criar isto é preciso ter [<mapObjectName id=|WorkBench|/>]."
+          "SourceString": "Ilumina as noites escuras e protege o corpo contra o frio.\r\nTambém pode ser usada em combate à curta distância.\r\nVocê pode fazê-la na <mapObjectName id=|WorkBench|/>.",
+          "LocalizedString": "Ilumina as noites escuras e protege o corpo contra o frio.\r\nTambém pode ser usada em combate à curta distância.\r\nVocê pode fazê-la na <mapObjectName id=|WorkBench|/>."
         }
       },
       "DESC_RECIPE_BuildableGoddessStatue": {
@@ -1632,16 +1632,16 @@
         "TextData": {
           "Namespace": "DT_TechnologyDescText_Common",
           "Key": "DESC_RECIPE_Spear_2_TextData",
-          "SourceString": "Lança útil em combates à curta distância.\r\nÉ feita de metal, contando com poder de ataque melhorado.\r\nPara criar isto é preciso ter [<mapObjectName id=|Factory_Hard_01|/>].",
-          "LocalizedString": "Lança útil em combates à curta distância.\r\nÉ feita de metal, contando com poder de ataque melhorado.\r\nPara criar isto é preciso ter [<mapObjectName id=|Factory_Hard_01|/>]."
+          "SourceString": "Lança útil em combates à curta distância.\r\nÉ feita de metal, contando com poder de ataque melhorado.\r\nVocê pode fazê-la na <mapObjectName id=|Factory_Hard_01|/>.",
+          "LocalizedString": "Lança útil em combates à curta distância.\r\nÉ feita de metal, contando com poder de ataque melhorado.\r\nVocê pode fazê-la na <mapObjectName id=|Factory_Hard_01|/>."
         }
       },
       "DESC_RECIPE_Spear_3": {
         "TextData": {
           "Namespace": "DT_TechnologyDescText_Common",
           "Key": "DESC_RECIPE_Spear_3_TextData",
-          "SourceString": "Lança útil em combates à curta distância.\r\nÉ feita de metal de qualidade, contando com poder de ataque melhorado.\r\nPara criar isto é preciso ter [<mapObjectName id=|Factory_Hard_02|/>].",
-          "LocalizedString": "Lança útil em combates à curta distância.\r\nÉ feita de metal de qualidade, contando com poder de ataque melhorado.\r\nPara criar isto é preciso ter [<mapObjectName id=|Factory_Hard_02|/>]."
+          "SourceString": "Lança útil em combates à curta distância.\r\nÉ feita de metal de qualidade, contando com poder de ataque melhorado.\r\nVocê pode fazê-la na <mapObjectName id=|Factory_Hard_02|/>.",
+          "LocalizedString": "Lança útil em combates à curta distância.\r\nÉ feita de metal de qualidade, contando com poder de ataque melhorado.\r\nVocê pode fazê-la na <mapObjectName id=|Factory_Hard_02|/>."
         }
       },
       "DESC_RECIPE_Lantern": {
@@ -2600,8 +2600,8 @@
         "TextData": {
           "Namespace": "DT_TechnologyDescText_Common",
           "Key": "DESC_RECIPE_Musket_TextData",
-          "SourceString": "Arma simples e ultrapassada.\r\nCada disparo é poderoso, mas seu tempo de recarga é muito longo.\r\nPara criar isto é preciso ter [<mapObjectName id=|WeaponFactory_Dirty_01|/>].",
-          "LocalizedString": "Arma simples e ultrapassada.\r\nCada disparo é poderoso, mas seu tempo de recarga é muito longo.\r\nPara criar isto é preciso ter [<mapObjectName id=|WeaponFactory_Dirty_01|/>]."
+          "SourceString": "Arma simples e ultrapassada.\r\nCada disparo é poderoso, mas seu tempo de recarga é muito longo.\r\nVocê pode fazê-la na <mapObjectName id=|WeaponFactory_Dirty_01|/>.",
+          "LocalizedString": "Arma simples e ultrapassada.\r\nCada disparo é poderoso, mas seu tempo de recarga é muito longo.\r\nVocê pode fazê-la na <mapObjectName id=|WeaponFactory_Dirty_01|/>."
         }
       },
       "DESC_RECIPE_MeatCutterKnife": {
@@ -3984,88 +3984,88 @@
         "TextData": {
           "Namespace": "DT_TechnologyDescText_Common",
           "Key": "DESC_RECIPE_SPHERE7_TextData",
-          "SourceString": "Utensílio que pode ser arremessado para capturar Pals.\r\nDe funcionalidade excepcional, permite capturar todo tipo de Pal.\r\nPara criar isto é preciso ter [<mapObjectName id=|SphereFactory_Black_03|/>].",
-          "LocalizedString": "Utensílio que pode ser arremessado para capturar Pals.\r\nDe funcionalidade excepcional, permite capturar todo tipo de Pal.\r\nPara criar isto é preciso ter [<mapObjectName id=|SphereFactory_Black_03|/>]."
+          "SourceString": "Utensílio que pode ser arremessado para capturar Pals.\r\nGozando de funcionalidade impressionante, permite capturar praticamente todo tipo de Pal.\r\nVocê pode fazê-lo na <mapObjectName id=|SphereFactory_Black_03|/>.",
+          "LocalizedString": "Utensílio que pode ser arremessado para capturar Pals.\r\nGozando de funcionalidade impressionante, permite capturar praticamente todo tipo de Pal.\r\nVocê pode fazê-lo na <mapObjectName id=|SphereFactory_Black_03|/>."
         }
       },
       "DESC_RECIPE_ARMOR6": {
         "TextData": {
           "Namespace": "DT_TechnologyDescText_Common",
           "Key": "DESC_RECIPE_ARMOR6_TextData",
-          "SourceString": "Armadura feita de <itemName id=|Plastic|/>.\r\nAlém da defesa melhorada, também conseguiram reduzir seu peso.\r\nPara criar isto é preciso ter [<mapObjectName id=|Factory_Hard_03|/>].",
-          "LocalizedString": "Armadura feita de <itemName id=|Plastic|/>.\r\nAlém da defesa melhorada, também conseguiram reduzir seu peso.\r\nPara criar isto é preciso ter [<mapObjectName id=|Factory_Hard_03|/>]."
+          "SourceString": "Armadura feita de <itemName id=|Plastic|/>.\r\nAlém da defesa melhorada, também conseguiram reduzir seu peso.\r\nVocê pode fazê-la na <mapObjectName id=|Factory_Hard_03|/>.",
+          "LocalizedString": "Armadura feita de <itemName id=|Plastic|/>.\r\nAlém da defesa melhorada, também conseguiram reduzir seu peso.\r\nVocê pode fazê-la na <mapObjectName id=|Factory_Hard_03|/>."
         }
       },
       "DESC_RECIPE_GrenadeLauncher": {
         "TextData": {
           "Namespace": "DT_TechnologyDescText_Common",
           "Key": "DESC_RECIPE_GrenadeLauncher_TextData",
-          "SourceString": "Capaz de disparar granadas que causam explosões em grande área.\r\nÚtil ao enfrentar vários inimigos ao mesmo tempo.\r\nPara criar isto é preciso ter [<mapObjectName id=|WeaponFactory_Dirty_03|/>].",
-          "LocalizedString": "Capaz de disparar granadas que causam explosões em grande área.\r\nÚtil ao enfrentar vários inimigos ao mesmo tempo.\r\nPara criar isto é preciso ter [<mapObjectName id=|WeaponFactory_Dirty_03|/>]."
+          "SourceString": "Capaz de disparar granadas que causam explosões em grande área.\r\nÚtil ao enfrentar vários inimigos ao mesmo tempo.\r\nVocê pode fazê-lo na <mapObjectName id=|WeaponFactory_Dirty_03|/>.",
+          "LocalizedString": "Capaz de disparar granadas que causam explosões em grande área.\r\nÚtil ao enfrentar vários inimigos ao mesmo tempo.\r\nVocê pode fazê-lo na <mapObjectName id=|WeaponFactory_Dirty_03|/>."
         }
       },
       "DESC_RECIPE_GuidedMissileLauncher": {
         "TextData": {
           "Namespace": "DT_TechnologyDescText_Common",
           "Key": "DESC_RECIPE_GuidedMissileLauncher_TextData",
-          "SourceString": "Capaz de disparar mísseis que perseguem o inimigo automaticamente.\r\nOs mísseis explodem ao contato, causando dano em grande área.\r\nPara criar isto é preciso ter [<mapObjectName id=|WeaponFactory_Dirty_03|/>].",
-          "LocalizedString": "Capaz de disparar mísseis que perseguem o inimigo automaticamente.\r\nOs mísseis explodem ao contato, causando dano em grande área.\r\nPara criar isto é preciso ter [<mapObjectName id=|WeaponFactory_Dirty_03|/>]."
+          "SourceString": "Capaz de disparar mísseis que perseguem o inimigo automaticamente.\r\nOs mísseis explodem ao contato, causando dano em grande área.\r\nVocê pode fazê-lo na <mapObjectName id=|WeaponFactory_Dirty_03|/>.",
+          "LocalizedString": "Capaz de disparar mísseis que perseguem o inimigo automaticamente.\r\nOs mísseis explodem ao contato, causando dano em grande área.\r\nVocê pode fazê-lo na <mapObjectName id=|WeaponFactory_Dirty_03|/>."
         }
       },
       "DESC_RECIPE_HELMET6": {
         "TextData": {
           "Namespace": "DT_TechnologyDescText_Common",
           "Key": "DESC_RECIPE_HELMET6_TextData",
-          "SourceString": "Capacete feito de <itemName id=|Plastic|/>.\r\nAlém da defesa melhorada, também conseguiram reduzir seu peso.\r\nPara criar isto é preciso ter [<mapObjectName id=|Factory_Hard_03|/>].",
-          "LocalizedString": "Capacete feito de <itemName id=|Plastic|/>.\r\nAlém da defesa melhorada, também conseguiram reduzir seu peso.\r\nPara criar isto é preciso ter [<mapObjectName id=|Factory_Hard_03|/>]."
+          "SourceString": "Capacete feito de <itemName id=|Plastic|/>.\r\nAlém da defesa melhorada, também conseguiram reduzir seu peso.\r\nVocê pode fazê-lo na <mapObjectName id=|Factory_Hard_03|/>.",
+          "LocalizedString": "Capacete feito de <itemName id=|Plastic|/>.\r\nAlém da defesa melhorada, também conseguiram reduzir seu peso.\r\nVocê pode fazê-lo na <mapObjectName id=|Factory_Hard_03|/>."
         }
       },
       "DESC_RECIPE_LaserRifle": {
         "TextData": {
           "Namespace": "DT_TechnologyDescText_Common",
           "Key": "DESC_RECIPE_LaserRifle_TextData",
-          "SourceString": "Arma que dispara lasers.\r\nPossui poder de fogo elevado e é fácil de usar.\r\nPara criar isto é preciso ter [<mapObjectName id=|WeaponFactory_Dirty_03|/>].",
-          "LocalizedString": "Arma que dispara lasers.\r\nPossui poder de fogo elevado e é fácil de usar.\r\nPara criar isto é preciso ter [<mapObjectName id=|WeaponFactory_Dirty_03|/>]."
+          "SourceString": "Arma que dispara lasers.\r\nPossui poder de fogo elevado e é fácil de usar.\r\nVocê pode fazê-la na <mapObjectName id=|WeaponFactory_Dirty_03|/>.",
+          "LocalizedString": "Arma que dispara lasers.\r\nPossui poder de fogo elevado e é fácil de usar.\r\nVocê pode fazê-la na <mapObjectName id=|WeaponFactory_Dirty_03|/>."
         }
       },
       "DESC_RECIPE_Flamethrower": {
         "TextData": {
           "Namespace": "DT_TechnologyDescText_Common",
           "Key": "DESC_RECIPE_Flamethrower_TextData",
-          "SourceString": "<itemName id=|Flamethrower|/> que dispara fogo à longa distância.\r\nPode provocar queimaduras em seus alvos.\r\nPara criar isto é preciso ter [<mapObjectName id=|WeaponFactory_Dirty_03|/>].",
-          "LocalizedString": "<itemName id=|Flamethrower|/> que dispara fogo à longa distância.\r\nPode provocar queimaduras em seus alvos.\r\nPara criar isto é preciso ter [<mapObjectName id=|WeaponFactory_Dirty_03|/>]."
+          "SourceString": "<itemName id=|Flamethrower|/> que dispara fogo a longas distâncias.\r\nPode provocar queimaduras em seus alvos.\r\nVocê pode fazê-lo na <mapObjectName id=|WeaponFactory_Dirty_03|/>.",
+          "LocalizedString": "<itemName id=|Flamethrower|/> que dispara fogo a longas distâncias.\r\nPode provocar queimaduras em seus alvos.\r\nVocê pode fazê-lo na <mapObjectName id=|WeaponFactory_Dirty_03|/>."
         }
       },
       "DESC_RECIPE_ARMOR6_Heat": {
         "TextData": {
           "Namespace": "DT_TechnologyDescText_Common",
           "Key": "DESC_RECIPE_ARMOR6_Heat_TextData",
-          "SourceString": "[<itemName id=|PlasticArmor|/>] melhorada.\r\nProporciona elevada resistência ao calor.\r\nPara criar isto é preciso ter [<mapObjectName id=|Factory_Hard_03|/>].",
-          "LocalizedString": "[<itemName id=|PlasticArmor|/>] melhorada.\r\nProporciona elevada resistência ao calor.\r\nPara criar isto é preciso ter [<mapObjectName id=|Factory_Hard_03|/>]."
+          "SourceString": "<itemName id=|PlasticArmor|/> melhorada.\r\nProporciona elevada resistência ao calor.\r\nVocê pode fazê-la na <mapObjectName id=|Factory_Hard_03|/>.",
+          "LocalizedString": "<itemName id=|PlasticArmor|/> melhorada.\r\nProporciona elevada resistência ao calor.\r\nVocê pode fazê-la na <mapObjectName id=|Factory_Hard_03|/>."
         }
       },
       "DESC_RECIPE_ARMOR6_Cold": {
         "TextData": {
           "Namespace": "DT_TechnologyDescText_Common",
           "Key": "DESC_RECIPE_ARMOR6_Cold_TextData",
-          "SourceString": "[<itemName id=|PlasticArmor|/>] melhorada.\r\nPermite suportar até o frio congelante.\r\nPara criar isto é preciso ter [<mapObjectName id=|Factory_Hard_03|/>].",
-          "LocalizedString": "[<itemName id=|PlasticArmor|/>] melhorada.\r\nPermite suportar até o frio congelante.\r\nPara criar isto é preciso ter [<mapObjectName id=|Factory_Hard_03|/>]."
+          "SourceString": "<itemName id=|PlasticArmor|/> melhorada.\r\nPermite suportar até o frio congelante.\r\nVocê pode fazê-la na <mapObjectName id=|Factory_Hard_03|/>.",
+          "LocalizedString": "<itemName id=|PlasticArmor|/> melhorada.\r\nPermite suportar até o frio congelante.\r\nVocê pode fazê-la na <mapObjectName id=|Factory_Hard_03|/>."
         }
       },
       "DESC_RECIPE_ARMOR6_Weight": {
         "TextData": {
           "Namespace": "DT_TechnologyDescText_Common",
           "Key": "DESC_RECIPE_ARMOR6_Weight_TextData",
-          "SourceString": "[<itemName id=|PlasticArmor|/>] melhorada.\r\nAumenta sua capacidade de carga.\r\nPara criar isto é preciso ter [<mapObjectName id=|Factory_Hard_03|/>].",
-          "LocalizedString": "[<itemName id=|PlasticArmor|/>] melhorada.\r\nAumenta sua capacidade de carga.\r\nPara criar isto é preciso ter [<mapObjectName id=|Factory_Hard_03|/>]."
+          "SourceString": "<itemName id=|PlasticArmor|/> melhorada.\r\nAumenta sua capacidade de carga.\r\nVocê pode fazê-la na <mapObjectName id=|Factory_Hard_03|/>.",
+          "LocalizedString": "<itemName id=|PlasticArmor|/> melhorada.\r\nAumenta sua capacidade de carga.\r\nVocê pode fazê-la na <mapObjectName id=|Factory_Hard_03|/>."
         }
       },
       "DESC_RECIPE_GatlingGun": {
         "TextData": {
           "Namespace": "DT_TechnologyDescText_Common",
           "Key": "DESC_RECIPE_GatlingGun_TextData",
-          "SourceString": "Gatling Gun cuja elevada cadência de tiro permite realizar ataques neutralizadores.\r\nÉ capaz de transformar os inimigos em peneira.\r\nPara criar isto é preciso ter [<mapObjectName id=|WeaponFactory_Dirty_03|/>].",
-          "LocalizedString": "Gatling Gun cuja elevada cadência de tiro permite realizar ataques neutralizadores.\r\nÉ capaz de transformar os inimigos em peneira.\r\nPara criar isto é preciso ter [<mapObjectName id=|WeaponFactory_Dirty_03|/>]."
+          "SourceString": "Gatling Gun cuja elevada cadência de tiro permite realizar ataques de supressão.\r\nÉ capaz de transformar os inimigos em peneira.\r\nVocê pode fazê-la na <mapObjectName id=|WeaponFactory_Dirty_03|/>.",
+          "LocalizedString": "Gatling Gun cuja elevada cadência de tiro permite realizar ataques de supressão.\r\nÉ capaz de transformar os inimigos em peneira.\r\nVocê pode fazê-la na <mapObjectName id=|WeaponFactory_Dirty_03|/>."
         }
       },
       "DESC_RECIPE_Glass_Houseset": {
@@ -4080,8 +4080,8 @@
         "TextData": {
           "Namespace": "DT_TechnologyDescText_Common",
           "Key": "DESC_RECIPE_Launcher_Meteor_TextData",
-          "SourceString": "Arma surreal criada pelo processamento de meteoritos.\r\nAo atingir o alvo, causa uma explosão semelhante à de um meteorito.\r\nPara criar isto é preciso ter [<mapObjectName id=|WeaponFactory_Dirty_02|/>].",
-          "LocalizedString": "Arma surreal criada pelo processamento de meteoritos.\r\nAo atingir o alvo, causa uma explosão semelhante à de um meteorito.\r\nPara criar isto é preciso ter [<mapObjectName id=|WeaponFactory_Dirty_02|/>]."
+          "SourceString": "Arma absurda criada pelo processamento de meteoritos.\r\nAo atingir o alvo, causa uma explosão semelhante à de um meteorito.\r\nVocê pode fazê-la na <mapObjectName id=|WeaponFactory_Dirty_02|/>.",
+          "LocalizedString": "Arma absurda criada pelo processamento de meteoritos.\r\nAo atingir o alvo, causa uma explosão semelhante à de um meteorito.\r\nVocê pode fazê-la na <mapObjectName id=|WeaponFactory_Dirty_02|/>."
         }
       },
       "DESC_RECIPE_Booth": {
@@ -4226,6 +4226,486 @@
           "Key": "DESC_RECIPE_OctaviaSet02_TextData",
           "SourceString": "[Colaboração com ULTRAKILL]\r\nKit com <itemName id=|Octavia002_Armor|/>\r\ne <itemName id=|OctaviaShotgun|/>.",
           "LocalizedString": "[Colaboração com ULTRAKILL]\r\nKit com <itemName id=|Octavia002_Armor|/>\r\ne <itemName id=|OctaviaShotgun|/>."
+        }
+      },
+      "DESC_RECIPE_BronzeSword": {
+        "TextData": {
+          "Namespace": "DT_TechnologyDescText_Common",
+          "Key": "DESC_RECIPE_BronzeSword_TextData",
+          "SourceString": "Espada para combate à curta distância.\r\nSeu gume não pode ser subestimado!\r\nQuanto mais você se aproximar do inimigo, maior o perigo.",
+          "LocalizedString": "Espada para combate à curta distância.\r\nSeu gume não pode ser subestimado!\r\nQuanto mais você se aproximar do inimigo, maior o perigo."
+        }
+      },
+      "DESC_RECIPE_Bat3": {
+        "TextData": {
+          "Namespace": "DT_TechnologyDescText_Common",
+          "Key": "DESC_RECIPE_Bat3_TextData",
+          "SourceString": "<itemName id=|Bat3|/> útil também em combate à curta distância.\r\nSe encontrar alguém de quem não goste, é só dar uma surra com isto.",
+          "LocalizedString": "<itemName id=|Bat3|/> útil também em combate à curta distância.\r\nSe encontrar alguém de quem não goste, é só dar uma surra com isto."
+        }
+      },
+      "DESC_RECIPE_Spear_ForestBoss2": {
+        "TextData": {
+          "Namespace": "DT_TechnologyDescText_Common",
+          "Key": "DESC_RECIPE_Spear_ForestBoss2_TextData",
+          "SourceString": "Versão reforçada da lança adorada por Lily.\r\nÉ com esta arma que ela transforma em peneira aqueles que menosprezam Pals.",
+          "LocalizedString": "Versão reforçada da lança adorada por Lily.\r\nÉ com esta arma que ela transforma em peneira aqueles que menosprezam Pals."
+        }
+      },
+      "DESC_RECIPE_Supplement": {
+        "TextData": {
+          "Namespace": "DT_TechnologyDescText_Common",
+          "Key": "DESC_RECIPE_Supplement_TextData",
+          "SourceString": "<itemName id=|Supplement|/> que, quando bebido, mantém a barriga cheia por tempo limitado.\r\nEsta bebida encorpada contém diversos nutrientes condensados e protege contra a fome durante expedições.",
+          "LocalizedString": "<itemName id=|Supplement|/> que, quando bebido, mantém a barriga cheia por tempo limitado.\r\nEsta bebida encorpada contém diversos nutrientes condensados e protege contra a fome durante expedições."
+        }
+      },
+      "DESC_RECIPE_FurnitureTree01_Green": {
+        "TextData": {
+          "Namespace": "DT_TechnologyDescText_Common",
+          "Key": "DESC_RECIPE_FurnitureTree01_Green_TextData",
+          "SourceString": "Kit para criar uma base com arquitetura da civilização antiga.\r\nPermite construir as estruturas necessárias para uma casa,\r\ncomo fundação, paredes, telhado e escadas.",
+          "LocalizedString": "Kit para criar uma base com arquitetura da civilização antiga.\r\nPermite construir as estruturas necessárias para uma casa,\r\ncomo fundação, paredes, telhado e escadas."
+        }
+      },
+      "DESC_RECIPE_LaserMiningTool": {
+        "TextData": {
+          "Namespace": "DT_TechnologyDescText_Common",
+          "Key": "DESC_RECIPE_LaserMiningTool_TextData",
+          "SourceString": "Cortador a plasma portátil capaz de focar a energia do plasma e dispará-la.\r\nÉ empregado em diversas áreas, desde a lapidação de minérios até o corte de árvores.",
+          "LocalizedString": "Cortador a plasma portátil capaz de focar a energia do plasma e dispará-la.\r\nÉ empregado em diversas áreas, desde a lapidação de minérios até o corte de árvores."
+        }
+      },
+      "DESC_RECIPE_WingGlider": {
+        "TextData": {
+          "Namespace": "DT_TechnologyDescText_Common",
+          "Key": "DESC_RECIPE_WingGlider_TextData",
+          "SourceString": "Dispositivo com asas que pode ser acoplado às costas para possibilitar o voo.\r\nConsome <itemName id=|WingGlider_Fuel|/> para se propulsionar.",
+          "LocalizedString": "Dispositivo com asas que pode ser acoplado às costas para possibilitar o voo.\r\nConsome <itemName id=|WingGlider_Fuel|/> para se propulsionar."
+        }
+      },
+      "DESC_RECIPE_WingGlider_Fuel": {
+        "TextData": {
+          "Namespace": "DT_TechnologyDescText_Common",
+          "Key": "DESC_RECIPE_WingGlider_Fuel_TextData",
+          "SourceString": "Energia usada para voar com <itemName id=|WingGlider|/>.",
+          "LocalizedString": "Energia usada para voar com <itemName id=|WingGlider|/>."
+        }
+      },
+      "DESC_RECIPE_AncientHelmet": {
+        "TextData": {
+          "Namespace": "DT_TechnologyDescText_Common",
+          "Key": "DESC_RECIPE_AncientHelmet_TextData",
+          "SourceString": "Capacete antigo feito a partir de <itemName id=|SkyislandIngot|/>.\r\nProtege seu usuário com a sabedoria herdada de tempos imemoriais.\r\nSua capacidade defensiva é muito superior à de equipamentos modernos.",
+          "LocalizedString": "Capacete antigo feito a partir de <itemName id=|SkyislandIngot|/>.\r\nProtege seu usuário com a sabedoria herdada de tempos imemoriais.\r\nSua capacidade defensiva é muito superior à de equipamentos modernos."
+        }
+      },
+      "DESC_RECIPE_AncientArmor": {
+        "TextData": {
+          "Namespace": "DT_TechnologyDescText_Common",
+          "Key": "DESC_RECIPE_AncientArmor_TextData",
+          "SourceString": "Armadura antiga feita a partir de <itemName id=|SkyislandIngot|/>.\r\nApresenta uma defesa esmagadora graças ao esmero sem limites da civilização perdida.\r\nÉ a armadura suprema, capaz de enfrentar até mesmo ameaças apocalípticas.",
+          "LocalizedString": "Armadura antiga feita a partir de <itemName id=|SkyislandIngot|/>.\r\nApresenta uma defesa esmagadora graças ao esmero sem limites da civilização perdida.\r\nÉ a armadura suprema, capaz de enfrentar até mesmo ameaças apocalípticas."
+        }
+      },
+      "DESC_RECIPE_AncientArmorHeat": {
+        "TextData": {
+          "Namespace": "DT_TechnologyDescText_Common",
+          "Key": "DESC_RECIPE_AncientArmorHeat_TextData",
+          "SourceString": "<itemName id=|AncientArmor|/> melhorada.\r\nCom uma resistência ao calor aprimorada ainda mais pela tecnologia antiga, resiste até a ambientes escaldantes.",
+          "LocalizedString": "<itemName id=|AncientArmor|/> melhorada.\r\nCom uma resistência ao calor aprimorada ainda mais pela tecnologia antiga, resiste até a ambientes escaldantes."
+        }
+      },
+      "DESC_RECIPE_AncientArmorCold": {
+        "TextData": {
+          "Namespace": "DT_TechnologyDescText_Common",
+          "Key": "DESC_RECIPE_AncientArmorCold_TextData",
+          "SourceString": "<itemName id=|AncientArmor|/> melhorada.\r\nCom uma resistência ao frio aprimorada ainda mais pela tecnologia antiga, mantém suas capacidades até em ambientes de frio intenso.",
+          "LocalizedString": "<itemName id=|AncientArmor|/> melhorada.\r\nCom uma resistência ao frio aprimorada ainda mais pela tecnologia antiga, mantém suas capacidades até em ambientes de frio intenso."
+        }
+      },
+      "DESC_RECIPE_AncientArmorWeight": {
+        "TextData": {
+          "Namespace": "DT_TechnologyDescText_Common",
+          "Key": "DESC_RECIPE_AncientArmorWeight_TextData",
+          "SourceString": "<itemName id=|AncientArmor|/> melhorada.\r\nGraças a mecanismos de suporte antigos, pode carregar muito mais materiais.",
+          "LocalizedString": "<itemName id=|AncientArmor|/> melhorada.\r\nGraças a mecanismos de suporte antigos, pode carregar muito mais materiais."
+        }
+      },
+      "DESC_RECIPE_SkyBow": {
+        "TextData": {
+          "Namespace": "DT_TechnologyDescText_Common",
+          "Key": "DESC_RECIPE_SkyBow_TextData",
+          "SourceString": "Arco criado usando lingotes de soralite.\r\nCom velocidade inicial e poder de penetração muito melhorados, torna possível realizar ataques à longa distância de alta precisão.",
+          "LocalizedString": "Arco criado usando lingotes de soralite.\r\nCom velocidade inicial e poder de penetração muito melhorados, torna possível realizar ataques à longa distância de alta precisão."
+        }
+      },
+      "DESC_RECIPE_SkySubmachineGun": {
+        "TextData": {
+          "Namespace": "DT_TechnologyDescText_Common",
+          "Key": "DESC_RECIPE_SkySubmachineGun_TextData",
+          "SourceString": "Submetralhadora criada usando lingotes de soralite.\r\nPossui maior força de contenção graças ao carregador e à munição melhorados.",
+          "LocalizedString": "Submetralhadora criada usando lingotes de soralite.\r\nPossui maior força de contenção graças ao carregador e à munição melhorados."
+        }
+      },
+      "DESC_RECIPE_SkyShotgun": {
+        "TextData": {
+          "Namespace": "DT_TechnologyDescText_Common",
+          "Key": "DESC_RECIPE_SkyShotgun_TextData",
+          "SourceString": "Espingarda criada usando lingotes de soralite.\r\nApresenta um poder de fogo esmagador em combates a distâncias extremamente reduzidas e também se adapta bem a combates prolongados graças a seu carregador especial.",
+          "LocalizedString": "Espingarda criada usando lingotes de soralite.\r\nApresenta um poder de fogo esmagador em combates a distâncias extremamente reduzidas e também se adapta bem a combates prolongados graças a seu carregador especial."
+        }
+      },
+      "DESC_RECIPE_SkyAssaultRifle": {
+        "TextData": {
+          "Namespace": "DT_TechnologyDescText_Common",
+          "Key": "DESC_RECIPE_SkyAssaultRifle_TextData",
+          "SourceString": "Fuzil de assalto criado usando lingotes de soralite.\r\nFortalecido para possibilitar o uso de munição mais potente enquanto mantém toda a sua versatilidade.",
+          "LocalizedString": "Fuzil de assalto criado usando lingotes de soralite.\r\nFortalecido para possibilitar o uso de munição mais potente enquanto mantém toda a sua versatilidade."
+        }
+      },
+      "DESC_RECIPE_SkyGrenadeLauncher": {
+        "TextData": {
+          "Namespace": "DT_TechnologyDescText_Common",
+          "Key": "DESC_RECIPE_SkyGrenadeLauncher_TextData",
+          "SourceString": "Lança-granadas criado usando lingotes de soralite.\r\nCom maior estabilidade na trajetória dos projéteis, possibilita ataques explosivos precisos à longa distância.",
+          "LocalizedString": "Lança-granadas criado usando lingotes de soralite.\r\nCom maior estabilidade na trajetória dos projéteis, possibilita ataques explosivos precisos à longa distância."
+        }
+      },
+      "DESC_RECIPE_SkyBeamSword": {
+        "TextData": {
+          "Namespace": "DT_TechnologyDescText_Common",
+          "Key": "DESC_RECIPE_SkyBeamSword_TextData",
+          "SourceString": "<itemName id=|BeamSword|/> criada usando lingotes de soralite.\r\nArma de curto alcance que converte energia de alta potência em uma lâmina capaz de fatiar o alvo instantaneamente.",
+          "LocalizedString": "<itemName id=|BeamSword|/> criada usando lingotes de soralite.\r\nArma de curto alcance que converte energia de alta potência em uma lâmina capaz de fatiar o alvo instantaneamente."
+        }
+      },
+      "DESC_RECIPE_DroneLauncher": {
+        "TextData": {
+          "Namespace": "DT_TechnologyDescText_Common",
+          "Key": "DESC_RECIPE_DroneLauncher_TextData",
+          "SourceString": "Lançador que dispara drones de ataque automatizado.\r\nÉ possível manter até oito drones ativos, garantindo dominação contínua do território.",
+          "LocalizedString": "Lançador que dispara drones de ataque automatizado.\r\nÉ possível manter até oito drones ativos, garantindo dominação contínua do território."
+        }
+      },
+      "DESC_RECIPE_BeamLauncher": {
+        "TextData": {
+          "Namespace": "DT_TechnologyDescText_Common",
+          "Key": "DESC_RECIPE_BeamLauncher_TextData",
+          "SourceString": "Lançador que dispara raios altamente concentrados para causar explosões em grande área.\r\nÉ preciso tomar cuidado para não deixar que ele se sobreaqueça quando disparado continuamente.",
+          "LocalizedString": "Lançador que dispara raios altamente concentrados para causar explosões em grande área.\r\nÉ preciso tomar cuidado para não deixar que ele se sobreaqueça quando disparado continuamente."
+        }
+      },
+      "DESC_RECIPE_ElectricArcAssaultRifle": {
+        "TextData": {
+          "Namespace": "DT_TechnologyDescText_Common",
+          "Key": "DESC_RECIPE_ElectricArcAssaultRifle_TextData",
+          "SourceString": "Fuzil cujo projétil emite um choque elétrico a partir do ponto de impacto, atingindo vários inimigos em cadeia.",
+          "LocalizedString": "Fuzil cujo projétil emite um choque elétrico a partir do ponto de impacto, atingindo vários inimigos em cadeia."
+        }
+      },
+      "DESC_RECIPE_WidePenetrateShotgun": {
+        "TextData": {
+          "Namespace": "DT_TechnologyDescText_Common",
+          "Key": "DESC_RECIPE_WidePenetrateShotgun_TextData",
+          "SourceString": "Arma de raio especializada em combates à curta distância. Dispara energia concentrada na forma de um feixe de dispersão.",
+          "LocalizedString": "Arma de raio especializada em combates à curta distância. Dispara energia concentrada na forma de um feixe de dispersão."
+        }
+      },
+      "DESC_RECIPE_BeamLauncherBullet": {
+        "TextData": {
+          "Namespace": "DT_TechnologyDescText_Common",
+          "Key": "DESC_RECIPE_BeamLauncherBullet_TextData",
+          "SourceString": "Projétil usado com <itemName id=|BeamLauncher|/>.",
+          "LocalizedString": "Projétil usado com <itemName id=|BeamLauncher|/>."
+        }
+      },
+      "DESC_RECIPE_ElectricArcAssaultRifleBullet": {
+        "TextData": {
+          "Namespace": "DT_TechnologyDescText_Common",
+          "Key": "DESC_RECIPE_ElectricArcAssaultRifleBullet_TextData",
+          "SourceString": "Projétil usado com <itemName id=|ElectricArcAssaultRifle|/>.",
+          "LocalizedString": "Projétil usado com <itemName id=|ElectricArcAssaultRifle|/>."
+        }
+      },
+      "DESC_RECIPE_WidePenetrateShotgunBullet": {
+        "TextData": {
+          "Namespace": "DT_TechnologyDescText_Common",
+          "Key": "DESC_RECIPE_WidePenetrateShotgunBullet_TextData",
+          "SourceString": "Projétil usado com <itemName id=|WidePenetrateShotgun|/>.",
+          "LocalizedString": "Projétil usado com <itemName id=|WidePenetrateShotgun|/>."
+        }
+      },
+      "DESC_RECIPE_PalSphere_Ancient_1": {
+        "TextData": {
+          "Namespace": "DT_TechnologyDescText_Common",
+          "Key": "DESC_RECIPE_PalSphere_Ancient_1_TextData",
+          "SourceString": "Utensílio que pode ser arremessado para capturar Pals.\r\nUma esfera de nível elevado usada pela civilização antiga para facilitar o convívio com os Pals.",
+          "LocalizedString": "Utensílio que pode ser arremessado para capturar Pals.\r\nUma esfera de nível elevado usada pela civilização antiga para facilitar o convívio com os Pals."
+        }
+      },
+      "DESC_RECIPE_PalSphere_Ancient_2": {
+        "TextData": {
+          "Namespace": "DT_TechnologyDescText_Common",
+          "Key": "DESC_RECIPE_PalSphere_Ancient_2_TextData",
+          "SourceString": "Utensílio que pode ser arremessado para capturar Pals.\r\nA esfera suprema, criada como a obra máxima da civilização antiga a partir da força da Árvore Mundial.",
+          "LocalizedString": "Utensílio que pode ser arremessado para capturar Pals.\r\nA esfera suprema, criada como a obra máxima da civilização antiga a partir da força da Árvore Mundial."
+        }
+      },
+      "DESC_RECIPE_SkyislandIngot": {
+        "TextData": {
+          "Namespace": "DT_TechnologyDescText_Common",
+          "Key": "DESC_RECIPE_SkyislandIngot_TextData",
+          "SourceString": "Material metálico da civilização antiga refinado a partir de um minério adormecido na ilha celeste.\r\nAbrigando capacidades ainda mais enigmáticas devido à longa passagem do tempo, pode ser usado em construções e equipamentos de alto padrão.\r\nEste raríssimo material processado foi criado utilizando uma tecnologia antiga.",
+          "LocalizedString": "Material metálico da civilização antiga refinado a partir de um minério adormecido na ilha celeste.\r\nAbrigando capacidades ainda mais enigmáticas devido à longa passagem do tempo, pode ser usado em construções e equipamentos de alto padrão.\r\nEste raríssimo material processado foi criado utilizando uma tecnologia antiga."
+        }
+      },
+      "DESC_RECIPE_WorldTreeIngot": {
+        "TextData": {
+          "Namespace": "DT_TechnologyDescText_Common",
+          "Key": "DESC_RECIPE_WorldTreeIngot_TextData",
+          "SourceString": "Liga metálica insuperável que funde <itemName id=|SkyIslandOre|/> e <itemName id=|WorldTreeOre|/>.\r\nUm material raríssimo formado pela perfeita combinação da tecnologia da civilização antiga e do poder da Árvore Mundial.\r\nImprescindível para atingir o ápice dos equipamentos e construções.",
+          "LocalizedString": "Liga metálica insuperável que funde <itemName id=|SkyIslandOre|/> e <itemName id=|WorldTreeOre|/>.\r\nUm material raríssimo formado pela perfeita combinação da tecnologia da civilização antiga e do poder da Árvore Mundial.\r\nImprescindível para atingir o ápice dos equipamentos e construções."
+        }
+      },
+      "DESC_RECIPE_WaterBuildKit": {
+        "TextData": {
+          "Namespace": "DT_TechnologyDescText_Common",
+          "Key": "DESC_RECIPE_WaterBuildKit_TextData",
+          "SourceString": "Ferramentas para criar construções em cima da água.\r\nCom isto, você pode colocar uma fundação sobre a água.",
+          "LocalizedString": "Ferramentas para criar construções em cima da água.\r\nCom isto, você pode colocar uma fundação sobre a água."
+        }
+      },
+      "DESC_RECIPE_AncientWorkBench": {
+        "TextData": {
+          "Namespace": "DT_TechnologyDescText_Common",
+          "Key": "DESC_RECIPE_AncientWorkBench_TextData",
+          "SourceString": "Instalações conjuntas de uso exclusivo dos Pals que possibilitam produzir todo tipo de itens em um só lugar.\r\nContudo, não podem ser operadas por jogadores e têm a mesma velocidade de produção de instalações normais.\r\nComo este é um recurso avançado, sua operação requer Pals com aptidão elevada para trabalho manual e manipulação de remédios.",
+          "LocalizedString": "Instalações conjuntas de uso exclusivo dos Pals que possibilitam produzir todo tipo de itens em um só lugar.\r\nContudo, não podem ser operadas por jogadores e têm a mesma velocidade de produção de instalações normais.\r\nComo este é um recurso avançado, sua operação requer Pals com aptidão elevada para trabalho manual e manipulação de remédios."
+        }
+      },
+      "DESC_RECIPE_AncientElectricGenerator": {
+        "TextData": {
+          "Namespace": "DT_TechnologyDescText_Common",
+          "Key": "DESC_RECIPE_AncientElectricGenerator_TextData",
+          "SourceString": "Gerador elétrico supereficiente que reproduz uma antiga tecnologia perdida.\r\nEmbora possa gerar uma quantidade enorme de energia elétrica, apresenta o risco de sobreaquecimento durante a operação.\r\nAlém de Pals elétricos com aptidão elevada para geração de energia, também requer Pals com aptidão para rega.",
+          "LocalizedString": "Gerador elétrico supereficiente que reproduz uma antiga tecnologia perdida.\r\nEmbora possa gerar uma quantidade enorme de energia elétrica, apresenta o risco de sobreaquecimento durante a operação.\r\nAlém de Pals elétricos com aptidão elevada para geração de energia, também requer Pals com aptidão para rega."
+        }
+      },
+      "DESC_RECIPE_AncientBlastFurnace": {
+        "TextData": {
+          "Namespace": "DT_TechnologyDescText_Common",
+          "Key": "DESC_RECIPE_AncientBlastFurnace_TextData",
+          "SourceString": "Forno especial que emprega tecnologia da civilização antiga e possibilita refinar todo tipo de lingotes.\r\nA refinação é feita derretendo o material com o calor da chama e então solidificando-o rapidamente com gelo.\r\nSua operação requer Pals com aptidão para refrigeração e geração de fogo.",
+          "LocalizedString": "Forno especial que emprega tecnologia da civilização antiga e possibilita refinar todo tipo de lingotes.\r\nA refinação é feita derretendo o material com o calor da chama e então solidificando-o rapidamente com gelo.\r\nSua operação requer Pals com aptidão para refrigeração e geração de fogo."
+        }
+      },
+      "DESC_RECIPE_AncientCookingStove": {
+        "TextData": {
+          "Namespace": "DT_TechnologyDescText_Common",
+          "Key": "DESC_RECIPE_AncientCookingStove_TextData",
+          "SourceString": "Cozinha da civilização antiga capaz de criar desde receitas já existentes até pratos ainda desconhecidos.\r\nBasta acender a chama e começar o trabalho manual para poder preparar todo tipo de comida.\r\nSua operação requer Pals com aptidão elevada para geração de fogo e trabalho manual.",
+          "LocalizedString": "Cozinha da civilização antiga capaz de criar desde receitas já existentes até pratos ainda desconhecidos.\r\nBasta acender a chama e começar o trabalho manual para poder preparar todo tipo de comida.\r\nSua operação requer Pals com aptidão elevada para geração de fogo e trabalho manual."
+        }
+      },
+      "DESC_RECIPE_AncientMultiProduct": {
+        "TextData": {
+          "Namespace": "DT_TechnologyDescText_Common",
+          "Key": "DESC_RECIPE_AncientMultiProduct_TextData",
+          "SourceString": "Gerador da civilização antiga capaz de produzir madeira e minérios utilizando o poder da Árvore Mundial.\r\nEmbora possibilite obter qualquer material desejado, sua eficiência de garimpo é igual à de outras instalações.\r\nDevido à sua estrutura complexa, só é possível colocar um Pal por vez para trabalhar.",
+          "LocalizedString": "Gerador da civilização antiga capaz de produzir madeira e minérios utilizando o poder da Árvore Mundial.\r\nEmbora possibilite obter qualquer material desejado, sua eficiência de garimpo é igual à de outras instalações.\r\nDevido à sua estrutura complexa, só é possível colocar um Pal por vez para trabalhar."
+        }
+      },
+      "DESC_RECIPE_AncientFarmBlock": {
+        "TextData": {
+          "Namespace": "DT_TechnologyDescText_Common",
+          "Key": "DESC_RECIPE_AncientFarmBlock_TextData",
+          "SourceString": "Dispositivo de plantio da civilização antiga que utiliza o poder da Árvore Mundial para cultivar todo tipo de planta existente em Palpagos.\r\nComo é muito menor que uma plantação de frutinhas, pode ser colocado inclusive em ambientes internos. No entanto, o processo de cultivo em si permanece inalterado.\r\nSua operação requer Pals com aptidão elevada para plantio e rega.",
+          "LocalizedString": "Dispositivo de plantio da civilização antiga que utiliza o poder da Árvore Mundial para cultivar todo tipo de planta existente em Palpagos.\r\nComo é muito menor que uma plantação de frutinhas, pode ser colocado inclusive em ambientes internos. No entanto, o processo de cultivo em si permanece inalterado.\r\nSua operação requer Pals com aptidão elevada para plantio e rega."
+        }
+      },
+      "DESC_RECIPE_DefenseMachinegun_AutoTurret": {
+        "TextData": {
+          "Namespace": "DT_TechnologyDescText_Common",
+          "Key": "DESC_RECIPE_DefenseMachinegun_AutoTurret_TextData",
+          "SourceString": "Torre autônoma da civilização antiga equipada com poder de fogo equivalente ao de um lança-foguetes.\r\nNão requer Pals nem munição, usando apenas eletricidade para atacar invasores automaticamente.\r\nApesar de extremamente poderosa, consome uma imensa quantidade de energia.",
+          "LocalizedString": "Torre autônoma da civilização antiga equipada com poder de fogo equivalente ao de um lança-foguetes.\r\nNão requer Pals nem munição, usando apenas eletricidade para atacar invasores automaticamente.\r\nApesar de extremamente poderosa, consome uma imensa quantidade de energia."
+        }
+      },
+      "DESC_RECIPE_MultiElectricHatchingPalEggWithBreed": {
+        "TextData": {
+          "Namespace": "DT_TechnologyDescText_Common",
+          "Key": "DESC_RECIPE_MultiElectricHatchingPalEggWithBreed_TextData",
+          "SourceString": "Instalações de acasalamento de alto nível da civilização antiga cobertas por vidro eletrônico.\r\nPossibilita realizar de forma rápida e automática desde a produção de ovos até sua incubação, aumentando a chance de herança de habilidades raras.\r\nComo os Pals são monitorados via controle holográfico, não ocupa um espaço muito grande.",
+          "LocalizedString": "Instalações de acasalamento de alto nível da civilização antiga cobertas por vidro eletrônico.\r\nPossibilita realizar de forma rápida e automática desde a produção de ovos até sua incubação, aumentando a chance de herança de habilidades raras.\r\nComo os Pals são monitorados via controle holográfico, não ocupa um espaço muito grande."
+        }
+      },
+      "DESC_RECIPE_BaseCampWorkHard03": {
+        "TextData": {
+          "Namespace": "DT_TechnologyDescText_Common",
+          "Key": "DESC_RECIPE_BaseCampWorkHard03_TextData",
+          "SourceString": "Plataforma de monitoramento feita com tecnologia antiga usando palúdio vermelho.\r\nTransmite comandos para a base inteira via uma interface holográfica, evitando a redução de SAN dos Pals.\r\nEnvolve a base com um comprimento de onda específico que faz com que os Pals mantenham a mente tranquila mesmo em condições de trabalho extenuantes.",
+          "LocalizedString": "Plataforma de monitoramento feita com tecnologia antiga usando palúdio vermelho.\r\nTransmite comandos para a base inteira via uma interface holográfica, evitando a redução de SAN dos Pals.\r\nEnvolve a base com um comprimento de onda específico que faz com que os Pals mantenham a mente tranquila mesmo em condições de trabalho extenuantes."
+        }
+      },
+      "DESC_RECIPE_Ancient_MedicalPalBed": {
+        "TextData": {
+          "Namespace": "DT_TechnologyDescText_Common",
+          "Key": "DESC_RECIPE_Ancient_MedicalPalBed_TextData",
+          "SourceString": "A cama de mais alto nível para Pals, criada colocando um pano macio nas cápsulas de regeneração da antiguidade.\r\nOferece uma taxa de recuperação de SAN maior que qualquer outra cama para Pals, eliminando rapidamente o cansaço.\r\nTem o mesmo tamanho da Cama Grande para Pals, garantindo um repouso confortável até para Pals de maior porte.",
+          "LocalizedString": "A cama de mais alto nível para Pals, criada colocando um pano macio nas cápsulas de regeneração da antiguidade.\r\nOferece uma taxa de recuperação de SAN maior que qualquer outra cama para Pals, eliminando rapidamente o cansaço.\r\nTem o mesmo tamanho da Cama Grande para Pals, garantindo um repouso confortável até para Pals de maior porte."
+        }
+      },
+      "DESC_RECIPE_AncientAirConditioner": {
+        "TextData": {
+          "Namespace": "DT_TechnologyDescText_Common",
+          "Key": "DESC_RECIPE_AncientAirConditioner_TextData",
+          "SourceString": "Condicionador de ar que emprega tecnologia antiga para controlar a temperatura da base inteira.\r\nAlém de ser menor que os demais recursos de refrigeração, basta ligá-lo para manter a temperatura corporal de todos em um nível confortável.\r\nNão requer nenhum Pal para regular a temperatura do ambiente, sendo capaz de anular até condições climáticas extremas usando apenas eletricidade.",
+          "LocalizedString": "Condicionador de ar que emprega tecnologia antiga para controlar a temperatura da base inteira.\r\nAlém de ser menor que os demais recursos de refrigeração, basta ligá-lo para manter a temperatura corporal de todos em um nível confortável.\r\nNão requer nenhum Pal para regular a temperatura do ambiente, sendo capaz de anular até condições climáticas extremas usando apenas eletricidade."
+        }
+      },
+      "DESC_RECIPE_AncientSpa": {
+        "TextData": {
+          "Namespace": "DT_TechnologyDescText_Common",
+          "Key": "DESC_RECIPE_AncientSpa_TextData",
+          "SourceString": "Água termal de uma tecnologia antiga que funde palúdio para extrair as propriedades do metal e encher a banheira com uma água especial.\r\nOferece uma taxa de recuperação de SAN maior que qualquer outra água termal, restaurando também o vigor.\r\nCom o mesmo tamanho de outras águas termais, possibilita que Pals feridos se curem por completo.",
+          "LocalizedString": "Água termal de uma tecnologia antiga que funde palúdio para extrair as propriedades do metal e encher a banheira com uma água especial.\r\nOferece uma taxa de recuperação de SAN maior que qualquer outra água termal, restaurando também o vigor.\r\nCom o mesmo tamanho de outras águas termais, possibilita que Pals feridos se curem por completo."
+        }
+      },
+      "DESC_RECIPE_AncientRelicRecycler": {
+        "TextData": {
+          "Namespace": "DT_TechnologyDescText_Common",
+          "Key": "DESC_RECIPE_AncientRelicRecycler_TextData",
+          "SourceString": "Mecanismo de conversão de materiais da antiguidade que reaproveita técnicas de uma civilização perdida.\r\nPode desvendar tecnologias deixadas na forma de |relíquias da civilização antiga| para dar a elas uma nova forma aprimorada.\r\nÉ um recurso indispensável para poder aproveitar relíquias sem nenhum desperdício.",
+          "LocalizedString": "Mecanismo de conversão de materiais da antiguidade que reaproveita técnicas de uma civilização perdida.\r\nPode desvendar tecnologias deixadas na forma de |relíquias da civilização antiga| para dar a elas uma nova forma aprimorada.\r\nÉ um recurso indispensável para poder aproveitar relíquias sem nenhum desperdício."
+        }
+      },
+      "DESC_RECIPE_SkyIslandOrePit": {
+        "TextData": {
+          "Namespace": "DT_TechnologyDescText_Common",
+          "Key": "DESC_RECIPE_SkyIslandOrePit_TextData",
+          "SourceString": "Recurso para produzir <itemName id=|SkyIslandOre|/>.\r\nO trabalho de escavar <itemName id=|SkyIslandOre|/> é árduo e requer muita energia.\r\nConfie-o a um Pal com habilidade para o garimpo.",
+          "LocalizedString": "Recurso para produzir <itemName id=|SkyIslandOre|/>.\r\nO trabalho de escavar <itemName id=|SkyIslandOre|/> é árduo e requer muita energia.\r\nConfie-o a um Pal com habilidade para o garimpo."
+        }
+      },
+      "DESC_RECIPE_FurnitureTree_Green": {
+        "TextData": {
+          "Namespace": "DT_TechnologyDescText_Common",
+          "Key": "DESC_RECIPE_FurnitureTree_Green_TextData",
+          "SourceString": "Kit de árvores artificiais para decoração.\r\nColoque as árvores na base para criar uma atmosfera mais natural.\r\nNão é possível extrair materiais destes objetos.",
+          "LocalizedString": "Kit de árvores artificiais para decoração.\r\nColoque as árvores na base para criar uma atmosfera mais natural.\r\nNão é possível extrair materiais destes objetos."
+        }
+      },
+      "DESC_RECIPE_FurnitureTree_Red": {
+        "TextData": {
+          "Namespace": "DT_TechnologyDescText_Common",
+          "Key": "DESC_RECIPE_FurnitureTree_Red_TextData",
+          "SourceString": "Kit de árvores artificiais de folhas vermelhas para decoração.\r\nColoque as árvores na base para criar uma atmosfera mais natural.\r\nNão é possível extrair materiais destes objetos.",
+          "LocalizedString": "Kit de árvores artificiais de folhas vermelhas para decoração.\r\nColoque as árvores na base para criar uma atmosfera mais natural.\r\nNão é possível extrair materiais destes objetos."
+        }
+      },
+      "DESC_RECIPE_FurnitureTree_Yellow": {
+        "TextData": {
+          "Namespace": "DT_TechnologyDescText_Common",
+          "Key": "DESC_RECIPE_FurnitureTree_Yellow_TextData",
+          "SourceString": "Kit de árvores artificiais de folhas amarelas para decoração.\r\nColoque as árvores na base para criar uma atmosfera mais natural.\r\nNão é possível extrair materiais destes objetos.",
+          "LocalizedString": "Kit de árvores artificiais de folhas amarelas para decoração.\r\nColoque as árvores na base para criar uma atmosfera mais natural.\r\nNão é possível extrair materiais destes objetos."
+        }
+      },
+      "DESC_RECIPE_FurnitureTree_Cherry": {
+        "TextData": {
+          "Namespace": "DT_TechnologyDescText_Common",
+          "Key": "DESC_RECIPE_FurnitureTree_Cherry_TextData",
+          "SourceString": "Kit de cerejeiras artificiais para decoração.\r\nColoque as cerejeiras na base para criar uma atmosfera de Ilha das Cerejeiras.\r\nNão é possível extrair materiais destes objetos.",
+          "LocalizedString": "Kit de cerejeiras artificiais para decoração.\r\nColoque as cerejeiras na base para criar uma atmosfera de Ilha das Cerejeiras.\r\nNão é possível extrair materiais destes objetos."
+        }
+      },
+      "DESC_RECIPE_FurnitureTree_Tropical": {
+        "TextData": {
+          "Namespace": "DT_TechnologyDescText_Common",
+          "Key": "DESC_RECIPE_FurnitureTree_Tropical_TextData",
+          "SourceString": "Kit de árvores tropicais artificiais para decoração.\r\nColoque as árvores na base para criar uma atmosfera tropical.\r\nNão é possível extrair materiais destes objetos.",
+          "LocalizedString": "Kit de árvores tropicais artificiais para decoração.\r\nColoque as árvores na base para criar uma atmosfera tropical.\r\nNão é possível extrair materiais destes objetos."
+        }
+      },
+      "DESC_RECIPE_FurnitureTree_Snow": {
+        "TextData": {
+          "Namespace": "DT_TechnologyDescText_Common",
+          "Key": "DESC_RECIPE_FurnitureTree_Snow_TextData",
+          "SourceString": "Kit de árvores artificiais cobertas de neve para decoração.\r\nColoque as árvores na base para criar uma atmosfera de montanha nevada.\r\nNão é possível extrair materiais destes objetos.",
+          "LocalizedString": "Kit de árvores artificiais cobertas de neve para decoração.\r\nColoque as árvores na base para criar uma atmosfera de montanha nevada.\r\nNão é possível extrair materiais destes objetos."
+        }
+      },
+      "DESC_RECIPE_FurnitureTree_Desert": {
+        "TextData": {
+          "Namespace": "DT_TechnologyDescText_Common",
+          "Key": "DESC_RECIPE_FurnitureTree_Desert_TextData",
+          "SourceString": "Kit de árvores artificiais de deserto para decoração.\r\nColoque as árvores na base para criar uma atmosfera desértica.\r\nNão é possível extrair materiais destes objetos.",
+          "LocalizedString": "Kit de árvores artificiais de deserto para decoração.\r\nColoque as árvores na base para criar uma atmosfera desértica.\r\nNão é possível extrair materiais destes objetos."
+        }
+      },
+      "DESC_RECIPE_FurnitureTree_Bamboo": {
+        "TextData": {
+          "Namespace": "DT_TechnologyDescText_Common",
+          "Key": "DESC_RECIPE_FurnitureTree_Bamboo_TextData",
+          "SourceString": "Kit de bambus artificiais para decoração.\r\nColoque os bambus na base para criar uma atmosfera de bambuzal.\r\nNão é possível extrair materiais destes objetos.",
+          "LocalizedString": "Kit de bambus artificiais para decoração.\r\nColoque os bambus na base para criar uma atmosfera de bambuzal.\r\nNão é possível extrair materiais destes objetos."
+        }
+      },
+      "DESC_RECIPE_TableCircular": {
+        "TextData": {
+          "Namespace": "DT_TechnologyDescText_Common",
+          "Key": "DESC_RECIPE_TableCircular_TextData",
+          "SourceString": "Kit de mesas arrumadas para decoração.\r\nUse para deixar sua base com uma aparência limpa e organizada.",
+          "LocalizedString": "Kit de mesas arrumadas para decoração.\r\nUse para deixar sua base com uma aparência limpa e organizada."
+        }
+      },
+      "DESC_RECIPE_DarkIslandFlagSet": {
+        "TextData": {
+          "Namespace": "DT_TechnologyDescText_Common",
+          "Key": "DESC_RECIPE_DarkIslandFlagSet_TextData",
+          "SourceString": "Kit contendo <mapObjectName id=|DarkIsland_Flag|/>\r\ne <mapObjectName id=|DarkIsland_Banner|/>.\r\nProva de que você subjugou o Povo Decaído.",
+          "LocalizedString": "Kit contendo <mapObjectName id=|DarkIsland_Flag|/>\r\ne <mapObjectName id=|DarkIsland_Banner|/>.\r\nProva de que você subjugou o Povo Decaído."
+        }
+      },
+      "DESC_RECIPE_SkyIslandFlagSet": {
+        "TextData": {
+          "Namespace": "DT_TechnologyDescText_Common",
+          "Key": "DESC_RECIPE_SkyIslandFlagSet_TextData",
+          "SourceString": "Kit contendo <mapObjectName id=|SkyIsland_Flag|/>\r\ne <mapObjectName id=|SkyIsland_Banner|/>.\r\nProva de que você subjugou a Aliança Celeste.",
+          "LocalizedString": "Kit contendo <mapObjectName id=|SkyIsland_Flag|/>\r\ne <mapObjectName id=|SkyIsland_Banner|/>.\r\nProva de que você subjugou a Aliança Celeste."
+        }
+      },
+      "DESC_RECIPE_Ancient_Houseset": {
+        "TextData": {
+          "Namespace": "DT_TechnologyDescText_Common",
+          "Key": "DESC_RECIPE_Ancient_Houseset_TextData",
+          "SourceString": "Kit para criar uma base com arquitetura da civilização antiga.\r\nPermite construir as estruturas necessárias para uma casa,\r\ncomo fundação, paredes, telhado e escadas.",
+          "LocalizedString": "Kit para criar uma base com arquitetura da civilização antiga.\r\nPermite construir as estruturas necessárias para uma casa,\r\ncomo fundação, paredes, telhado e escadas."
+        }
+      },
+      "DESC_RECIPE_BaseCampWorkHard02": {
+        "TextData": {
+          "Namespace": "DT_TechnologyDescText_Common",
+          "Key": "DESC_RECIPE_BaseCampWorkHard02_TextData",
+          "SourceString": "Plataforma de monitoramento mais refinada, com materiais e estrutura revisada.\r\nAlém de servir para dar orientações de trabalho como outras plataformas, também torna mais difícil diminuir a SAN dos Pals na base.\r\nAssim você pode melhorar um pouco o ambiente de trabalho e evitar que os Pals se sintam muito insatisfeitos.",
+          "LocalizedString": "Plataforma de monitoramento mais refinada, com materiais e estrutura revisada.\r\nAlém de servir para dar orientações de trabalho como outras plataformas, também torna mais difícil diminuir a SAN dos Pals na base.\r\nAssim você pode melhorar um pouco o ambiente de trabalho e evitar que os Pals se sintam muito insatisfeitos."
+        }
+      },
+      "DESC_RECIPE_Shield_07": {
+        "TextData": {
+          "Namespace": "DT_TechnologyDescText_Common",
+          "Key": "DESC_RECIPE_Shield_07_TextData",
+          "SourceString": "Escudo criado com uma antiga tecnologia perdida.\r\nEle se conserta automaticamente após algum tempo sem sofrer ataques.\r\nDizem que essa função não pode ser reproduzida nos tempos modernos.",
+          "LocalizedString": "Escudo criado com uma antiga tecnologia perdida.\r\nEle se conserta automaticamente após algum tempo sem sofrer ataques.\r\nDizem que essa função não pode ser reproduzida nos tempos modernos."
+        }
+      },
+      "DESC_RECIPE_OilPump02": {
+        "TextData": {
+          "Namespace": "DT_TechnologyDescText_Common",
+          "Key": "DESC_RECIPE_OilPump02_TextData",
+          "SourceString": "Dispositivo que bombeia <itemName id=|CrudeOil|/> do fundo da terra para extração.\r\nEmbora seja capaz de gerar <itemName id=|CrudeOil|/> mesmo em locais sem campos de petróleo, só pode ser instalado em solo sem construções.\r\nRequer um fornecimento de eletricidade ainda mais abundante que o <mapObjectName id=|OilPump|/>.",
+          "LocalizedString": "Dispositivo que bombeia <itemName id=|CrudeOil|/> do fundo da terra para extração.\r\nEmbora seja capaz de gerar <itemName id=|CrudeOil|/> mesmo em locais sem campos de petróleo, só pode ser instalado em solo sem construções.\r\nRequer um fornecimento de eletricidade ainda mais abundante que o <mapObjectName id=|OilPump|/>."
         }
       }
     }
