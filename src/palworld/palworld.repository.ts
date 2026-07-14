@@ -102,6 +102,7 @@ export class PalworldRepository {
     const palParameters = this.readPalParameterRows(
       'DataTable/Character/DT_PalMonsterParameter_Common.json',
       new Set(palNames.exact.keys()),
+      Object.keys(palModels),
     );
     const itemIcons = this.readIconRows('DataTable/Item/DT_ItemIconDataTable_Common.json');
     const itemRows = this.readRows('DataTable/Item/DT_ItemDataTable_Common.json');
@@ -353,7 +354,11 @@ export class PalworldRepository {
     return levels;
   }
 
-  private readPalParameterRows(relativePath: string, nameCodes: Set<string>): PalParameterRow[] {
+  private readPalParameterRows(
+    relativePath: string,
+    nameCodes: Set<string>,
+    bpClassIds: string[] = [],
+  ): PalParameterRow[] {
     const byPalId = new Map<string, PalParameterRow>();
 
     for (const [sourceId, row] of Object.entries(this.readRows(relativePath))) {
@@ -383,6 +388,29 @@ export class PalworldRepository {
       if (!current || this.palParameterPriority(parameter) > this.palParameterPriority(current)) {
         byPalId.set(palId, parameter);
       }
+    }
+
+    // Os exports de assets podem estar a frente da tabela de parametros (ex.:
+    // update do jogo sem re-export de DT_PalMonsterParameter). Pals com
+    // BPClass e nome proprio entram no catalogo mesmo sem linha de parametros;
+    // os campos exclusivos da tabela (elementos, raridade, zukan) ficam vazios
+    // ate a tabela ser atualizada.
+    for (const sourceId of bpClassIds) {
+      if (byPalId.has(sourceId)) continue;
+      if (!nameCodes.has(sourceId)) continue;
+      if (this.hasTechnicalPrefix(sourceId)) continue;
+      if (sourceId.startsWith('NPC_') || sourceId.startsWith('Human_')) continue;
+      if (this.isNonCatalogPalSourceId(sourceId)) continue;
+
+      byPalId.set(sourceId, {
+        palId: sourceId,
+        sourceId,
+        elements: [],
+        rarity: null,
+        zukanIndex: null,
+        zukanIndexSuffix: '',
+        isBoss: false,
+      });
     }
 
     return [...byPalId.values()].sort((left, right) => {
