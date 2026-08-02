@@ -6,6 +6,3 @@ dist/
 coverage/
 .DS_Store
 Thumbs.db
-
-# Dump de audio do jogo: fica no disco, fora do git (o maport nao serve audio).
-WwiseAudio/
