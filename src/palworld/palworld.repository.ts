@@ -1,5 +1,5 @@
-import { Injectable, NotFoundException } from '@nestjs/common';
-import { existsSync, readFileSync } from 'node:fs';
+import { BadRequestException, Injectable, NotFoundException } from '@nestjs/common';
+import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { DataTableExport, ItemDocument, ListQuery, PalDocument } from './palworld.types';
 
@@ -71,10 +71,18 @@ function isPlaceholderName(name: string): boolean {
   return PLACEHOLDER_NAME.test(name);
 }
 
+/** Tabela lida sob demanda: export UE padrão ([{Rows}]) ou JSON de outra forma. */
+type TableContent = { format: 'datatable'; rows: Rows } | { format: 'raw'; json: unknown };
+
+/** Quantas tabelas parseadas ficam em memória (o dump inteiro tem ~126MB). */
+const TABLE_CACHE_MAX = 24;
+
 @Injectable()
 export class PalworldRepository {
   private pals = new Map<string, PalDocument>();
   private items = new Map<string, ItemDocument>();
+  private tableIndex: Array<{ table: string; bytes: number }> = [];
+  private tableCache = new Map<string, TableContent>();
   private loadedAt = new Date();
 
   constructor() {
@@ -167,6 +175,9 @@ export class PalworldRepository {
       }),
     );
 
+    this.tableIndex = this.scanTables();
+    this.tableCache.clear();
+
     this.loadedAt = new Date();
   }
 
@@ -175,8 +186,98 @@ export class PalworldRepository {
       loadedAt: this.loadedAt.toISOString(),
       pals: this.pals.size,
       items: this.items.size,
+      tables: this.tableIndex.length,
       sourceRoot: ROOT,
     };
+  }
+
+  // -------------------------------------------------------------------------
+  // Acesso genérico: TODO DataTable/L10N do dump vira consultável por REST,
+  // sem parser dedicado — tabela nova no disco aparece sozinha no índice.
+  // -------------------------------------------------------------------------
+
+  /** Índice de todas as tabelas no disco (path relativo + tamanho). */
+  listTables(search?: string) {
+    const key = search?.trim().toLowerCase();
+    const tables = key ? this.tableIndex.filter((t) => t.table.toLowerCase().includes(key)) : this.tableIndex;
+    return { total: tables.length, tables };
+  }
+
+  /** Linhas de uma tabela, com busca por substring e paginação. */
+  getTable(pathParam: string | undefined, query: ListQuery = {}) {
+    const rel = this.resolveTablePath(pathParam);
+    const content = this.readTable(rel);
+    if (content.format === 'raw') {
+      // Export fora do padrão [{Rows}]: devolve o JSON como está.
+      return { table: rel, format: 'raw' as const, json: content.json };
+    }
+
+    const search = query.search?.trim().toLowerCase();
+    const entries = Object.entries(content.rows);
+    const matched = search
+      ? entries.filter(([id, row]) => (id + JSON.stringify(row)).toLowerCase().includes(search))
+      : entries;
+    const offset = query.offset ?? 0;
+    const limit = query.limit ?? 100;
+
+    return {
+      table: rel,
+      format: 'datatable' as const,
+      total: matched.length,
+      offset,
+      limit,
+      rows: Object.fromEntries(matched.slice(offset, offset + limit)),
+    };
+  }
+
+  private scanTables() {
+    const found: Array<{ table: string; bytes: number }> = [];
+    const walk = (dir: string) => {
+      for (const entry of readdirSync(join(ROOT, dir), { withFileTypes: true })) {
+        const rel = `${dir}/${entry.name}`;
+        if (entry.isDirectory()) walk(rel);
+        else if (entry.name.endsWith('.json')) found.push({ table: rel, bytes: statSync(join(ROOT, rel)).size });
+      }
+    };
+    for (const root of ['DataTable', 'L10N']) {
+      if (existsSync(join(ROOT, root))) walk(root);
+    }
+    return found.sort((a, b) => a.table.localeCompare(b.table));
+  }
+
+  private resolveTablePath(input: string | undefined): string {
+    if (!input || !input.trim()) {
+      throw new BadRequestException("query 'path' é obrigatória (ex.: DataTable/Character/DT_PalMonsterParameter_Common)");
+    }
+    let rel = input.trim().replace(/\\/g, '/').replace(/^\/+/, '');
+    if (!rel.endsWith('.json')) rel += '.json';
+    if (rel.split('/').some((part) => part === '..' || part === '')) {
+      throw new BadRequestException('path inválido');
+    }
+    if (!/^(DataTable|L10N)\//.test(rel)) {
+      throw new BadRequestException('path deve começar com DataTable/ ou L10N/');
+    }
+    if (!this.tableIndex.some((t) => t.table === rel)) {
+      throw new NotFoundException(`Tabela '${rel}' não encontrada`);
+    }
+    return rel;
+  }
+
+  private readTable(rel: string): TableContent {
+    const cached = this.tableCache.get(rel);
+    if (cached) return cached;
+
+    const parsed = JSON.parse(readFileSync(join(ROOT, rel), 'utf8')) as unknown;
+    const rows = Array.isArray(parsed) ? (parsed[0] as DataTableExport[0] | undefined)?.Rows : undefined;
+    const content: TableContent = rows ? { format: 'datatable', rows } : { format: 'raw', json: parsed };
+
+    // Cache simples com teto: descarta a entrada mais antiga.
+    if (this.tableCache.size >= TABLE_CACHE_MAX) {
+      const oldest = this.tableCache.keys().next().value;
+      if (oldest) this.tableCache.delete(oldest);
+    }
+    this.tableCache.set(rel, content);
+    return content;
   }
 
   listPals(query: ListQuery = {}) {

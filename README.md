@@ -33,12 +33,23 @@ GET  /api/pals
 GET  /api/pals/:palId
 GET  /api/items
 GET  /api/items/:itemId
+GET  /api/tables?search=
+GET  /api/table?path=DataTable/...&search=&offset=&limit=
 GET  /api/assets/*
 ```
+
+`/api/tables` lists every DataTable/L10N JSON found on disk (path + bytes) — new tables
+dropped into the folders show up on their own after restart or `POST /api/reload`.
+`/api/table` serves the rows of any of them, with case-insensitive substring search
+(row name + content) and pagination. Exports outside the standard `[{Rows}]` shape come
+back as `format: "raw"`. Parsed tables are cached in memory (LRU, 24 entries).
 
 ## Examples
 
 ```txt
 GET /api/pals/Anubis
 GET /api/items/Wood
+GET /api/tables?search=passive
+GET /api/table?path=DataTable/Exp/DT_PalExpTable&limit=10
+GET /api/table?path=DataTable/PassiveSkill/DT_PassiveSkill_Main&search=Legend
 ```

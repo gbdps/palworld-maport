@@ -20,7 +20,8 @@
         "MinNum": 1,
         "MaxNum": 2,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+        "BonusExpRate": 0.0
       },
       "2": {
         "FieldName": "Grass01_NPC",
@@ -30,7 +31,8 @@
         "MinNum": 2,
         "MaxNum": 3,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+        "BonusExpRate": 0.0
       },
       "3": {
         "FieldName": "Grass01_NPC",
@@ -40,7 +42,8 @@
         "MinNum": 2,
         "MaxNum": 3,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade3"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade3",
+        "BonusExpRate": 0.0
       },
       "4": {
         "FieldName": "Grass01_NPC",
@@ -50,7 +53,8 @@
         "MinNum": 1,
         "MaxNum": 2,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+        "BonusExpRate": 0.0
       },
       "5": {
         "FieldName": "Grass01_NPC",
@@ -60,7 +64,8 @@
         "MinNum": 1,
         "MaxNum": 2,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade3"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade3",
+        "BonusExpRate": 0.0
       },
       "6": {
         "FieldName": "Grass01_NPC",
@@ -70,7 +75,8 @@
         "MinNum": 1,
         "MaxNum": 2,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+        "BonusExpRate": 0.0
       },
       "7": {
         "FieldName": "Grass01_NPC",
@@ -80,7 +86,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade3"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade3",
+        "BonusExpRate": 0.0
       },
       "8": {
         "FieldName": "Grass01_NPC",
@@ -90,7 +97,8 @@
         "MinNum": 300,
         "MaxNum": 500,
         "NumUnit": 10,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade3"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade3",
+        "BonusExpRate": 0.0
       },
       "9": {
         "FieldName": "Grass01_NPC",
@@ -100,7 +108,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade2"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade2",
+        "BonusExpRate": 0.0
       },
       "10": {
         "FieldName": "Grass01_NPC",
@@ -110,7 +119,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade2"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade2",
+        "BonusExpRate": 0.0
       },
       "11": {
         "FieldName": "Grass01_NPC",
@@ -120,7 +130,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade2"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade2",
+        "BonusExpRate": 0.0
       },
       "12": {
         "FieldName": "Grass01_NPC",
@@ -130,7 +141,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade2"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade2",
+        "BonusExpRate": 0.0
       },
       "13": {
         "FieldName": "Grass01_NPC",
@@ -140,7 +152,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade2"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade2",
+        "BonusExpRate": 0.0
       },
       "14": {
         "FieldName": "Grass01_NPC",
@@ -150,7 +163,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade2"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade2",
+        "BonusExpRate": 0.0
       },
       "15": {
         "FieldName": "Grass01_NPC",
@@ -160,7 +174,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade2"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade2",
+        "BonusExpRate": 0.0
       },
       "16": {
         "FieldName": "Grass01_NPC",
@@ -170,7 +185,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade2"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade2",
+        "BonusExpRate": 0.0
       },
       "17": {
         "FieldName": "Grass01_NPC",
@@ -180,7 +196,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade2"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade2",
+        "BonusExpRate": 0.0
       },
       "18": {
         "FieldName": "Grass01_NPC",
@@ -190,7 +207,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade2"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade2",
+        "BonusExpRate": 0.0
       },
       "19": {
         "FieldName": "Grass01_NPC",
@@ -200,7 +218,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade2"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade2",
+        "BonusExpRate": 0.0
       },
       "20": {
         "FieldName": "Grass01_NPC",
@@ -210,7 +229,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade2"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade2",
+        "BonusExpRate": 0.0
       },
       "21": {
         "FieldName": "Grass01_NPC",
@@ -220,7 +240,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade2"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade2",
+        "BonusExpRate": 0.0
       },
       "22": {
         "FieldName": "Grass01_NPC",
@@ -230,7 +251,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade2"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade2",
+        "BonusExpRate": 0.0
       },
       "23": {
         "FieldName": "Grass01_NPC",
@@ -240,7 +262,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade2"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade2",
+        "BonusExpRate": 0.0
       },
       "24": {
         "FieldName": "Grass01_NPC",
@@ -250,7 +273,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade2"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade2",
+        "BonusExpRate": 0.0
       },
       "25": {
         "FieldName": "Grass01_NPC",
@@ -260,7 +284,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade2"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade2",
+        "BonusExpRate": 0.0
       },
       "26": {
         "FieldName": "Grass01_NPC",
@@ -270,7 +295,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade2"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade2",
+        "BonusExpRate": 0.0
       },
       "27": {
         "FieldName": "Grass01_NPC",
@@ -280,7 +306,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade2"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade2",
+        "BonusExpRate": 0.0
       },
       "28": {
         "FieldName": "Grass01_NPC",
@@ -290,7 +317,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade2"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade2",
+        "BonusExpRate": 0.0
       },
       "29": {
         "FieldName": "Grass01_NPC",
@@ -300,7 +328,8 @@
         "MinNum": 50,
         "MaxNum": 99,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+        "BonusExpRate": 0.0
       },
       "30": {
         "FieldName": "Grass01_NPC",
@@ -310,7 +339,8 @@
         "MinNum": 10,
         "MaxNum": 20,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+        "BonusExpRate": 0.0
       },
       "31": {
         "FieldName": "Grass01_NPC",
@@ -320,7 +350,8 @@
         "MinNum": 2,
         "MaxNum": 5,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+        "BonusExpRate": 0.0
       },
       "32": {
         "FieldName": "Grass01_NPC",
@@ -330,7 +361,8 @@
         "MinNum": 5,
         "MaxNum": 8,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+        "BonusExpRate": 0.0
       },
       "33": {
         "FieldName": "Grass01_NPC",
@@ -340,7 +372,8 @@
         "MinNum": 2,
         "MaxNum": 3,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+        "BonusExpRate": 0.0
       },
       "34": {
         "FieldName": "Grass01_NPC",
@@ -350,7 +383,8 @@
         "MinNum": 2,
         "MaxNum": 3,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+        "BonusExpRate": 0.0
       },
       "35": {
         "FieldName": "Grass01_NPC",
@@ -360,7 +394,8 @@
         "MinNum": 1,
         "MaxNum": 2,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+        "BonusExpRate": 0.0
       },
       "36": {
         "FieldName": "Forest01_NPC",
@@ -370,7 +405,8 @@
         "MinNum": 1,
         "MaxNum": 3,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+        "BonusExpRate": 0.0
       },
       "37": {
         "FieldName": "Forest01_NPC",
@@ -380,7 +416,8 @@
         "MinNum": 1,
         "MaxNum": 2,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+        "BonusExpRate": 0.0
       },
       "38": {
         "FieldName": "Forest01_NPC",
@@ -390,7 +427,8 @@
         "MinNum": 2,
         "MaxNum": 4,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+        "BonusExpRate": 0.0
       },
       "39": {
         "FieldName": "Forest01_NPC",
@@ -400,7 +438,8 @@
         "MinNum": 2,
         "MaxNum": 3,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade3"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade3",
+        "BonusExpRate": 0.0
       },
       "40": {
         "FieldName": "Forest01_NPC",
@@ -410,7 +449,8 @@
         "MinNum": 1,
         "MaxNum": 2,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade3"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade3",
+        "BonusExpRate": 0.0
       },
       "41": {
         "FieldName": "Forest01_NPC",
@@ -420,7 +460,8 @@
         "MinNum": 400,
         "MaxNum": 600,
         "NumUnit": 10,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade3"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade3",
+        "BonusExpRate": 0.0
       },
       "42": {
         "FieldName": "Forest01_NPC",
@@ -430,7 +471,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "43": {
         "FieldName": "Forest01_NPC",
@@ -440,7 +482,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "44": {
         "FieldName": "Forest01_NPC",
@@ -450,7 +493,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "45": {
         "FieldName": "Forest01_NPC",
@@ -460,7 +504,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "46": {
         "FieldName": "Forest01_NPC",
@@ -470,7 +515,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "47": {
         "FieldName": "Forest01_NPC",
@@ -480,7 +526,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "48": {
         "FieldName": "Forest01_NPC",
@@ -490,7 +537,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "49": {
         "FieldName": "Forest01_NPC",
@@ -500,7 +548,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "50": {
         "FieldName": "Forest01_NPC",
@@ -510,7 +559,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "51": {
         "FieldName": "Forest01_NPC",
@@ -520,7 +570,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "52": {
         "FieldName": "Forest01_NPC",
@@ -530,7 +581,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "53": {
         "FieldName": "Forest01_NPC",
@@ -540,7 +592,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "54": {
         "FieldName": "Forest01_NPC",
@@ -550,7 +603,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "55": {
         "FieldName": "Forest01_NPC",
@@ -560,7 +614,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "56": {
         "FieldName": "Forest01_NPC",
@@ -570,7 +625,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "57": {
         "FieldName": "Forest01_NPC",
@@ -580,7 +636,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "58": {
         "FieldName": "Forest01_NPC",
@@ -590,7 +647,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "59": {
         "FieldName": "Forest01_NPC",
@@ -600,7 +658,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "60": {
         "FieldName": "Forest01_NPC",
@@ -610,7 +669,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "61": {
         "FieldName": "Forest01_NPC",
@@ -620,7 +680,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "62": {
         "FieldName": "Forest01_NPC",
@@ -630,7 +691,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "63": {
         "FieldName": "Forest01_NPC",
@@ -640,7 +702,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "64": {
         "FieldName": "Forest01_NPC",
@@ -650,7 +713,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "65": {
         "FieldName": "Forest01_NPC",
@@ -660,7 +724,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "66": {
         "FieldName": "Forest01_NPC",
@@ -670,7 +735,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "67": {
         "FieldName": "Forest01_NPC",
@@ -680,7 +746,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "68": {
         "FieldName": "Forest01_NPC",
@@ -690,7 +757,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "69": {
         "FieldName": "Forest01_NPC",
@@ -700,7 +768,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "70": {
         "FieldName": "Forest01_NPC",
@@ -710,7 +779,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "71": {
         "FieldName": "Forest01_NPC",
@@ -720,7 +790,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "72": {
         "FieldName": "Forest01_NPC",
@@ -730,7 +801,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "73": {
         "FieldName": "Forest01_NPC",
@@ -740,7 +812,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "74": {
         "FieldName": "Forest01_NPC",
@@ -750,7 +823,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "75": {
         "FieldName": "Forest01_NPC",
@@ -760,7 +834,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "76": {
         "FieldName": "Forest01_NPC",
@@ -770,7 +845,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "77": {
         "FieldName": "Forest01_NPC",
@@ -780,7 +856,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "78": {
         "FieldName": "Forest01_NPC",
@@ -790,7 +867,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "79": {
         "FieldName": "Forest01_NPC",
@@ -800,7 +878,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "80": {
         "FieldName": "Forest01_NPC",
@@ -810,7 +889,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "81": {
         "FieldName": "Forest01_NPC",
@@ -820,7 +900,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "82": {
         "FieldName": "Forest01_NPC",
@@ -830,7 +911,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "83": {
         "FieldName": "Forest01_NPC",
@@ -840,7 +922,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "84": {
         "FieldName": "Forest01_NPC",
@@ -850,7 +933,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "85": {
         "FieldName": "Forest01_NPC",
@@ -860,7 +944,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "86": {
         "FieldName": "Forest01_NPC",
@@ -870,7 +955,8 @@
         "MinNum": 75,
         "MaxNum": 150,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+        "BonusExpRate": 0.0
       },
       "87": {
         "FieldName": "Forest01_NPC",
@@ -880,7 +966,8 @@
         "MinNum": 5,
         "MaxNum": 8,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+        "BonusExpRate": 0.0
       },
       "88": {
         "FieldName": "Forest01_NPC",
@@ -890,7 +977,8 @@
         "MinNum": 2,
         "MaxNum": 5,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+        "BonusExpRate": 0.0
       },
       "89": {
         "FieldName": "Forest01_NPC",
@@ -900,7 +988,8 @@
         "MinNum": 2,
         "MaxNum": 3,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+        "BonusExpRate": 0.0
       },
       "90": {
         "FieldName": "Forest01_NPC",
@@ -910,7 +999,8 @@
         "MinNum": 2,
         "MaxNum": 3,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+        "BonusExpRate": 0.0
       },
       "91": {
         "FieldName": "Forest01_NPC",
@@ -920,7 +1010,8 @@
         "MinNum": 1,
         "MaxNum": 2,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade2"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade2",
+        "BonusExpRate": 0.0
       },
       "92": {
         "FieldName": "Desert01_NPC",
@@ -930,7 +1021,8 @@
         "MinNum": 1,
         "MaxNum": 2,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+        "BonusExpRate": 0.0
       },
       "93": {
         "FieldName": "Desert01_NPC",
@@ -940,7 +1032,8 @@
         "MinNum": 1,
         "MaxNum": 2,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+        "BonusExpRate": 0.0
       },
       "94": {
         "FieldName": "Desert01_NPC",
@@ -950,7 +1043,8 @@
         "MinNum": 2,
         "MaxNum": 5,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade3"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade3",
+        "BonusExpRate": 0.0
       },
       "95": {
         "FieldName": "Desert01_NPC",
@@ -960,7 +1054,8 @@
         "MinNum": 2,
         "MaxNum": 3,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade3"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade3",
+        "BonusExpRate": 0.0
       },
       "96": {
         "FieldName": "Desert01_NPC",
@@ -970,7 +1065,8 @@
         "MinNum": 1,
         "MaxNum": 2,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade3"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade3",
+        "BonusExpRate": 0.0
       },
       "97": {
         "FieldName": "Desert01_NPC",
@@ -980,7 +1076,8 @@
         "MinNum": 500,
         "MaxNum": 700,
         "NumUnit": 10,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade3"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade3",
+        "BonusExpRate": 0.0
       },
       "98": {
         "FieldName": "Desert01_NPC",
@@ -990,7 +1087,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "99": {
         "FieldName": "Desert01_NPC",
@@ -1000,7 +1098,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "100": {
         "FieldName": "Desert01_NPC",
@@ -1010,7 +1109,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "101": {
         "FieldName": "Desert01_NPC",
@@ -1020,7 +1120,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "102": {
         "FieldName": "Desert01_NPC",
@@ -1030,7 +1131,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "103": {
         "FieldName": "Desert01_NPC",
@@ -1040,7 +1142,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "104": {
         "FieldName": "Desert01_NPC",
@@ -1050,7 +1153,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "105": {
         "FieldName": "Desert01_NPC",
@@ -1060,7 +1164,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "106": {
         "FieldName": "Desert01_NPC",
@@ -1070,7 +1175,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "107": {
         "FieldName": "Desert01_NPC",
@@ -1080,7 +1186,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "108": {
         "FieldName": "Desert01_NPC",
@@ -1090,7 +1197,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "109": {
         "FieldName": "Desert01_NPC",
@@ -1100,7 +1208,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "110": {
         "FieldName": "Desert01_NPC",
@@ -1110,7 +1219,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "111": {
         "FieldName": "Desert01_NPC",
@@ -1120,7 +1230,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "112": {
         "FieldName": "Desert01_NPC",
@@ -1130,7 +1241,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "113": {
         "FieldName": "Desert01_NPC",
@@ -1140,7 +1252,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "114": {
         "FieldName": "Desert01_NPC",
@@ -1150,7 +1263,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "115": {
         "FieldName": "Desert01_NPC",
@@ -1160,7 +1274,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "116": {
         "FieldName": "Desert01_NPC",
@@ -1170,7 +1285,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "117": {
         "FieldName": "Desert01_NPC",
@@ -1180,7 +1296,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "118": {
         "FieldName": "Desert01_NPC",
@@ -1190,7 +1307,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "119": {
         "FieldName": "Desert01_NPC",
@@ -1200,7 +1318,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "120": {
         "FieldName": "Desert01_NPC",
@@ -1210,7 +1329,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "121": {
         "FieldName": "Desert01_NPC",
@@ -1220,7 +1340,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "122": {
         "FieldName": "Desert01_NPC",
@@ -1230,7 +1351,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "123": {
         "FieldName": "Desert01_NPC",
@@ -1240,7 +1362,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "124": {
         "FieldName": "Desert01_NPC",
@@ -1250,7 +1373,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "125": {
         "FieldName": "Desert01_NPC",
@@ -1260,7 +1384,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "126": {
         "FieldName": "Desert01_NPC",
@@ -1270,7 +1395,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "127": {
         "FieldName": "Desert01_NPC",
@@ -1280,7 +1406,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "128": {
         "FieldName": "Desert01_NPC",
@@ -1290,7 +1417,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "129": {
         "FieldName": "Desert01_NPC",
@@ -1300,7 +1428,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "130": {
         "FieldName": "Desert01_NPC",
@@ -1310,7 +1439,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "131": {
         "FieldName": "Desert01_NPC",
@@ -1320,7 +1450,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "132": {
         "FieldName": "Desert01_NPC",
@@ -1330,7 +1461,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "133": {
         "FieldName": "Desert01_NPC",
@@ -1340,7 +1472,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "134": {
         "FieldName": "Desert01_NPC",
@@ -1350,7 +1483,8 @@
         "MinNum": 100,
         "MaxNum": 200,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+        "BonusExpRate": 0.0
       },
       "135": {
         "FieldName": "Desert01_NPC",
@@ -1360,7 +1494,8 @@
         "MinNum": 5,
         "MaxNum": 8,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+        "BonusExpRate": 0.0
       },
       "136": {
         "FieldName": "Desert01_NPC",
@@ -1370,7 +1505,8 @@
         "MinNum": 2,
         "MaxNum": 5,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+        "BonusExpRate": 0.0
       },
       "137": {
         "FieldName": "Desert01_NPC",
@@ -1380,7 +1516,8 @@
         "MinNum": 2,
         "MaxNum": 3,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+        "BonusExpRate": 0.0
       },
       "138": {
         "FieldName": "Desert01_NPC",
@@ -1390,7 +1527,8 @@
         "MinNum": 1,
         "MaxNum": 2,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade2"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade2",
+        "BonusExpRate": 0.0
       },
       "139": {
         "FieldName": "Desert01_NPC",
@@ -1400,7 +1538,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "140": {
         "FieldName": "Volcano01_NPC",
@@ -1410,7 +1549,8 @@
         "MinNum": 1,
         "MaxNum": 2,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+        "BonusExpRate": 0.0
       },
       "141": {
         "FieldName": "Volcano01_NPC",
@@ -1420,7 +1560,8 @@
         "MinNum": 1,
         "MaxNum": 2,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+        "BonusExpRate": 0.0
       },
       "142": {
         "FieldName": "Volcano01_NPC",
@@ -1430,7 +1571,8 @@
         "MinNum": 2,
         "MaxNum": 5,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade3"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade3",
+        "BonusExpRate": 0.0
       },
       "143": {
         "FieldName": "Volcano01_NPC",
@@ -1440,7 +1582,8 @@
         "MinNum": 2,
         "MaxNum": 3,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade3"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade3",
+        "BonusExpRate": 0.0
       },
       "144": {
         "FieldName": "Volcano01_NPC",
@@ -1450,7 +1593,8 @@
         "MinNum": 1,
         "MaxNum": 2,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade3"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade3",
+        "BonusExpRate": 0.0
       },
       "145": {
         "FieldName": "Volcano01_NPC",
@@ -1460,7 +1604,8 @@
         "MinNum": 500,
         "MaxNum": 700,
         "NumUnit": 10,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade3"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade3",
+        "BonusExpRate": 0.0
       },
       "146": {
         "FieldName": "Volcano01_NPC",
@@ -1470,7 +1615,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "147": {
         "FieldName": "Volcano01_NPC",
@@ -1480,7 +1626,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "148": {
         "FieldName": "Volcano01_NPC",
@@ -1490,7 +1637,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "149": {
         "FieldName": "Volcano01_NPC",
@@ -1500,7 +1648,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "150": {
         "FieldName": "Volcano01_NPC",
@@ -1510,7 +1659,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "151": {
         "FieldName": "Volcano01_NPC",
@@ -1520,7 +1670,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "152": {
         "FieldName": "Volcano01_NPC",
@@ -1530,7 +1681,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "153": {
         "FieldName": "Volcano01_NPC",
@@ -1540,7 +1692,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "154": {
         "FieldName": "Volcano01_NPC",
@@ -1550,7 +1703,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "155": {
         "FieldName": "Volcano01_NPC",
@@ -1560,7 +1714,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "156": {
         "FieldName": "Volcano01_NPC",
@@ -1570,7 +1725,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "157": {
         "FieldName": "Volcano01_NPC",
@@ -1580,7 +1736,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "158": {
         "FieldName": "Volcano01_NPC",
@@ -1590,7 +1747,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "159": {
         "FieldName": "Volcano01_NPC",
@@ -1600,7 +1758,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "160": {
         "FieldName": "Volcano01_NPC",
@@ -1610,7 +1769,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "161": {
         "FieldName": "Volcano01_NPC",
@@ -1620,7 +1780,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "162": {
         "FieldName": "Volcano01_NPC",
@@ -1630,7 +1791,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "163": {
         "FieldName": "Volcano01_NPC",
@@ -1640,7 +1802,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "164": {
         "FieldName": "Volcano01_NPC",
@@ -1650,7 +1813,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "165": {
         "FieldName": "Volcano01_NPC",
@@ -1660,7 +1824,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "166": {
         "FieldName": "Volcano01_NPC",
@@ -1670,7 +1835,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "167": {
         "FieldName": "Volcano01_NPC",
@@ -1680,7 +1846,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "168": {
         "FieldName": "Volcano01_NPC",
@@ -1690,7 +1857,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "169": {
         "FieldName": "Volcano01_NPC",
@@ -1700,7 +1868,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "170": {
         "FieldName": "Volcano01_NPC",
@@ -1710,7 +1879,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "171": {
         "FieldName": "Volcano01_NPC",
@@ -1720,7 +1890,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "172": {
         "FieldName": "Volcano01_NPC",
@@ -1730,7 +1901,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "173": {
         "FieldName": "Volcano01_NPC",
@@ -1740,7 +1912,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "174": {
         "FieldName": "Volcano01_NPC",
@@ -1750,7 +1923,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "175": {
         "FieldName": "Volcano01_NPC",
@@ -1760,7 +1934,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "176": {
         "FieldName": "Volcano01_NPC",
@@ -1770,7 +1945,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "177": {
         "FieldName": "Volcano01_NPC",
@@ -1780,7 +1956,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "178": {
         "FieldName": "Volcano01_NPC",
@@ -1790,7 +1967,8 @@
         "MinNum": 100,
         "MaxNum": 200,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+        "BonusExpRate": 0.0
       },
       "179": {
         "FieldName": "Volcano01_NPC",
@@ -1800,7 +1978,8 @@
         "MinNum": 5,
         "MaxNum": 8,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+        "BonusExpRate": 0.0
       },
       "180": {
         "FieldName": "Volcano01_NPC",
@@ -1810,7 +1989,8 @@
         "MinNum": 2,
         "MaxNum": 5,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+        "BonusExpRate": 0.0
       },
       "181": {
         "FieldName": "Volcano01_NPC",
@@ -1820,7 +2000,8 @@
         "MinNum": 2,
         "MaxNum": 3,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+        "BonusExpRate": 0.0
       },
       "182": {
         "FieldName": "Volcano01_NPC",
@@ -1830,7 +2011,8 @@
         "MinNum": 1,
         "MaxNum": 2,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade2"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade2",
+        "BonusExpRate": 0.0
       },
       "183": {
         "FieldName": "Volcano01_NPC",
@@ -1840,7 +2022,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "184": {
         "FieldName": "Snow01_NPC",
@@ -1850,7 +2033,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+        "BonusExpRate": 0.0
       },
       "185": {
         "FieldName": "Snow01_NPC",
@@ -1860,7 +2044,8 @@
         "MinNum": 1,
         "MaxNum": 2,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+        "BonusExpRate": 0.0
       },
       "186": {
         "FieldName": "Snow01_NPC",
@@ -1870,7 +2055,8 @@
         "MinNum": 2,
         "MaxNum": 5,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade3"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade3",
+        "BonusExpRate": 0.0
       },
       "187": {
         "FieldName": "Snow01_NPC",
@@ -1880,7 +2066,8 @@
         "MinNum": 2,
         "MaxNum": 3,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade3"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade3",
+        "BonusExpRate": 0.0
       },
       "188": {
         "FieldName": "Snow01_NPC",
@@ -1890,7 +2077,8 @@
         "MinNum": 1,
         "MaxNum": 2,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade3"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade3",
+        "BonusExpRate": 0.0
       },
       "189": {
         "FieldName": "Snow01_NPC",
@@ -1900,7 +2088,8 @@
         "MinNum": 600,
         "MaxNum": 800,
         "NumUnit": 10,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade3"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade3",
+        "BonusExpRate": 0.0
       },
       "190": {
         "FieldName": "Snow01_NPC",
@@ -1910,7 +2099,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6",
+        "BonusExpRate": 0.0
       },
       "191": {
         "FieldName": "Snow01_NPC",
@@ -1920,7 +2110,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6",
+        "BonusExpRate": 0.0
       },
       "192": {
         "FieldName": "Snow01_NPC",
@@ -1930,7 +2121,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6",
+        "BonusExpRate": 0.0
       },
       "193": {
         "FieldName": "Snow01_NPC",
@@ -1940,7 +2132,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6",
+        "BonusExpRate": 0.0
       },
       "194": {
         "FieldName": "Snow01_NPC",
@@ -1950,7 +2143,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6",
+        "BonusExpRate": 0.0
       },
       "195": {
         "FieldName": "Snow01_NPC",
@@ -1960,7 +2154,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6",
+        "BonusExpRate": 0.0
       },
       "196": {
         "FieldName": "Snow01_NPC",
@@ -1970,7 +2165,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6",
+        "BonusExpRate": 0.0
       },
       "197": {
         "FieldName": "Snow01_NPC",
@@ -1980,7 +2176,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6",
+        "BonusExpRate": 0.0
       },
       "198": {
         "FieldName": "Snow01_NPC",
@@ -1990,7 +2187,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6",
+        "BonusExpRate": 0.0
       },
       "199": {
         "FieldName": "Snow01_NPC",
@@ -2000,7 +2198,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6",
+        "BonusExpRate": 0.0
       },
       "200": {
         "FieldName": "Snow01_NPC",
@@ -2010,7 +2209,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6",
+        "BonusExpRate": 0.0
       },
       "201": {
         "FieldName": "Snow01_NPC",
@@ -2020,7 +2220,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6",
+        "BonusExpRate": 0.0
       },
       "202": {
         "FieldName": "Snow01_NPC",
@@ -2030,7 +2231,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6",
+        "BonusExpRate": 0.0
       },
       "203": {
         "FieldName": "Snow01_NPC",
@@ -2040,7 +2242,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6",
+        "BonusExpRate": 0.0
       },
       "204": {
         "FieldName": "Snow01_NPC",
@@ -2050,7 +2253,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6",
+        "BonusExpRate": 0.0
       },
       "205": {
         "FieldName": "Snow01_NPC",
@@ -2060,7 +2264,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6",
+        "BonusExpRate": 0.0
       },
       "206": {
         "FieldName": "Snow01_NPC",
@@ -2070,7 +2275,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6",
+        "BonusExpRate": 0.0
       },
       "207": {
         "FieldName": "Snow01_NPC",
@@ -2080,7 +2286,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6",
+        "BonusExpRate": 0.0
       },
       "208": {
         "FieldName": "Snow01_NPC",
@@ -2090,7 +2297,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6",
+        "BonusExpRate": 0.0
       },
       "209": {
         "FieldName": "Snow01_NPC",
@@ -2100,7 +2308,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6",
+        "BonusExpRate": 0.0
       },
       "210": {
         "FieldName": "Snow01_NPC",
@@ -2110,7 +2319,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6",
+        "BonusExpRate": 0.0
       },
       "211": {
         "FieldName": "Snow01_NPC",
@@ -2120,7 +2330,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6",
+        "BonusExpRate": 0.0
       },
       "212": {
         "FieldName": "Snow01_NPC",
@@ -2130,7 +2341,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6",
+        "BonusExpRate": 0.0
       },
       "213": {
         "FieldName": "Snow01_NPC",
@@ -2140,7 +2352,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6",
+        "BonusExpRate": 0.0
       },
       "214": {
         "FieldName": "Snow01_NPC",
@@ -2150,7 +2363,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6",
+        "BonusExpRate": 0.0
       },
       "215": {
         "FieldName": "Snow01_NPC",
@@ -2160,7 +2374,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6",
+        "BonusExpRate": 0.0
       },
       "216": {
         "FieldName": "Snow01_NPC",
@@ -2170,7 +2385,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6",
+        "BonusExpRate": 0.0
       },
       "217": {
         "FieldName": "Snow01_NPC",
@@ -2180,7 +2396,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6",
+        "BonusExpRate": 0.0
       },
       "218": {
         "FieldName": "Snow01_NPC",
@@ -2190,7 +2407,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6",
+        "BonusExpRate": 0.0
       },
       "219": {
         "FieldName": "Snow01_NPC",
@@ -2200,7 +2418,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6",
+        "BonusExpRate": 0.0
       },
       "220": {
         "FieldName": "Snow01_NPC",
@@ -2210,7 +2429,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6",
+        "BonusExpRate": 0.0
       },
       "221": {
         "FieldName": "Snow01_NPC",
@@ -2220,7 +2440,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6",
+        "BonusExpRate": 0.0
       },
       "222": {
         "FieldName": "Snow01_NPC",
@@ -2230,7 +2451,8 @@
         "MinNum": 100,
         "MaxNum": 200,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+        "BonusExpRate": 0.0
       },
       "223": {
         "FieldName": "Snow01_NPC",
@@ -2240,7 +2462,8 @@
         "MinNum": 5,
         "MaxNum": 8,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+        "BonusExpRate": 0.0
       },
       "224": {
         "FieldName": "Snow01_NPC",
@@ -2250,7 +2473,8 @@
         "MinNum": 2,
         "MaxNum": 5,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+        "BonusExpRate": 0.0
       },
       "225": {
         "FieldName": "Snow01_NPC",
@@ -2260,7 +2484,8 @@
         "MinNum": 2,
         "MaxNum": 3,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+        "BonusExpRate": 0.0
       },
       "226": {
         "FieldName": "Snow01_NPC",
@@ -2270,7 +2495,8 @@
         "MinNum": 1,
         "MaxNum": 2,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+        "BonusExpRate": 0.0
       },
       "227": {
         "FieldName": "Snow01_NPC",
@@ -2280,7 +2506,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "228": {
         "FieldName": "Sakurajima_Treasure_NPC",
@@ -2290,7 +2517,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+        "BonusExpRate": 0.0
       },
       "229": {
         "FieldName": "Sakurajima_Treasure_NPC",
@@ -2300,7 +2528,8 @@
         "MinNum": 1,
         "MaxNum": 2,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+        "BonusExpRate": 0.0
       },
       "230": {
         "FieldName": "Sakurajima_Treasure_NPC",
@@ -2310,7 +2539,8 @@
         "MinNum": 2,
         "MaxNum": 3,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade3"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade3",
+        "BonusExpRate": 0.0
       },
       "231": {
         "FieldName": "Sakurajima_Treasure_NPC",
@@ -2320,7 +2550,8 @@
         "MinNum": 1,
         "MaxNum": 2,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade3"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade3",
+        "BonusExpRate": 0.0
       },
       "232": {
         "FieldName": "Sakurajima_Treasure_NPC",
@@ -2330,7 +2561,8 @@
         "MinNum": 1,
         "MaxNum": 2,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade3"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade3",
+        "BonusExpRate": 0.0
       },
       "233": {
         "FieldName": "Sakurajima_Treasure_NPC",
@@ -2340,7 +2572,8 @@
         "MinNum": 1000,
         "MaxNum": 1500,
         "NumUnit": 10,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade3"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade3",
+        "BonusExpRate": 0.0
       },
       "234": {
         "FieldName": "Sakurajima_Treasure_NPC",
@@ -2350,7 +2583,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6",
+        "BonusExpRate": 0.0
       },
       "235": {
         "FieldName": "Sakurajima_Treasure_NPC",
@@ -2360,7 +2594,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6",
+        "BonusExpRate": 0.0
       },
       "236": {
         "FieldName": "Sakurajima_Treasure_NPC",
@@ -2370,7 +2605,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6",
+        "BonusExpRate": 0.0
       },
       "237": {
         "FieldName": "Sakurajima_Treasure_NPC",
@@ -2380,7 +2616,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6",
+        "BonusExpRate": 0.0
       },
       "238": {
         "FieldName": "Sakurajima_Treasure_NPC",
@@ -2390,7 +2627,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6",
+        "BonusExpRate": 0.0
       },
       "239": {
         "FieldName": "Sakurajima_Treasure_NPC",
@@ -2400,7 +2638,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6",
+        "BonusExpRate": 0.0
       },
       "240": {
         "FieldName": "Sakurajima_Treasure_NPC",
@@ -2410,7 +2649,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6",
+        "BonusExpRate": 0.0
       },
       "241": {
         "FieldName": "Sakurajima_Treasure_NPC",
@@ -2420,7 +2660,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6",
+        "BonusExpRate": 0.0
       },
       "242": {
         "FieldName": "Sakurajima_Treasure_NPC",
@@ -2430,7 +2671,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6",
+        "BonusExpRate": 0.0
       },
       "243": {
         "FieldName": "Sakurajima_Treasure_NPC",
@@ -2440,7 +2682,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6",
+        "BonusExpRate": 0.0
       },
       "244": {
         "FieldName": "Sakurajima_Treasure_NPC",
@@ -2450,7 +2693,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6",
+        "BonusExpRate": 0.0
       },
       "245": {
         "FieldName": "Sakurajima_Treasure_NPC",
@@ -2460,7 +2704,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6",
+        "BonusExpRate": 0.0
       },
       "246": {
         "FieldName": "Sakurajima_Treasure_NPC",
@@ -2470,7 +2715,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6",
+        "BonusExpRate": 0.0
       },
       "247": {
         "FieldName": "Sakurajima_Treasure_NPC",
@@ -2480,7 +2726,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6",
+        "BonusExpRate": 0.0
       },
       "248": {
         "FieldName": "Sakurajima_Treasure_NPC",
@@ -2490,7 +2737,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6",
+        "BonusExpRate": 0.0
       },
       "249": {
         "FieldName": "Sakurajima_Treasure_NPC",
@@ -2500,7 +2748,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6",
+        "BonusExpRate": 0.0
       },
       "250": {
         "FieldName": "Sakurajima_Treasure_NPC",
@@ -2510,7 +2759,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6",
+        "BonusExpRate": 0.0
       },
       "251": {
         "FieldName": "Sakurajima_Treasure_NPC",
@@ -2520,7 +2770,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6",
+        "BonusExpRate": 0.0
       },
       "252": {
         "FieldName": "Sakurajima_Treasure_NPC",
@@ -2530,7 +2781,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6",
+        "BonusExpRate": 0.0
       },
       "253": {
         "FieldName": "Sakurajima_Treasure_NPC",
@@ -2540,7 +2792,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6",
+        "BonusExpRate": 0.0
       },
       "254": {
         "FieldName": "Sakurajima_Treasure_NPC",
@@ -2550,7 +2803,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6",
+        "BonusExpRate": 0.0
       },
       "255": {
         "FieldName": "Sakurajima_Treasure_NPC",
@@ -2560,7 +2814,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6",
+        "BonusExpRate": 0.0
       },
       "256": {
         "FieldName": "Sakurajima_Treasure_NPC",
@@ -2570,7 +2825,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6",
+        "BonusExpRate": 0.0
       },
       "257": {
         "FieldName": "Sakurajima_Treasure_NPC",
@@ -2580,7 +2836,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6",
+        "BonusExpRate": 0.0
       },
       "258": {
         "FieldName": "Sakurajima_Treasure_NPC",
@@ -2590,7 +2847,8 @@
         "MinNum": 200,
         "MaxNum": 300,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+        "BonusExpRate": 0.0
       },
       "259": {
         "FieldName": "Sakurajima_Treasure_NPC",
@@ -2600,7 +2858,8 @@
         "MinNum": 5,
         "MaxNum": 8,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+        "BonusExpRate": 0.0
       },
       "260": {
         "FieldName": "Sakurajima_Treasure_NPC",
@@ -2610,7 +2869,8 @@
         "MinNum": 2,
         "MaxNum": 5,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+        "BonusExpRate": 0.0
       },
       "261": {
         "FieldName": "Sakurajima_Treasure_NPC",
@@ -2620,7 +2880,8 @@
         "MinNum": 2,
         "MaxNum": 3,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+        "BonusExpRate": 0.0
       },
       "262": {
         "FieldName": "Sakurajima_Treasure_NPC",
@@ -2630,7 +2891,8 @@
         "MinNum": 1,
         "MaxNum": 2,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+        "BonusExpRate": 0.0
       },
       "263": {
         "FieldName": "Sakurajima_Treasure_NPC",
@@ -2640,7 +2902,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade4",
+        "BonusExpRate": 0.0
       },
       "264": {
         "FieldName": "DarkIsland_Treasure_NPC",
@@ -2650,7 +2913,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+        "BonusExpRate": 0.0
       },
       "265": {
         "FieldName": "DarkIsland_Treasure_NPC",
@@ -2660,7 +2924,8 @@
         "MinNum": 1,
         "MaxNum": 2,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+        "BonusExpRate": 0.0
       },
       "266": {
         "FieldName": "DarkIsland_Treasure_NPC",
@@ -2670,7 +2935,8 @@
         "MinNum": 2,
         "MaxNum": 3,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade3"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade3",
+        "BonusExpRate": 0.0
       },
       "267": {
         "FieldName": "DarkIsland_Treasure_NPC",
@@ -2680,7 +2946,8 @@
         "MinNum": 1,
         "MaxNum": 2,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade3"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade3",
+        "BonusExpRate": 0.0
       },
       "268": {
         "FieldName": "DarkIsland_Treasure_NPC",
@@ -2690,7 +2957,8 @@
         "MinNum": 1,
         "MaxNum": 2,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade3"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade3",
+        "BonusExpRate": 0.0
       },
       "269": {
         "FieldName": "DarkIsland_Treasure_NPC",
@@ -2700,7 +2968,8 @@
         "MinNum": 1200,
         "MaxNum": 1700,
         "NumUnit": 10,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade3"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade3",
+        "BonusExpRate": 0.0
       },
       "270": {
         "FieldName": "DarkIsland_Treasure_NPC",
@@ -2710,7 +2979,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6",
+        "BonusExpRate": 0.0
       },
       "271": {
         "FieldName": "DarkIsland_Treasure_NPC",
@@ -2720,7 +2990,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6",
+        "BonusExpRate": 0.0
       },
       "272": {
         "FieldName": "DarkIsland_Treasure_NPC",
@@ -2730,7 +3001,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6",
+        "BonusExpRate": 0.0
       },
       "273": {
         "FieldName": "DarkIsland_Treasure_NPC",
@@ -2740,7 +3012,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6",
+        "BonusExpRate": 0.0
       },
       "274": {
         "FieldName": "DarkIsland_Treasure_NPC",
@@ -2750,7 +3023,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6",
+        "BonusExpRate": 0.0
       },
       "275": {
         "FieldName": "DarkIsland_Treasure_NPC",
@@ -2760,7 +3034,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6",
+        "BonusExpRate": 0.0
       },
       "276": {
         "FieldName": "DarkIsland_Treasure_NPC",
@@ -2770,7 +3045,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6",
+        "BonusExpRate": 0.0
       },
       "277": {
         "FieldName": "DarkIsland_Treasure_NPC",
@@ -2780,7 +3056,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6",
+        "BonusExpRate": 0.0
       },
       "278": {
         "FieldName": "DarkIsland_Treasure_NPC",
@@ -2790,7 +3067,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6",
+        "BonusExpRate": 0.0
       },
       "279": {
         "FieldName": "DarkIsland_Treasure_NPC",
@@ -2800,7 +3078,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6",
+        "BonusExpRate": 0.0
       },
       "280": {
         "FieldName": "DarkIsland_Treasure_NPC",
@@ -2810,7 +3089,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6",
+        "BonusExpRate": 0.0
       },
       "281": {
         "FieldName": "DarkIsland_Treasure_NPC",
@@ -2820,7 +3100,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6",
+        "BonusExpRate": 0.0
       },
       "282": {
         "FieldName": "DarkIsland_Treasure_NPC",
@@ -2830,7 +3111,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6",
+        "BonusExpRate": 0.0
       },
       "283": {
         "FieldName": "DarkIsland_Treasure_NPC",
@@ -2840,7 +3122,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6",
+        "BonusExpRate": 0.0
       },
       "284": {
         "FieldName": "DarkIsland_Treasure_NPC",
@@ -2850,7 +3133,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6",
+        "BonusExpRate": 0.0
       },
       "285": {
         "FieldName": "DarkIsland_Treasure_NPC",
@@ -2860,7 +3144,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6",
+        "BonusExpRate": 0.0
       },
       "286": {
         "FieldName": "DarkIsland_Treasure_NPC",
@@ -2870,7 +3155,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6",
+        "BonusExpRate": 0.0
       },
       "287": {
         "FieldName": "DarkIsland_Treasure_NPC",
@@ -2880,7 +3166,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6",
+        "BonusExpRate": 0.0
       },
       "288": {
         "FieldName": "DarkIsland_Treasure_NPC",
@@ -2890,7 +3177,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6",
+        "BonusExpRate": 0.0
       },
       "289": {
         "FieldName": "DarkIsland_Treasure_NPC",
@@ -2900,7 +3188,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6",
+        "BonusExpRate": 0.0
       },
       "290": {
         "FieldName": "DarkIsland_Treasure_NPC",
@@ -2910,7 +3199,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6",
+        "BonusExpRate": 0.0
       },
       "291": {
         "FieldName": "DarkIsland_Treasure_NPC",
@@ -2920,7 +3210,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6",
+        "BonusExpRate": 0.0
       },
       "292": {
         "FieldName": "DarkIsland_Treasure_NPC",
@@ -2930,7 +3221,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6",
+        "BonusExpRate": 0.0
       },
       "293": {
         "FieldName": "DarkIsland_Treasure_NPC",
@@ -2940,7 +3232,8 @@
         "MinNum": 1,
         "MaxNum": 1,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6",
+        "BonusExpRate": 0.0
       },
       "294": {
         "FieldName": "DarkIsland_Treasure_NPC",
@@ -2950,7 +3243,8 @@
         "MinNum": 400,
         "MaxNum": 500,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+        "BonusExpRate": 0.0
       },
       "295": {
         "FieldName": "DarkIsland_Treasure_NPC",
@@ -2960,7 +3254,8 @@
         "MinNum": 5,
         "MaxNum": 8,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+        "BonusExpRate": 0.0
       },
       "296": {
         "FieldName": "DarkIsland_Treasure_NPC",
@@ -2970,7 +3265,8 @@
         "MinNum": 2,
         "MaxNum": 5,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+        "BonusExpRate": 0.0
       },
       "297": {
         "FieldName": "DarkIsland_Treasure_NPC",
@@ -2980,7 +3276,8 @@
         "MinNum": 2,
         "MaxNum": 3,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+        "BonusExpRate": 0.0
       },
       "298": {
         "FieldName": "DarkIsland_Treasure_NPC",
@@ -2990,7 +3287,8 @@
         "MinNum": 2,
         "MaxNum": 3,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade1",
+        "BonusExpRate": 0.0
       },
       "299": {
         "FieldName": "DarkIsland_Treasure_NPC",
@@ -3000,7 +3298,8 @@
         "MinNum": 1,
         "MaxNum": 2,
         "NumUnit": 1,
-        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6"
+        "TreasureBoxGrade": "EPalMapObjectTreasureGradeType::Grade6",
+        "BonusExpRate": 0.0
       }
     }
   }
