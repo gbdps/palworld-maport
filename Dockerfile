@@ -30,6 +30,8 @@ COPY package.json ./
 COPY DataTable ./DataTable
 COPY Game ./Game
 COPY L10N ./L10N
+# Só os choros prontos (ogg, ~3MB) — os .wem crus (278MB) ficam fora da imagem.
+COPY WwiseAudio/PalCry ./WwiseAudio/PalCry
 
 EXPOSE 3333
 CMD ["node", "dist/main"]
