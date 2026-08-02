@@ -35,8 +35,14 @@ GET  /api/items
 GET  /api/items/:itemId
 GET  /api/tables?search=
 GET  /api/table?path=DataTable/...&search=&offset=&limit=
+GET  /api/pal-cry/:palId
 GET  /api/assets/*
 ```
+
+`/api/pal-cry` serves each pal's cry as `audio/ogg` — pre-extracted from the game's
+`AKB_Voice_PalCry.bnk` (the longest cry of each pal, i.e. the presentation scream) into
+`WwiseAudio/PalCry/<PalID>.ogg`. Variants fall back to the base pal (`BOSS_Anubis` →
+`Anubis`); unknown pals 404.
 
 `/api/tables` lists every DataTable/L10N JSON found on disk (path + bytes) — new tables
 dropped into the folders show up on their own after restart or `POST /api/reload`.
