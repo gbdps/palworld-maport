@@ -10,7 +10,15 @@ export class PalworldController {
   index() {
     return {
       name: 'palworld-port',
-      endpoints: ['/api/pals', '/api/pals/:palId', '/api/items', '/api/items/:itemId', '/api/stats'],
+      endpoints: [
+        '/api/pals',
+        '/api/pals/:palId',
+        '/api/items',
+        '/api/items/:itemId',
+        '/api/tables?search=',
+        '/api/table?path=DataTable/...&search=&offset=&limit=',
+        '/api/stats',
+      ],
     };
   }
 
@@ -43,5 +51,17 @@ export class PalworldController {
   @Get('items/:itemId')
   item(@Param('itemId') itemId: string) {
     return this.repository.getItem(itemId);
+  }
+
+  /** Índice de TODAS as tabelas do dump (DataTable/ e L10N/). */
+  @Get('tables')
+  tables(@Query('search') search?: string) {
+    return this.repository.listTables(search);
+  }
+
+  /** Linhas de uma tabela qualquer: ?path=DataTable/Character/DT_... */
+  @Get('table')
+  table(@Query('path') path: string | undefined, @Query(new ListQueryPipe()) query: ListQueryDto) {
+    return this.repository.getTable(path, query);
   }
 }

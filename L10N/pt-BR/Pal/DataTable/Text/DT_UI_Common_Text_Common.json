@@ -13536,8 +13536,8 @@
         "TextData": {
           "Namespace": "DT_UI_Common_Text_Common",
           "Key": "SAVE_ERROR_TextData",
-          "SourceString": "Falha ao salvar.\r\nÉ possível que a causa seja uma das listadas abaixo:\r\n- Não há espaço suficiente em disco;\r\n- O disco está corrompido;\r\n- O caminho para o arquivo dos dados salvos é longo demais.",
-          "LocalizedString": "Falha ao salvar.\r\nÉ possível que a causa seja uma das listadas abaixo:\r\n- Não há espaço suficiente em disco;\r\n- O disco está corrompido;\r\n- O caminho para o arquivo dos dados salvos é longo demais."
+          "SourceString": "Falha ao salvar.\r\nÉ possível que a causa seja uma das listadas abaixo:\r\n- Não há espaço suficiente em disco;\r\n- O disco está corrompido;",
+          "LocalizedString": "Falha ao salvar.\r\nÉ possível que a causa seja uma das listadas abaixo:\r\n- Não há espaço suficiente em disco;\r\n- O disco está corrompido;"
         }
       },
       "INVENTORY_NOTICE_SAME_ACCESSORY": {
@@ -25106,6 +25106,54 @@
           "Key": "MOD_DIALOG_NOTICE_CrashWithExternalMods_TextData",
           "SourceString": "Ocorreu um erro inesperado durante sua sessão anterior.\r\nMods instalados podem ter causado o problema.\r\n\r\nTente o seguinte:\r\n- Remova todos os mods instalados, independentemente da origem.\r\n- Desabilite os mods da Oficina Steam no menu Gerenciar mods.",
           "LocalizedString": "Ocorreu um erro inesperado durante sua sessão anterior.\r\nMods instalados podem ter causado o problema.\r\n\r\nTente o seguinte:\r\n- Remova todos os mods instalados, independentemente da origem.\r\n- Desabilite os mods da Oficina Steam no menu Gerenciar mods."
+        }
+      },
+      "SAVE_ERROR_FILE_PATH_TOO_LONG": {
+        "TextData": {
+          "Namespace": "DT_UI_Common_Text_Common",
+          "Key": "SAVE_ERROR_FILE_PATH_TOO_LONG_TextData",
+          "SourceString": "Falha ao salvar.\r\nA causa pode ser a indicada abaixo:\r\n- O caminho para o arquivo dos dados salvos é longo demais.",
+          "LocalizedString": "Falha ao salvar.\r\nA causa pode ser a indicada abaixo:\r\n- O caminho para o arquivo dos dados salvos é longo demais."
+        }
+      },
+      "WARNING_FILE_PATH_TOO_LONG": {
+        "TextData": {
+          "Namespace": "DT_UI_Common_Text_Common",
+          "Key": "WARNING_FILE_PATH_TOO_LONG_TextData",
+          "SourceString": "Pode ocorrer uma falha ao salvar pelo seguinte motivo:\r\n- O caminho para o arquivo dos dados salvos é longo demais.",
+          "LocalizedString": "Pode ocorrer uma falha ao salvar pelo seguinte motivo:\r\n- O caminho para o arquivo dos dados salvos é longo demais."
+        }
+      },
+      "WARNING_DISK_SPACE_NOT_ENOUGH": {
+        "TextData": {
+          "Namespace": "DT_UI_Common_Text_Common",
+          "Key": "WARNING_DISK_SPACE_NOT_ENOUGH_TextData",
+          "SourceString": "Pode ocorrer uma falha ao salvar pelo seguinte motivo:\r\n- Não há espaço suficiente em disco;",
+          "LocalizedString": "Pode ocorrer uma falha ao salvar pelo seguinte motivo:\r\n- Não há espaço suficiente em disco;"
+        }
+      },
+      "SETTING_KEY_DirectAttackOrder": {
+        "TextData": {
+          "Namespace": "DT_UI_Common_Text_Common",
+          "Key": "SETTING_KEY_DirectAttackOrder_TextData",
+          "SourceString": "Comando de Pal (Ataque este inimigo!)",
+          "LocalizedString": "Comando de Pal (Ataque este inimigo!)"
+        }
+      },
+      "SETTING_KEY_UI_OpenCHaracterMenu_Another": {
+        "TextData": {
+          "Namespace": "DT_UI_Common_Text_Common",
+          "Key": "SETTING_KEY_UI_OpenCHaracterMenu_Another_TextData",
+          "SourceString": "Inventário",
+          "LocalizedString": "Inventário"
+        }
+      },
+      "SETTING_KEY_SET_CONFLICT_WARNING": {
+        "TextData": {
+          "Namespace": "DT_UI_Common_Text_Common",
+          "Key": "SETTING_KEY_SET_CONFLICT_WARNING_TextData",
+          "SourceString": "Há teclas duplicadas na configuração de teclas. Isso pode afetar a jogabilidade. Deseja continuar mesmo assim?",
+          "LocalizedString": "Há teclas duplicadas na configuração de teclas. Isso pode afetar a jogabilidade. Deseja continuar mesmo assim?"
         }
       }
     }

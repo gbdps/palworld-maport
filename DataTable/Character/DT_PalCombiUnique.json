@@ -1448,9 +1448,9 @@
         "ChildCharacterID": "LegendDeer"
       },
       "207": {
-        "ParentTribeA": "EPalTribeID::312",
+        "ParentTribeA": "EPalTribeID::Monkey_Fire",
         "ParentGenderA": "EPalGenderType::None",
-        "ParentTribeB": "EPalTribeID::312",
+        "ParentTribeB": "EPalTribeID::Monkey_Fire",
         "ParentGenderB": "EPalGenderType::None",
         "ChildCharacterID": "Monkey_Fire"
       },
@@ -1469,9 +1469,9 @@
         "ChildCharacterID": "ThunderDog_Ice"
       },
       "210": {
-        "ParentTribeA": "EPalTribeID::333",
+        "ParentTribeA": "EPalTribeID::ThunderBird_Ice",
         "ParentGenderA": "EPalGenderType::None",
-        "ParentTribeB": "EPalTribeID::333",
+        "ParentTribeB": "EPalTribeID::ThunderBird_Ice",
         "ParentGenderB": "EPalGenderType::None",
         "ChildCharacterID": "ThunderBird_Ice"
       },
@@ -1518,72 +1518,72 @@
         "ChildCharacterID": "OctopusGirl_Neutral"
       },
       "217": {
-        "ParentTribeA": "EPalTribeID::329",
+        "ParentTribeA": "EPalTribeID::WhiteMoth_Neutral",
         "ParentGenderA": "EPalGenderType::None",
-        "ParentTribeB": "EPalTribeID::329",
+        "ParentTribeB": "EPalTribeID::WhiteMoth_Neutral",
         "ParentGenderB": "EPalGenderType::None",
         "ChildCharacterID": "WhiteMoth_Neutral"
       },
       "218": {
-        "ParentTribeA": "EPalTribeID::330",
+        "ParentTribeA": "EPalTribeID::WingGolem_Fire",
         "ParentGenderA": "EPalGenderType::None",
-        "ParentTribeB": "EPalTribeID::330",
+        "ParentTribeB": "EPalTribeID::WingGolem_Fire",
         "ParentGenderB": "EPalGenderType::None",
         "ChildCharacterID": "WingGolem_Fire"
       },
       "219": {
-        "ParentTribeA": "EPalTribeID::324",
+        "ParentTribeA": "EPalTribeID::FlowerDoll_Fire",
         "ParentGenderA": "EPalGenderType::None",
-        "ParentTribeB": "EPalTribeID::324",
+        "ParentTribeB": "EPalTribeID::FlowerDoll_Fire",
         "ParentGenderB": "EPalGenderType::None",
         "ChildCharacterID": "FlowerDoll_Fire"
       },
       "220": {
-        "ParentTribeA": "EPalTribeID::331",
+        "ParentTribeA": "EPalTribeID::WhiteDeer_Dark",
         "ParentGenderA": "EPalGenderType::None",
-        "ParentTribeB": "EPalTribeID::331",
+        "ParentTribeB": "EPalTribeID::WhiteDeer_Dark",
         "ParentGenderB": "EPalGenderType::None",
         "ChildCharacterID": "WhiteDeer_Dark"
       },
       "221": {
-        "ParentTribeA": "EPalTribeID::325",
+        "ParentTribeA": "EPalTribeID::IceSeal_Ground",
         "ParentGenderA": "EPalGenderType::None",
-        "ParentTribeB": "EPalTribeID::325",
+        "ParentTribeB": "EPalTribeID::IceSeal_Ground",
         "ParentGenderB": "EPalGenderType::None",
         "ChildCharacterID": "IceSeal_Ground"
       },
       "222": {
-        "ParentTribeA": "EPalTribeID::314",
+        "ParentTribeA": "EPalTribeID::KingSunfish_Thunder",
         "ParentGenderA": "EPalGenderType::None",
-        "ParentTribeB": "EPalTribeID::314",
+        "ParentTribeB": "EPalTribeID::KingSunfish_Thunder",
         "ParentGenderB": "EPalGenderType::None",
         "ChildCharacterID": "KingSunfish_Thunder"
       },
       "223": {
-        "ParentTribeA": "EPalTribeID::335",
+        "ParentTribeA": "EPalTribeID::GrassGolem_Dark",
         "ParentGenderA": "EPalGenderType::None",
-        "ParentTribeB": "EPalTribeID::335",
+        "ParentTribeB": "EPalTribeID::GrassGolem_Dark",
         "ParentGenderB": "EPalGenderType::None",
         "ChildCharacterID": "GrassGolem_Dark"
       },
       "224": {
-        "ParentTribeA": "EPalTribeID::326",
+        "ParentTribeA": "EPalTribeID::CubeTurtle_Neutral",
         "ParentGenderA": "EPalGenderType::None",
-        "ParentTribeB": "EPalTribeID::326",
+        "ParentTribeB": "EPalTribeID::CubeTurtle_Neutral",
         "ParentGenderB": "EPalGenderType::None",
         "ChildCharacterID": "CubeTurtle_Neutral"
       },
       "225": {
-        "ParentTribeA": "EPalTribeID::332",
+        "ParentTribeA": "EPalTribeID::GhostDragon_Fire",
         "ParentGenderA": "EPalGenderType::None",
-        "ParentTribeB": "EPalTribeID::332",
+        "ParentTribeB": "EPalTribeID::GhostDragon_Fire",
         "ParentGenderB": "EPalGenderType::None",
         "ChildCharacterID": "GhostDragon_Fire"
       },
       "226": {
-        "ParentTribeA": "EPalTribeID::328",
+        "ParentTribeA": "EPalTribeID::VolcanoDragon_Ice",
         "ParentGenderA": "EPalGenderType::None",
-        "ParentTribeB": "EPalTribeID::328",
+        "ParentTribeB": "EPalTribeID::VolcanoDragon_Ice",
         "ParentGenderB": "EPalGenderType::None",
         "ChildCharacterID": "VolcanoDragon_Ice"
       },
@@ -1595,16 +1595,16 @@
         "ChildCharacterID": "RockBeast_Ice"
       },
       "228": {
-        "ParentTribeA": "EPalTribeID::327",
+        "ParentTribeA": "EPalTribeID::SwordCutlassfish_Fire",
         "ParentGenderA": "EPalGenderType::None",
-        "ParentTribeB": "EPalTribeID::327",
+        "ParentTribeB": "EPalTribeID::SwordCutlassfish_Fire",
         "ParentGenderB": "EPalGenderType::None",
         "ChildCharacterID": "SwordCutlassfish_Fire"
       },
       "229": {
-        "ParentTribeA": "EPalTribeID::313",
+        "ParentTribeA": "EPalTribeID::ElecSnail_Ground",
         "ParentGenderA": "EPalGenderType::None",
-        "ParentTribeB": "EPalTribeID::313",
+        "ParentTribeB": "EPalTribeID::ElecSnail_Ground",
         "ParentGenderB": "EPalGenderType::None",
         "ChildCharacterID": "ElecSnail_Ground"
       },
@@ -1616,9 +1616,9 @@
         "ChildCharacterID": "CactusDoll_Dark"
       },
       "231": {
-        "ParentTribeA": "EPalTribeID::334",
+        "ParentTribeA": "EPalTribeID::GrassMinotaur_Ice",
         "ParentGenderA": "EPalGenderType::None",
-        "ParentTribeB": "EPalTribeID::334",
+        "ParentTribeB": "EPalTribeID::GrassMinotaur_Ice",
         "ParentGenderB": "EPalGenderType::None",
         "ChildCharacterID": "GrassMinotaur_Ice"
       },
@@ -1742,14 +1742,14 @@
         "ChildCharacterID": "GrassGolem_Dark"
       },
       "249": {
-        "ParentTribeA": "EPalTribeID::PyramidTurtle",
+        "ParentTribeA": "EPalTribeID::CubeTurtle",
         "ParentGenderA": "EPalGenderType::None",
         "ParentTribeB": "EPalTribeID::WhiteDeer",
         "ParentGenderB": "EPalGenderType::None",
         "ChildCharacterID": "CubeTurtle_Neutral"
       },
       "250": {
-        "ParentTribeA": "EPalTribeID::EPalTribeID_MAX",
+        "ParentTribeA": "EPalTribeID::GhostDragon",
         "ParentGenderA": "EPalGenderType::None",
         "ParentTribeB": "EPalTribeID::Suzaku",
         "ParentGenderB": "EPalGenderType::None",
@@ -1805,16 +1805,16 @@
         "ChildCharacterID": "BlueSkyDragon"
       },
       "258": {
-        "ParentTribeA": "EPalTribeID::310",
+        "ParentTribeA": "EPalTribeID::FlowerPrince",
         "ParentGenderA": "EPalGenderType::None",
-        "ParentTribeB": "EPalTribeID::310",
+        "ParentTribeB": "EPalTribeID::FlowerPrince",
         "ParentGenderB": "EPalGenderType::None",
         "ChildCharacterID": "FlowerPrince"
       },
       "259": {
-        "ParentTribeA": "EPalTribeID::Human",
+        "ParentTribeA": "EPalTribeID::Mothman",
         "ParentGenderA": "EPalGenderType::None",
-        "ParentTribeB": "EPalTribeID::Human",
+        "ParentTribeB": "EPalTribeID::Mothman",
         "ParentGenderB": "EPalGenderType::None",
         "ChildCharacterID": "Mothman"
       }
