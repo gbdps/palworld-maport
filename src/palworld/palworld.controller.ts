@@ -17,6 +17,7 @@ export class PalworldController {
         '/api/items/:itemId',
         '/api/tables?search=',
         '/api/table?path=DataTable/...&search=&offset=&limit=',
+        '/api/pal-cry/:palId',
         '/api/stats',
       ],
     };
