@@ -9,7 +9,11 @@ const GAME_ROOT = resolve(__dirname, '..', '..', 'Game');
 export class AssetsController {
   @Get('*')
   serve(@Req() request: FastifyRequest, @Res() reply: FastifyReply) {
-    const relativePath = decodeURIComponent(request.url.replace(/^\/api\/assets\/?/, ''));
+    // `request.url` traz a query string junto; sem cortar, um cache-buster
+    // (?v=2 — o remédio quando o Cloudflare guarda uma resposta ruim) viraria
+    // parte do nome do arquivo e todo asset com ?v= daria 404.
+    const withoutQuery = request.url.split('?')[0];
+    const relativePath = decodeURIComponent(withoutQuery.replace(/^\/api\/assets\/?/, ''));
     const filePath = resolve(GAME_ROOT, normalize(relativePath));
     const isInsideGameRoot = filePath === GAME_ROOT || filePath.startsWith(`${GAME_ROOT}${sep}`);
 
